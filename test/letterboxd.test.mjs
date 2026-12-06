@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { buildCityFilms, mergeCityFilms } from "../scrape.mjs";
+import { cleanFilmTitle, filmKey } from "../lib/utils.mjs";
+import { buildCityFilms, mergeCityFilms, shareCrossCityMetadata } from "../scrape.mjs";
 import {
   applyMeta, buildCacheKey, CACHE_VERSION, isRepertoryScreening,
   lookupLetterboxd, parseIsoDurationMinutes, scoreCandidate,
@@ -75,7 +76,7 @@ test("alternate titles use the same year-aware selection", async () => {
 });
 
 test("current keys distinguish years, repertory screenings and identifying context", () => {
-  assert.equal(CACHE_VERSION, 5);
+  assert.equal(CACHE_VERSION, 6);
   const key = changes => buildCacheKey({ ...listing, ...changes });
   assert.notEqual(key({ year: 1967 }), key({ year: 2026 }));
   assert.notEqual(key({}), key({ cinemas: ["ACMI"] }));
@@ -175,4 +176,88 @@ test("rejecting namesake shorts cannot verify an unrelated feature", async () =>
   const short = { title, slug: "the-fence", year: 2005, runtime: 12 };
   const feature = { title, slug: "the-fence-2025", year: 2025, runtime: 81 };
   assert.equal(await lookup({ title }, [short, feature]), null);
+});
+
+const session = { cinema: "Dendy Canberra", date: "2026-12-08", time: "19:00" };
+
+test("studio credits resolve to Hexed and both merge stages prefer its plain title", async () => {
+  const hit = { title: "Hexed", slug: "hexed-2026", year: 2026, rating: 3.03 };
+  for (const prefix of ["Disney's", "Disney’s", "Pixar's", "Pixar’s", "Marvel Studios'", "Marvel Studios’",
+    "DreamWorks'", "DreamWorks’", "Disney Pixar's", "Disney/Pixar's"]) {
+    const brandedTitle = prefix + " Hexed";
+    assert.equal(filmKey(brandedTitle), filmKey("Hexed"));
+    assert.equal(await lookup({ title: brandedTitle, year: 2026 }, [hit]), hit);
+    const rows = [brandedTitle, "Hexed"].map(rawTitle => ({ ...session, rawTitle }));
+    for (const ordered of [rows, [...rows].reverse()]) {
+      const films = buildCityFilms(ordered);
+      assert.equal(films.length, 1);
+      assert.equal(films[0].title, "Hexed");
+      assert.equal(films[0].sessions.length, 1);
+      const merged = mergeCityFilms(ordered.flatMap(row => buildCityFilms([row])));
+      assert.equal(merged.length, 1);
+      assert.equal(merged[0].title, "Hexed");
+    }
+  }
+});
+
+test("repeated parenthetical words collapse while alternate titles survive", async () => {
+  const raw = "Spider-Man: (Brand New) Brand New Day";
+  const title = "Spider-Man: Brand New Day";
+  const hit = { title, slug: "spider-man-brand-new-day-2026", year: 2026 };
+  assert.equal(cleanFilmTitle(raw).title, title);
+  assert.equal(cleanFilmTitle("(ONE) One Day").title, "One Day");
+  assert.equal(filmKey(raw), filmKey(title));
+  assert.equal(await lookup({ title: raw, year: 2026 }, [hit]), hit);
+  assert.equal(cleanFilmTitle("Le Renard (The Fox)").title, "Le Renard (The Fox)");
+  assert.notEqual(filmKey("Le Renard (The Fox)"), filmKey("Le Renard"));
+});
+
+test("Eetha language labels stay on screenings and share one film identity", async () => {
+  const labels = ["Hindi", "Hindi, Eng Sub", "Tamil", "Malayalam, Eng Sub", "Telugu", "Punjabi",
+    "Kannada", "Bengali", "Marathi", "Mandarin, Eng Sub", "Cantonese", "Korean, Eng Sub",
+    "Japanese, Eng Sub", "French, Eng Sub", "Italian, Eng Sub", "Spanish, Eng Sub", "Arabic, Eng Sub",
+    "Eng Sub", "English Subtitles", "Subtitled"];
+  const hit = { title: "Eetha", year: 2026, slug: "eetha-2026" };
+  const rows = labels.map((label, i) => ({ ...session, rawTitle: 'Eetha (' + label + ')', time: '19:' + String(i).padStart(2, '0') }));
+  const canberra = buildCityFilms(rows);
+  assert.equal(canberra.length, 1);
+  assert.deepEqual(canberra[0].sessions.map(s => s.tags), labels.map(label => [label]));
+  for (const row of rows) {
+    assert.equal(filmKey(row.rawTitle), "eetha");
+    assert.equal(await lookup({ title: row.rawTitle, year: 2026 }, [hit]), hit);
+  }
+  shareCrossCityMetadata(new Map([["canberra", canberra], ["brisbane", [{ title: "Eetha (Tamil)", year: 2026 }]]]));
+  assert.equal(canberra[0].year, 2026);
+});
+
+test("Canberra can use another city's cinema credits before Letterboxd lookup", async () => {
+  const hit = { title: "Primetime", slug: "primetime-2026", year: 2026, rating: 3.61 };
+  const credits = { director: "Director", year: 2026, runtime: 101, synopsis: "Cinema synopsis",
+    poster: "cinema.jpg", trailerEmbed: "cinema-trailer" };
+  const sparse = { title: hit.title };
+  const local = { ...sparse, runtime: 102, poster: "local.jpg" };
+  shareCrossCityMetadata(new Map([["canberra", [sparse]], ["melbourne", [{ ...sparse, ...credits }]], ["brisbane", [local]]]));
+  assert.deepEqual(sparse, { title: hit.title, ...credits });
+  assert.equal(local.poster, "local.jpg");
+  assert.equal(local.runtime, 102);
+  assert.equal(await lookup(sparse, [hit]), hit);
+});
+
+test("incompatible years, directors and screening types block metadata transfers", () => {
+  function share(target, ...donors) {
+    const film = { title, ...target };
+    shareCrossCityMetadata(new Map([["canberra", [film]], ["sydney", donors.map(d => ({ title, synopsis: "Sydney", ...d }))]]));
+    return film;
+  }
+  assert.equal(share({ year: 2026 }, { year: 1967 }).synopsis, undefined);
+  assert.equal(share({ director: "Dario Russo" }, classic).synopsis, undefined);
+  assert.equal(share({}, classic, modern).synopsis, undefined);
+  assert.equal(share({}, { year: 1967 }, { year: 2025 }).year, undefined);
+  assert.equal(share({}, { director: "A" }, { director: "B" }).director, undefined);
+  for (const repertory of [true, false]) {
+    const donor = { repertory: !repertory, year: 1967 };
+    assert.equal(share({ repertory }, donor).synopsis, undefined);
+    assert.equal(share({ repertory, year: 1968 }, donor).synopsis, undefined);
+    assert.equal(share({ repertory, year: 1967 }, donor).synopsis, "Sydney");
+  }
 });

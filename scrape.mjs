@@ -1,8 +1,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { CITIES, CITY_IDS } from "./lib/cities.mjs";
-import { cleanFilmTitle, filmKey, cityToday } from "./lib/utils.mjs";
-import { enrichWithLetterboxd, isRepertoryScreening } from "./lib/letterboxd.mjs";
+import { cleanFilmTitle, stripStudioPrefix, filmKey, cityToday } from "./lib/utils.mjs";
+import { directorNames, enrichWithLetterboxd, isRepertoryScreening } from "./lib/letterboxd.mjs";
 
 // Existing Melbourne core scrapers (default city = "melbourne")
 import * as astor from "./scrapers/astor.mjs";
@@ -84,6 +84,11 @@ function validateSession(s, defaultCity) {
   };
 }
 
+function preferUnprefixedTitle(film, title) {
+  if (stripStudioPrefix(film.title) !== film.title && stripStudioPrefix(title) === title &&
+      filmKey(film.title) === filmKey(title)) film.title = title;
+}
+
 export function buildCityFilms(citySessions) {
   const filmMap = new Map();
   const seenSessions = new Set();
@@ -130,6 +135,7 @@ export function buildCityFilms(citySessions) {
     }
 
     const film = filmMap.get(key);
+    preferUnprefixedTitle(film, cleaned.title);
     if (s.director && !film.director) film.director = s.director;
     if (s.poster && !film.poster) film.poster = s.poster;
     if (s.runtime && !film.runtime) film.runtime = s.runtime;
@@ -156,6 +162,46 @@ export function buildCityFilms(citySessions) {
   return [...filmMap.values()];
 }
 
+const sharedFields = ["synopsis", "director", "year", "runtime", "poster", "trailerEmbed"];
+
+function conflictingCredits(a, b) {
+  if (a.year && b.year && Math.abs(a.year - b.year) > 2) return true;
+  const first = directorNames(a.director);
+  const second = directorNames(b.director);
+  return first.length > 0 && second.length > 0 && !first.some(name => second.includes(name));
+}
+
+export function shareCrossCityMetadata(cityFilms) {
+  const groups = new Map();
+  for (const [city, films] of cityFilms) {
+    for (const film of films) {
+      const key = filmKey(film.title);
+      if (!key) continue;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push({ city, film, repertory: isRepertoryScreening(film) });
+    }
+  }
+
+  for (const group of groups.values()) {
+    // Decide all transfers from original listings so borrowed credits cannot become evidence.
+    const updates = [];
+    for (const target of group) {
+      const compatible = group.filter(other => other !== target &&
+        (other.repertory === target.repertory ||
+          (target.film.year && Number(target.film.year) === Number(other.film.year))) &&
+        !conflictingCredits(target.film, other.film));
+      if (compatible.some((a, i) => compatible.slice(i + 1).some(b => conflictingCredits(a.film, b.film)))) continue;
+      const donors = compatible.filter(other => other.city !== target.city);
+      for (const field of sharedFields) {
+        if (target.film[field]) continue;
+        const donor = donors.find(other => other.film[field]);
+        if (donor) updates.push([target.film, field, donor.film[field]]);
+      }
+    }
+    for (const [film, field, value] of updates) film[field] = value;
+  }
+}
+
 export function mergeCityFilms(rawFilms) {
   const mergedMap = new Map();
   for (const f of rawFilms) {
@@ -164,6 +210,7 @@ export function mergeCityFilms(rawFilms) {
       mergedMap.set(mergeKey, f);
     } else {
       const target = mergedMap.get(mergeKey);
+      preferUnprefixedTitle(target, f.title);
       if (f.poster && (!target.poster || !target.poster.includes("ltrbxd.com"))) {
         if (f.poster.includes("ltrbxd.com") || !target.poster) target.poster = f.poster;
       }
@@ -331,6 +378,7 @@ async function main() {
   let grandSessions = 0;
 
   const cityFilms = new Map(CITY_IDS.map(id => [id, buildCityFilms(byCity.get(id))]));
+  shareCrossCityMetadata(cityFilms);
   if (!skipLetterboxd) await enrichWithLetterboxd([...cityFilms.values()].flat());
 
   for (const [cityId, rawFilms] of cityFilms) {

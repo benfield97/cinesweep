@@ -7,11 +7,11 @@
     "lat": -35.2809,
     "lon": 149.13
   },
-  "updatedAt": "2026-12-06T22:55:18.112Z",
+  "updatedAt": "2026-12-06T23:49:30.965Z",
   "today": "2026-12-07",
-  "totalFilms": 145,
-  "totalSessions": 1818,
-  "ratedFilms": 79,
+  "totalFilms": 140,
+  "totalSessions": 1802,
+  "ratedFilms": 87,
   "cinemas": [
     {
       "name": "ANU Film Group",
@@ -23,7 +23,7 @@
       "name": "Dendy Canberra",
       "suburb": "Canberra City",
       "tier": "indie",
-      "sessions": 806
+      "sessions": 798
     },
     {
       "name": "Hoyts Belconnen",
@@ -41,7 +41,7 @@
       "name": "Limelight Cinemas Tuggeranong",
       "suburb": "Greenway",
       "tier": "indie",
-      "sessions": 301
+      "sessions": 293
     },
     {
       "name": "NFSA Arc Cinema",
@@ -58,144 +58,144 @@
   ],
   "sources": [
     {
-      "name": "Sun Theatre",
-      "ok": true,
-      "sessions": 158,
-      "invalid": 0,
-      "ms": 276
-    },
-    {
       "name": "Eclipse Cinema",
       "ok": true,
       "sessions": 128,
       "invalid": 0,
-      "ms": 361
+      "ms": 256
+    },
+    {
+      "name": "Sun Theatre",
+      "ok": true,
+      "sessions": 157,
+      "invalid": 0,
+      "ms": 314
     },
     {
       "name": "HOYTS Cinemas AU",
       "ok": true,
-      "sessions": 8343,
+      "sessions": 8342,
       "invalid": 0,
-      "ms": 934
+      "ms": 1004
     },
     {
       "name": "Thornbury Picture House",
       "ok": true,
       "sessions": 30,
       "invalid": 0,
-      "ms": 1659
+      "ms": 1744
     },
     {
       "name": "Canberra Indies",
       "ok": true,
-      "sessions": 376,
+      "sessions": 368,
       "invalid": 0,
-      "ms": 2131
-    },
-    {
-      "name": "Lido / Classic / Cameo",
-      "ok": true,
-      "sessions": 411,
-      "invalid": 0,
-      "ms": 2828
-    },
-    {
-      "name": "The Astor Theatre",
-      "ok": true,
-      "sessions": 32,
-      "invalid": 0,
-      "ms": 3163
-    },
-    {
-      "name": "Reading Cinemas AU",
-      "ok": true,
-      "sessions": 1866,
-      "invalid": 0,
-      "ms": 3212
-    },
-    {
-      "name": "Hobart Cinemas",
-      "ok": true,
-      "sessions": 692,
-      "invalid": 0,
-      "ms": 3391
+      "ms": 2055
     },
     {
       "name": "Darwin Cinemas",
       "ok": true,
       "sessions": 165,
       "invalid": 0,
-      "ms": 3453
+      "ms": 2973
     },
     {
-      "name": "Sydney Indies",
+      "name": "The Astor Theatre",
       "ok": true,
-      "sessions": 811,
+      "sessions": 32,
       "invalid": 0,
-      "ms": 4584
+      "ms": 3481
     },
     {
-      "name": "Dendy Cinemas AU",
+      "name": "Hobart Cinemas",
       "ok": true,
-      "sessions": 2321,
+      "sessions": 683,
       "invalid": 0,
-      "ms": 5132
+      "ms": 3667
     },
     {
       "name": "Event / BCC Cinemas AU",
       "ok": true,
-      "sessions": 9164,
+      "sessions": 9085,
       "invalid": 0,
-      "ms": 5177
+      "ms": 3920
+    },
+    {
+      "name": "Reading Cinemas AU",
+      "ok": true,
+      "sessions": 1851,
+      "invalid": 0,
+      "ms": 4189
+    },
+    {
+      "name": "Lido / Classic / Cameo",
+      "ok": true,
+      "sessions": 408,
+      "invalid": 0,
+      "ms": 4189
+    },
+    {
+      "name": "Sydney Indies",
+      "ok": true,
+      "sessions": 806,
+      "invalid": 0,
+      "ms": 5225
+    },
+    {
+      "name": "Dendy Cinemas AU",
+      "ok": true,
+      "sessions": 2303,
+      "invalid": 0,
+      "ms": 5787
     },
     {
       "name": "ACMI",
       "ok": true,
       "sessions": 22,
       "invalid": 0,
-      "ms": 7707
-    },
-    {
-      "name": "Cinema Nova",
-      "ok": true,
-      "sessions": 956,
-      "invalid": 0,
-      "ms": 8488
+      "ms": 6965
     },
     {
       "name": "Palace Cinemas AU",
       "ok": true,
-      "sessions": 2462,
+      "sessions": 2426,
       "invalid": 0,
-      "ms": 8634
+      "ms": 8260
+    },
+    {
+      "name": "Cinema Nova",
+      "ok": true,
+      "sessions": 924,
+      "invalid": 0,
+      "ms": 9765
     },
     {
       "name": "Perth Indies",
       "ok": true,
       "sessions": 770,
       "invalid": 0,
-      "ms": 11411
-    },
-    {
-      "name": "Brisbane Indies",
-      "ok": true,
-      "sessions": 1982,
-      "invalid": 0,
-      "ms": 19428
+      "ms": 14898
     },
     {
       "name": "Adelaide Indies",
       "ok": true,
-      "sessions": 1147,
+      "sessions": 1143,
       "invalid": 0,
-      "ms": 94489
+      "ms": 72620
+    },
+    {
+      "name": "Brisbane Indies",
+      "ok": true,
+      "sessions": 1979,
+      "invalid": 0,
+      "ms": 125011
     },
     {
       "name": "Melbourne Extras",
       "ok": true,
-      "sessions": 3156,
+      "sessions": 3152,
       "invalid": 0,
-      "ms": 155701
+      "ms": 175183
     }
   ],
   "films": [
@@ -211,9 +211,9 @@
       ],
       "tagline": null,
       "synopsis": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. ",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/IEx8D1Wb__U?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/HvW_N5p1q44",
       "letterboxdRating": 4.61,
-      "letterboxdRatingsCount": 1381273,
+      "letterboxdRatingsCount": 1384067,
       "letterboxdUrl": "https://letterboxd.com/film/you-can-see-everything/",
       "tags": [
         "RECLINER"
@@ -583,7 +583,7 @@
       "synopsis": "A hack screenwriter writes a screenplay for a former silent film star who has faded into Hollywood obscurity.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/ZQWqIA1-kvA?rel=0&wmode=transparent",
       "letterboxdRating": 4.43,
-      "letterboxdRatingsCount": 400121,
+      "letterboxdRatingsCount": 400140,
       "letterboxdUrl": "https://letterboxd.com/film/sunset-boulevard/",
       "tags": [],
       "cinemas": [
@@ -615,7 +615,7 @@
       "synopsis": "A fledgling ballerina falls in love with a brilliant composer, but the jealous head of the ballet company plots to drive them apart.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/_mHgGU4AbOA?rel=0&wmode=transparent",
       "letterboxdRating": 4.41,
-      "letterboxdRatingsCount": 189488,
+      "letterboxdRatingsCount": 189502,
       "letterboxdUrl": "https://letterboxd.com/film/the-red-shoes/",
       "tags": [],
       "cinemas": [
@@ -646,7 +646,7 @@
       "synopsis": "Sal is the Italian owner of a pizzeria in Brooklyn. A neighborhood local, Buggin' Out, becomes upset when he sees that the pizzeria's Wall of Fame exhibits only Italian actors. Buggin' Out believes a pizzeria in a black neighborhood should showcase black actors, but Sal disagrees. The wall becomes a symbol of racism and hate to Buggin' Out and to other people in the neighborhood, and tensions rise.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/yVAD4fYRcvA?rel=0&wmode=transparent",
       "letterboxdRating": 4.39,
-      "letterboxdRatingsCount": 592630,
+      "letterboxdRatingsCount": 592658,
       "letterboxdUrl": "https://letterboxd.com/film/do-the-right-thing/",
       "tags": [],
       "cinemas": [
@@ -678,7 +678,7 @@
       "synopsis": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/U2Qp5pL3ovA?rel=0&wmode=transparent",
       "letterboxdRating": 4.38,
-      "letterboxdRatingsCount": 3894113,
+      "letterboxdRatingsCount": 3894900,
       "letterboxdUrl": "https://letterboxd.com/film/dune-part-two/",
       "tags": [
         "IMAX"
@@ -733,9 +733,9 @@
       ],
       "tagline": "How far would you go for those you love?",
       "synopsis": "From the makers of Coraline, Wildwood is a sweeping, darkly magical adventure about a young girl who ventures into a dangerous hidden forest to rescue her brother.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/bJQGtSeLPII?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Q26nSA8EMR0",
       "letterboxdRating": 4.37,
-      "letterboxdRatingsCount": 691686,
+      "letterboxdRatingsCount": 691897,
       "letterboxdUrl": "https://letterboxd.com/film/wildwood-2026/",
       "tags": [
         "Membership"
@@ -846,7 +846,7 @@
       "synopsis": "Two neighbors form a strong bond after both suspect extramarital activities of their spouses. However, they agree to keep their bond platonic so as not to commit similar wrongs.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/rc3QleuaQMw?rel=0&wmode=transparent",
       "letterboxdRating": 4.37,
-      "letterboxdRatingsCount": 1141412,
+      "letterboxdRatingsCount": 1141481,
       "letterboxdUrl": "https://letterboxd.com/film/in-the-mood-for-love/",
       "tags": [],
       "cinemas": [
@@ -879,7 +879,7 @@
       "synopsis": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/iZOTTxwzyMU?rel=0&wmode=transparent",
       "letterboxdRating": 4.36,
-      "letterboxdRatingsCount": 926930,
+      "letterboxdRatingsCount": 926968,
       "letterboxdUrl": "https://letterboxd.com/film/rear-window/",
       "tags": [],
       "cinemas": [
@@ -910,7 +910,7 @@
       "synopsis": "In 1920s China, 19-year-old Songlian becomes a concubine of a powerful lord and is forced to compete with his three wives for the privileges gained.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/tLYJzEtmavg?rel=0&wmode=transparent",
       "letterboxdRating": 4.36,
-      "letterboxdRatingsCount": 68189,
+      "letterboxdRatingsCount": 68195,
       "letterboxdUrl": "https://letterboxd.com/film/raise-the-red-lantern/",
       "tags": [],
       "cinemas": [
@@ -923,6 +923,119 @@
           "date": "2027-02-21",
           "time": "13:30",
           "bookingUrl": "https://tickets.nfsa.gov.au/Events/Raise-the-Red-Lantern/Sun-Feb-21-2027-13-30",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "the-odyssey",
+      "title": "The Odyssey",
+      "year": 2026,
+      "director": "Christopher Nolan",
+      "runtime": 172,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/5/5/3/9/4/1255394-the-odyssey-2026-0-600-0-900-crop.jpg?v=1eed046d0c",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "tagline": "Defy the gods.",
+      "synopsis": "Defy the Gods.\n\nIn a visionary reimagining of Homer’s timeless epic, Academy Award-winning auteur Christopher Nolan brings a masterful fusion of myth and spectacle in THE ODYSSEY. Starring Matt Damon as the indomitable Odysseus, this highly anticipated adaptation chronicles the hero’s treacherous journey home after the Trojan War.\n\nWith a gripping ensemble of talent, Nolan crafts a mesmerizing tale of survival, sacrifice, and defiance. Joining Damon in this star-studded cast are Tom Holland as Telemachus, Anne Hathaway as Penelope, Zendaya as Athena, and Robert Pattinson as Antinous. Charlize Theron, Lupita Nyong’o, Jon Bernthal, and Mia Goth round out the A-list ensemble.\n\nAfter the dust of the Trojan War has settled, Odysseus (Damon), the legendary king of Ithaca, embarks on a perilous odyssey across the seas to reunite with his beloved wife, Penelope, and son, Telemachus. But the gods of Olympus - led by the vengeful Poseidon - have other plans, and each step he takes brings him deeper into a world where the boundaries between man and myth blur. Torn between loyalty, love, and vengeance, Odysseus must confront not only the supernatural horrors that lurk at every turn but also the depths of his own soul.\n\nWith breathtaking visuals, relentless pacing, and Nolan’s signature exploration of the human condition, THE ODYSSEY is a cinematic tour de force and a journey through the ancient world that is as audacious and ambitious as the hero at its centre.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/a47TqJCIjD8",
+      "letterboxdRating": 4.33,
+      "letterboxdRatingsCount": 4985312,
+      "letterboxdUrl": "https://letterboxd.com/film/the-odyssey-2026/",
+      "tags": [],
+      "cinemas": [
+        "Dendy Canberra"
+      ],
+      "sessions": [
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-10",
+          "time": "10:00",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015590",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-10",
+          "time": "19:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1014420",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-11",
+          "time": "10:45",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015594",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-11",
+          "time": "20:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015593",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-12",
+          "time": "13:45",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1014400",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-12",
+          "time": "20:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1014402",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-13",
+          "time": "13:00",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1014403",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-13",
+          "time": "19:45",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1014405",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-14",
+          "time": "10:00",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015589",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-14",
+          "time": "19:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015588",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-15",
+          "time": "10:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1014415",
           "tags": []
         }
       ]
@@ -943,7 +1056,7 @@
       "synopsis": "Part-time model Valentine unexpectedly befriends a retired judge after she runs over his dog. At first, the grumpy man shows no concern about the dog, and Valentine decides to keep it. But the two form a bond when she returns to his house and catches him listening to his neighbors’ phone calls.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/1fQQBbcfL5E?rel=0&wmode=transparent",
       "letterboxdRating": 4.33,
-      "letterboxdRatingsCount": 213892,
+      "letterboxdRatingsCount": 213900,
       "letterboxdUrl": "https://letterboxd.com/film/three-colours-red/",
       "tags": [],
       "cinemas": [
@@ -976,7 +1089,7 @@
       "synopsis": "In a hospital on the outskirts of 1920s Los Angeles, an injured stuntman begins to tell a fellow patient, a little girl with a broken arm, a fantastic story about 5 mythical heroes. Thanks to his fractured state of mind and her vivid imagination, the line between fiction and reality starts to blur as the tale advances.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/sDs4Mwme-DM?rel=0&wmode=transparent",
       "letterboxdRating": 4.29,
-      "letterboxdRatingsCount": 284125,
+      "letterboxdRatingsCount": 284162,
       "letterboxdUrl": "https://letterboxd.com/film/the-fall/",
       "tags": [],
       "cinemas": [
@@ -1009,7 +1122,7 @@
       "synopsis": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/abN9w3C46Aw?rel=0&wmode=transparent",
       "letterboxdRating": 4.26,
-      "letterboxdRatingsCount": 287245,
+      "letterboxdRatingsCount": 287277,
       "letterboxdUrl": "https://letterboxd.com/film/tokyo-godfathers/",
       "tags": [],
       "cinemas": [
@@ -1041,7 +1154,7 @@
       "synopsis": "An insurance representative is seduced by a dissatisfied housewife into a scheme of insurance fraud and murder that arouses the suspicion of his colleague, a claims investigator.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/9oxVkwB05rU?rel=0&wmode=transparent",
       "letterboxdRating": 4.26,
-      "letterboxdRatingsCount": 247300,
+      "letterboxdRatingsCount": 247308,
       "letterboxdUrl": "https://letterboxd.com/film/double-indemnity/",
       "tags": [],
       "cinemas": [
@@ -1073,7 +1186,7 @@
       "synopsis": "In postwar Vienna, Austria, Holly Martins, a writer of pulp Westerns, arrives penniless as a guest of his childhood chum Harry Lime, only to learn he has died. Martins develops a conspiracy theory after learning of a \"third man\" present at the time of Harry's death, running into interference from British officer Major Calloway, and falling head-over-heels for Harry's grief-stricken lover, Anna.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Y7nwySBGqCo?rel=0&wmode=transparent",
       "letterboxdRating": 4.24,
-      "letterboxdRatingsCount": 215258,
+      "letterboxdRatingsCount": 215264,
       "letterboxdUrl": "https://letterboxd.com/film/the-third-man/",
       "tags": [],
       "cinemas": [
@@ -1107,7 +1220,7 @@
       "synopsis": "In 1970s Hollywood, Detective Philip Marlowe tries to help a friend who is accused of murdering his wife.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/XqLUx8RF0EQ?rel=0&wmode=transparent",
       "letterboxdRating": 4.19,
-      "letterboxdRatingsCount": 199156,
+      "letterboxdRatingsCount": 199169,
       "letterboxdUrl": "https://letterboxd.com/film/the-long-goodbye/",
       "tags": [],
       "cinemas": [
@@ -1140,7 +1253,7 @@
       "synopsis": "Forcibly separated from her twin brother when they are orphaned, a melancholic misfit learns how to find confidence within herself amid the clutter of misfortunes and everyday life.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/q47QUYb0hjc?rel=0&wmode=transparent",
       "letterboxdRating": 4.19,
-      "letterboxdRatingsCount": 328991,
+      "letterboxdRatingsCount": 329002,
       "letterboxdUrl": "https://letterboxd.com/film/memoir-of-a-snail/",
       "tags": [
         "Q&A"
@@ -1166,7 +1279,7 @@
       "title": "Wild Horse Nine",
       "year": 2026,
       "director": "Martin McDonagh",
-      "runtime": 117,
+      "runtime": 116,
       "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c",
       "genres": [
         "Comedy",
@@ -1174,10 +1287,10 @@
         "Thriller"
       ],
       "tagline": "Sometimes you've got to do a terrible thing for the greater good.",
-      "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/kqxuamKxRTo?rel=0&wmode=transparent",
+      "synopsis": "Rated MA15+\n\nShortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter island by their bureau chief, MJ (Steve Buscemi). Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students (Mariana di Girolamo and Ailín Salas) threatens to send everyone’s trip to this remote paradise sideways.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/U3aeVKrTpeU",
       "letterboxdRating": 4.14,
-      "letterboxdRatingsCount": 405097,
+      "letterboxdRatingsCount": 405445,
       "letterboxdUrl": "https://letterboxd.com/film/wild-horse-nine/",
       "tags": [
         "RECLINER"
@@ -1187,14 +1300,6 @@
         "Palace Electric Cinema Canberra"
       ],
       "sessions": [
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "10:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015914",
-          "tags": []
-        },
         {
           "cinema": "Dendy Canberra",
           "suburb": "Canberra City",
@@ -1335,7 +1440,7 @@
       "synopsis": "The wife of a famous composer survives a car accident that kills her husband and daughter. Now alone, she shakes off her old identity and explores her newfound freedom but finds that she is unbreakably bound to other humans, including her husband’s mistress, whose existence she never suspected.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/kQjJoRl3bLc?rel=0&wmode=transparent",
       "letterboxdRating": 4.13,
-      "letterboxdRatingsCount": 291629,
+      "letterboxdRatingsCount": 291641,
       "letterboxdUrl": "https://letterboxd.com/film/three-colours-blue/",
       "tags": [],
       "cinemas": [
@@ -1368,7 +1473,7 @@
       "synopsis": "A small-time hustler makes a deal with a notorious gangster to whom he owes money: marry his teenage son to the latter's daughter. However, the young lovers are not as agreeable.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Lxw0ea_UiZ4?rel=0&wmode=transparent",
       "letterboxdRating": 4.11,
-      "letterboxdRatingsCount": 34516,
+      "letterboxdRatingsCount": 34523,
       "letterboxdUrl": "https://letterboxd.com/film/black-cat-white-cat/",
       "tags": [],
       "cinemas": [
@@ -1400,7 +1505,7 @@
       "synopsis": "The peaceful life of a gas station owner is disrupted when a man from his past arrives in town and forces him to return to the dark world he had tried to escape.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/tLMHIPMQmsM?rel=0&wmode=transparent",
       "letterboxdRating": 4.11,
-      "letterboxdRatingsCount": 69164,
+      "letterboxdRatingsCount": 69165,
       "letterboxdUrl": "https://letterboxd.com/film/out-of-the-past/",
       "tags": [],
       "cinemas": [
@@ -1432,7 +1537,7 @@
       "synopsis": "Suffering from insomnia, disturbed loner Travis Bickle takes a job as a New York City cabbie, haunting the streets nightly, growing increasingly detached from reality as he dreams of cleaning up the filthy city.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/zdqCqDSTVNI?rel=0&wmode=transparent",
       "letterboxdRating": 4.1,
-      "letterboxdRatingsCount": 2676956,
+      "letterboxdRatingsCount": 2677067,
       "letterboxdUrl": "https://letterboxd.com/film/taxi-driver/",
       "tags": [],
       "cinemas": [
@@ -1464,7 +1569,7 @@
       "synopsis": "In a near-future Britain, young Alexander DeLarge and his pals get their kicks beating and raping anyone they please. When not destroying the lives of others, Alex swoons to the music of Beethoven. The state, eager to crack down on juvenile crime, gives an incarcerated Alex the option to undergo an invasive procedure that'll rob him of all personal agency. In a time when conscience is a commodity, can Alex change his tune?",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/2meAsIclTzQ?rel=0&wmode=transparent",
       "letterboxdRating": 4.09,
-      "letterboxdRatingsCount": 1645879,
+      "letterboxdRatingsCount": 1645957,
       "letterboxdUrl": "https://letterboxd.com/film/a-clockwork-orange/",
       "tags": [],
       "cinemas": [
@@ -1497,7 +1602,7 @@
       "synopsis": "The story of a group of men, an Army Rifle company called C-for-Charlie, who change, suffer, and ultimately make essential discoveries about themselves during the fierce World War II battle of Guadalcanal. It follows their journey, from the surprise of an unopposed landing, through the bloody and exhausting battles that follow, to the ultimate departure of those who survived.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/ejm0XvT3rB8?rel=0&wmode=transparent",
       "letterboxdRating": 4.09,
-      "letterboxdRatingsCount": 226730,
+      "letterboxdRatingsCount": 226744,
       "letterboxdUrl": "https://letterboxd.com/film/the-thin-red-line/",
       "tags": [],
       "cinemas": [
@@ -1510,39 +1615,6 @@
           "date": "2027-02-19",
           "time": "19:00",
           "bookingUrl": "https://tickets.nfsa.gov.au/Events/The-Thin-Red-Line/Fri-Feb-19-2027-19-00",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "blue-velvet::rep",
-      "title": "Blue Velvet",
-      "year": 1986,
-      "director": "David Lynch",
-      "runtime": 120,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/3/5/9/51359-blue-velvet-0-600-0-900-crop.jpg?v=b0ee3c20f6",
-      "genres": [
-        "Crime",
-        "Mystery",
-        "Thriller"
-      ],
-      "tagline": "It's a strange world, isn't it?",
-      "synopsis": "The discovery of a severed human ear found in a field leads a young man on an investigation related to a beautiful, mysterious nightclub singer and a group of psychopathic criminals who have kidnapped her child.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/R9ZB7OldM6Y?rel=0&wmode=transparent",
-      "letterboxdRating": 4.06,
-      "letterboxdRatingsCount": 1067307,
-      "letterboxdUrl": "https://letterboxd.com/film/blue-velvet/",
-      "tags": [],
-      "cinemas": [
-        "NFSA Arc Cinema"
-      ],
-      "sessions": [
-        {
-          "cinema": "NFSA Arc Cinema",
-          "suburb": "Acton",
-          "date": "2026-12-10",
-          "time": "19:00",
-          "bookingUrl": "https://tickets.nfsa.gov.au/Events/Blue-Velvet/Thu-Dec-10-2026-19-00",
           "tags": []
         }
       ]
@@ -1562,13 +1634,30 @@
       "synopsis": "NYPD cop John McClane's plan to reconcile with his estranged wife is thrown for a serious loop when, minutes after he arrives at her office's Christmas Party, the entire building is overtaken by a group of terrorists. With little help from the LAPD, wisecracking McClane sets out to single-handedly rescue the hostages and bring the bad guys down.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/TotSHi0ViUc?rel=0&wmode=transparent",
       "letterboxdRating": 4.06,
-      "letterboxdRatingsCount": 1321929,
+      "letterboxdRatingsCount": 1322070,
       "letterboxdUrl": "https://letterboxd.com/film/die-hard/",
       "tags": [],
       "cinemas": [
+        "Dendy Canberra",
         "NFSA Arc Cinema"
       ],
       "sessions": [
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-07",
+          "time": "18:15",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/946332",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-08",
+          "time": "19:00",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015482",
+          "tags": []
+        },
         {
           "cinema": "NFSA Arc Cinema",
           "suburb": "Acton",
@@ -1580,7 +1669,7 @@
       ]
     },
     {
-      "id": "the-debut::2026",
+      "id": "the-debut",
       "title": "The Debut",
       "year": 2026,
       "director": "Jesse Eisenberg",
@@ -1595,16 +1684,33 @@
       "synopsis": "Straight from an acclaimed festival run, Academy Award nominated writer-director Jesse Eisenberg’s (A Real Pain) hilarious musical comedy, THE DEBUT is a witty and ludicrously invigorating exploration of art, identity and reinvention, celebrating the liberating art of performance while also taking aim at those who take their passion way, way too far. With Julianne Moore delivering a showstopping performance that firmly places her as one of the frontrunners of this year’s Best Actress conversation.\n\nMona Friedman (Academy Award winner Julianne Moore) a meek, unassuming housewife begins to feel forlorn and sidelined in her life, as her children graduate school and her husband becomes increasingly distant. When the opportunity arises to audition for a small community theatre, she jumps at the chance and is unexpectedly cast in the production. Warmly welcomed by the community, Mona begins to delve into the realm of acting and performance. Under the tutelage of domineering theatre director Jerry (Academy Award nominee Paul Giamatti) who sees a spark and begins to push her to test the limits of what she can bring to the role, Mona slowly begins to transform into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role.\n\nA wildly funny and unexpectedly moving portrait of freedom and embracing the challenges of finding one’s voice and power to be who you want to be, THE DEBUT is performed with such breathtaking commitment that watching it becomes its own kind of theatrical high. Moore gives one of the most defined, convincing turns in her already illustrious career, with her nuanced performance giving an unmatched emotional depth and authenticity to Mona and all those who struggle with finding their own voice.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/bFxFy35-DCE",
       "letterboxdRating": 4.06,
-      "letterboxdRatingsCount": 17327,
+      "letterboxdRatingsCount": 17346,
       "letterboxdUrl": "https://letterboxd.com/film/the-debut-2026/",
       "tags": [
         "Special Event",
         "SPECIAL EVENT"
       ],
       "cinemas": [
+        "Dendy Canberra",
         "Palace Electric Cinema Canberra"
       ],
       "sessions": [
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-11",
+          "time": "18:00",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1003299",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-11",
+          "time": "18:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1003298",
+          "tags": []
+        },
         {
           "cinema": "Palace Electric Cinema Canberra",
           "suburb": "Acton",
@@ -1615,6 +1721,39 @@
             "Special Event",
             "SPECIAL EVENT"
           ]
+        }
+      ]
+    },
+    {
+      "id": "blue-velvet::rep",
+      "title": "Blue Velvet",
+      "year": 1986,
+      "director": "David Lynch",
+      "runtime": 120,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/3/5/9/51359-blue-velvet-0-600-0-900-crop.jpg?v=b0ee3c20f6",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "tagline": "It's a strange world, isn't it?",
+      "synopsis": "The discovery of a severed human ear found in a field leads a young man on an investigation related to a beautiful, mysterious nightclub singer and a group of psychopathic criminals who have kidnapped her child.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/R9ZB7OldM6Y?rel=0&wmode=transparent",
+      "letterboxdRating": 4.06,
+      "letterboxdRatingsCount": 1067371,
+      "letterboxdUrl": "https://letterboxd.com/film/blue-velvet/",
+      "tags": [],
+      "cinemas": [
+        "NFSA Arc Cinema"
+      ],
+      "sessions": [
+        {
+          "cinema": "NFSA Arc Cinema",
+          "suburb": "Acton",
+          "date": "2026-12-10",
+          "time": "19:00",
+          "bookingUrl": "https://tickets.nfsa.gov.au/Events/Blue-Velvet/Thu-Dec-10-2026-19-00",
+          "tags": []
         }
       ]
     },
@@ -1636,7 +1775,7 @@
       "synopsis": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during night-time visitations by the Ghosts of Christmas Past, Present and Future.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/JXaVI60BFJM?rel=0&wmode=transparent",
       "letterboxdRating": 4.05,
-      "letterboxdRatingsCount": 412732,
+      "letterboxdRatingsCount": 412959,
       "letterboxdUrl": "https://letterboxd.com/film/the-muppet-christmas-carol/",
       "tags": [],
       "cinemas": [
@@ -1649,6 +1788,155 @@
           "date": "2026-12-13",
           "time": "14:00",
           "bookingUrl": "https://tickets.nfsa.gov.au/Events/Book-Club-The-Muppet-Christmas-Carol",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "spider-man-brand-new-day",
+      "title": "Spider-Man: Brand New Day",
+      "year": 2026,
+      "director": "Destin Daniel  Cretton",
+      "runtime": 152,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-600-0-900-crop.jpg?v=ebe6beb4fc",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "tagline": "A brand new day starts now.",
+      "synopsis": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/P3uI5sLosKU?rel=0&wmode=transparent",
+      "letterboxdRating": 4.02,
+      "letterboxdRatingsCount": 4967643,
+      "letterboxdUrl": "https://letterboxd.com/film/spider-man-brand-new-day/",
+      "tags": [
+        "Xtremescreen"
+      ],
+      "cinemas": [
+        "Hoyts Belconnen",
+        "Hoyts Woden",
+        "Limelight Cinemas Tuggeranong"
+      ],
+      "sessions": [
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-07",
+          "time": "13:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356828",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-07",
+          "time": "14:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374829",
+          "tags": [
+            "Xtremescreen"
+          ]
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-07",
+          "time": "18:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374839",
+          "tags": [
+            "Xtremescreen"
+          ]
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-07",
+          "time": "18:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356651",
+          "tags": [
+            "Xtremescreen"
+          ]
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-07",
+          "time": "18:00",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186241?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-08",
+          "time": "13:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356829",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-08",
+          "time": "18:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374792",
+          "tags": [
+            "Xtremescreen"
+          ]
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-08",
+          "time": "18:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356786",
+          "tags": [
+            "Xtremescreen"
+          ]
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-08",
+          "time": "18:00",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186245?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-09",
+          "time": "14:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374735",
+          "tags": [
+            "Xtremescreen"
+          ]
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374745",
+          "tags": [
+            "Xtremescreen"
+          ]
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356613",
+          "tags": [
+            "Xtremescreen"
+          ]
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186250?cinemaId=0000000002",
           "tags": []
         }
       ]
@@ -1667,7 +1955,7 @@
       "synopsis": "Palme d’Or-winning director Koreeda Hirokazu (‘Shoplifters’, ’Like Father Like Son’, ‘The Truth’) brings his signature humanism to LOOK BACK, a deeply moving adaptation of Tatsuki Fujimoto’s acclaimed 'one-shot' manga about the wild emotional swings of childhood friendship, and the process of finding your voice through art.\n\nNorthern Japan. Fourth-grader Fujino enjoys the admiration of her classmates, who delight in the four-panel comics she publishes in the school newspaper. But her confidence is shaken when Kyōmoto – a reclusive classmate whose social anxiety keeps her from attending school - begins submitting work of extraordinary and superior skill. What starts as quiet rivalry soon evolves into a profound creative partnership, bound by a shared devotion to illustration. As they grow together - and eventually apart - their journey traces the fragile interplay of connection, ambition and regret...\n\nShot entirely on 35mm over the course of a year in Nikaho – Fujimoto's own hometown, in the shadow of majestic Mount Chōkai – LOOK BACK follows the seasons as faithfully as its heroines follow their pens: snow and cherry blossoms, summer rice paddies, autumn harvests; the richly grained images give every frame the warmth of treasured photographs. The lead actresses spent four months learning to draw before cameras rolled, conveying a devotion felt in every scratch of pen on paper. Their younger counterparts, real-life classmates cast from a national search, are equally captivating as the characters in their primary school years.\n\nHailed as one of Koreeda’s finest films after its Venice premiere, where it collected five prizes (including the prestigious SIGNIS Award), LOOK BACK builds to a final, breathtaking flourish of artistry. A luminous ode to friendship and the creative spirit, it serves as a reminder to cherish the people who push us forward, and to savour those shared days while they last.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/nKmD2WjnV9g",
       "letterboxdRating": 4,
-      "letterboxdRatingsCount": 26750,
+      "letterboxdRatingsCount": 26756,
       "letterboxdUrl": "https://letterboxd.com/film/look-back-2026/",
       "tags": [],
       "cinemas": [
@@ -1785,10 +2073,10 @@
         "Science Fiction"
       ],
       "tagline": "There is no third time. Everything ends here.",
-      "synopsis": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "synopsis": "GODZILLA MINUS ZERO picks up in 1949, two years after the tumultuous events of Godzilla Minus One, and continues the story of the Shikishima family. ",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/XbWoyfA44qA?rel=0&wmode=transparent",
       "letterboxdRating": 3.97,
-      "letterboxdRatingsCount": 451614,
+      "letterboxdRatingsCount": 451711,
       "letterboxdUrl": "https://letterboxd.com/film/godzilla-minus-zero/",
       "tags": [],
       "cinemas": [
@@ -1887,8 +2175,8 @@
           "cinema": "Dendy Canberra",
           "suburb": "Canberra City",
           "date": "2026-12-13",
-          "time": "12:00",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1018708",
+          "time": "10:15",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1021584",
           "tags": []
         },
         {
@@ -1939,7 +2227,7 @@
       "synopsis": "Banksy is a graffiti artist with a global reputation whose work can be seen on walls from post-hurricane New Orleans to the separation barrier on the Palestinian West Bank. Fiercely guarding his anonymity to avoid prosecution, Banksy has so far resisted all attempts to be captured on film. Exit Through the Gift Shop tells the incredible true story of how an eccentric French shop keeper turned documentary maker attempted to locate and befriend Banksy, only to have the artist turn the camera back on its owner.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/oHJBdDSTbLw?rel=0&wmode=transparent",
       "letterboxdRating": 3.97,
-      "letterboxdRatingsCount": 71813,
+      "letterboxdRatingsCount": 71815,
       "letterboxdUrl": "https://letterboxd.com/film/exit-through-the-gift-shop/",
       "tags": [],
       "cinemas": [
@@ -1971,7 +2259,7 @@
       "synopsis": "In this fascinating Oscar-nominated documentary, American guitarist Ry Cooder brings together a group of legendary Cuban folk musicians (some in their 90s) to record a Grammy-winning CD in their native city of Havana. The result is a spectacular compilation of concert footage from the group's gigs in Amsterdam and New York City's famed Carnegie Hall, with director Wim Wenders capturing not only the music -- but also the musicians' life stories.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/hB_1lw0iVRo?rel=0&wmode=transparent",
       "letterboxdRating": 3.97,
-      "letterboxdRatingsCount": 41643,
+      "letterboxdRatingsCount": 41645,
       "letterboxdUrl": "https://letterboxd.com/film/buena-vista-social-club/",
       "tags": [],
       "cinemas": [
@@ -2004,7 +2292,7 @@
       "synopsis": "Private Investigator Philip Marlowe is hired by wealthy General Sternwood regarding a matter involving his youngest daughter Carmen. Before the complex case is over, Marlowe sees murder, blackmail, deception, and what might be love.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/n-K49CUaeto?rel=0&wmode=transparent",
       "letterboxdRating": 3.96,
-      "letterboxdRatingsCount": 99963,
+      "letterboxdRatingsCount": 99967,
       "letterboxdUrl": "https://letterboxd.com/film/the-big-sleep/",
       "tags": [],
       "cinemas": [
@@ -2037,7 +2325,7 @@
       "synopsis": "In the deep south during the 1930s, three escaped convicts search for hidden treasure while a relentless lawman pursues them.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/pi-KDvtUaGQ?rel=0&wmode=transparent",
       "letterboxdRating": 3.96,
-      "letterboxdRatingsCount": 581841,
+      "letterboxdRatingsCount": 581873,
       "letterboxdUrl": "https://letterboxd.com/film/o-brother-where-art-thou/",
       "tags": [],
       "cinemas": [
@@ -2069,7 +2357,7 @@
       "synopsis": "A lackadaisical handyman and aspiring novelist tries to support his younger girlfriend as she slowly succumbs to madness.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/lRvPEJsM3aE?rel=0&wmode=transparent",
       "letterboxdRating": 3.93,
-      "letterboxdRatingsCount": 41065,
+      "letterboxdRatingsCount": 41068,
       "letterboxdUrl": "https://letterboxd.com/film/betty-blue/",
       "tags": [],
       "cinemas": [
@@ -2100,9 +2388,9 @@
       ],
       "tagline": "Welcome to the Second Quarter Quell.",
       "synopsis": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Dr060OLTodE?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/hY6NjsnjRTw",
       "letterboxdRating": 3.92,
-      "letterboxdRatingsCount": 1767395,
+      "letterboxdRatingsCount": 1771107,
       "letterboxdUrl": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "tags": [
         "Xtremescreen",
@@ -2120,27 +2408,11 @@
       ],
       "sessions": [
         {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "10:15",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186333?cinemaId=0000000002",
-          "tags": []
-        },
-        {
           "cinema": "Hoyts Belconnen",
           "suburb": "Belconnen",
           "date": "2026-12-07",
           "time": "10:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374813",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "10:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015912",
           "tags": []
         },
         {
@@ -3229,7 +3501,7 @@
       "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/SzopCeFAWF0?rel=0&wmode=transparent",
       "letterboxdRating": 3.91,
-      "letterboxdRatingsCount": 28362,
+      "letterboxdRatingsCount": 28610,
       "letterboxdUrl": "https://letterboxd.com/film/elsinore/",
       "tags": [],
       "cinemas": [
@@ -3269,7 +3541,7 @@
       "synopsis": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/O05arcJjOd0?rel=0&wmode=transparent",
       "letterboxdRating": 3.88,
-      "letterboxdRatingsCount": 76430,
+      "letterboxdRatingsCount": 76457,
       "letterboxdUrl": "https://letterboxd.com/film/the-history-of-concrete/",
       "tags": [
         "Membership"
@@ -3291,9 +3563,41 @@
       ]
     },
     {
+      "id": "home-alone",
+      "title": "Home Alone",
+      "year": 1990,
+      "director": "Chris Columbus",
+      "runtime": 103,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/e6/mn/oi/ky/8IWPBT1rkAaI8Kpk5V3WfQRklJ7-0-600-0-900-crop.jpg?v=cb22d36a0e",
+      "genres": [
+        "Family",
+        "Comedy"
+      ],
+      "tagline": "A family comedy without the family.",
+      "synopsis": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/sptc2IcHnc4?rel=0&wmode=transparent",
+      "letterboxdRating": 3.87,
+      "letterboxdRatingsCount": 3212280,
+      "letterboxdUrl": "https://letterboxd.com/film/home-alone/",
+      "tags": [],
+      "cinemas": [
+        "Limelight Cinemas Tuggeranong"
+      ],
+      "sessions": [
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-19",
+          "time": "14:30",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/185402?cinemaId=0000000002",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "i-play-rocky",
       "title": "I Play Rocky",
-      "year": 2026,
+      "year": 2027,
       "director": "Peter Farrelly",
       "runtime": 128,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/7/0/2/2/8/1170228-i-play-rocky-0-600-0-900-crop.jpg?v=d568ec1f72",
@@ -3303,9 +3607,9 @@
       ],
       "tagline": "The true underdog story.",
       "synopsis": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/jq5oCjhQtIc?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/vvZI-mqaxHI",
       "letterboxdRating": 3.84,
-      "letterboxdRatingsCount": 132670,
+      "letterboxdRatingsCount": 132990,
       "letterboxdUrl": "https://letterboxd.com/film/i-play-rocky/",
       "tags": [
         "Xtremescreen",
@@ -3567,7 +3871,7 @@
       "synopsis": "Fashionable sorority queen Elle Woods has it all, but, she wants nothing more than to be Mrs. Warner Huntington III. But he dumps her before heading to Harvard Law School. Elle rallies all of her resources and gets into Harvard, determined to win him back. While there, she figures out that there is more to herself than just good looks.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/yBSVBk1Add0?rel=0&wmode=transparent",
       "letterboxdRating": 3.84,
-      "letterboxdRatingsCount": 2065182,
+      "letterboxdRatingsCount": 2065264,
       "letterboxdUrl": "https://letterboxd.com/film/legally-blonde/",
       "tags": [],
       "cinemas": [
@@ -3598,7 +3902,7 @@
       "synopsis": "After moving to a new town, troublemaking teen Jim Stark is supposed to have a clean slate, although being the new kid in town brings its own problems. While searching for some stability, Stark forms a bond with a disturbed classmate, Plato, and falls for local girl Judy. However, Judy is the girlfriend of neighborhood tough, Buzz. When Buzz violently confronts Jim and challenges him to a drag race, the new kid's real troubles begin.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/HWHH5TwEwtI?rel=0&wmode=transparent",
       "letterboxdRating": 3.82,
-      "letterboxdRatingsCount": 204340,
+      "letterboxdRatingsCount": 204346,
       "letterboxdUrl": "https://letterboxd.com/film/rebel-without-a-cause/",
       "tags": [],
       "cinemas": [
@@ -3631,7 +3935,7 @@
       "synopsis": "Polish immigrant Karol Karol finds himself out of a marriage, a job and a country when his French wife, Dominique, divorces him after six months due to his impotence. Forced to leave France after losing the business they jointly owned, Karol enlists fellow Polish expatriate Mikołaj to smuggle him back to their homeland.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/mfw46ZiSScw?rel=0&wmode=transparent",
       "letterboxdRating": 3.82,
-      "letterboxdRatingsCount": 176327,
+      "letterboxdRatingsCount": 176333,
       "letterboxdUrl": "https://letterboxd.com/film/three-colours-white/",
       "tags": [],
       "cinemas": [
@@ -3664,7 +3968,7 @@
       "synopsis": "Socially awkward Muriel Heslop wants nothing more than to get married. Unfortunately, due to her oppressive politician father, Muriel has never even been on a date. Ostracized by her more socially adept friends, Muriel runs into fellow outcast Rhonda Epinstalk, and the two move from their small Australian town to the big city of Sydney, where Muriel changes her name and begins the arduous task of redesigning her life to match her fantasies.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/JJVWXHRDqec?rel=0&wmode=transparent",
       "letterboxdRating": 3.79,
-      "letterboxdRatingsCount": 102882,
+      "letterboxdRatingsCount": 102887,
       "letterboxdUrl": "https://letterboxd.com/film/muriels-wedding/",
       "tags": [],
       "cinemas": [
@@ -3695,7 +3999,7 @@
       "synopsis": "Prim professor Immanuel Rath finds some of his students ogling racy photos of cabaret performer Lola Lola and visits a local club, The Blue Angel, in an attempt to catch them there. Seeing Lola perform, the teacher is filled with lust, eventually resigning his position at the school to marry the young woman. However, his marriage to a coquette -- whose job is to entice men -- proves to be more difficult than Rath imagined.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Lw6GJiGNO74?rel=0&wmode=transparent",
       "letterboxdRating": 3.79,
-      "letterboxdRatingsCount": 26319,
+      "letterboxdRatingsCount": 26318,
       "letterboxdUrl": "https://letterboxd.com/film/the-blue-angel/",
       "tags": [],
       "cinemas": [
@@ -3727,7 +4031,7 @@
       "synopsis": "1950s Saigon through the eyes of Mui, a Vietnamese servant girl. At 10 years-old, Mui leaves her village to work for an affluent, troubled family. As she comes of age, Mui finds work in the household of a pianist she has admired since childhood, and finds their relationship growing in complexity.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/xe9DorMzpEw?rel=0&wmode=transparent",
       "letterboxdRating": 3.78,
-      "letterboxdRatingsCount": 24220,
+      "letterboxdRatingsCount": 24221,
       "letterboxdUrl": "https://letterboxd.com/film/the-scent-of-green-papaya/",
       "tags": [],
       "cinemas": [
@@ -3759,7 +4063,7 @@
       "synopsis": "This psychedelic tour of life after death is seen entirely from the point of view of Oscar, a young American drug dealer and addict living in Tokyo with his prostitute sister, Linda. When Oscar is killed by police during a bust gone bad, his spirit journeys from the past -- where he sees his parents before their deaths -- to the present -- where he witnesses his own autopsy -- and then to the future, where he looks out for his sister from beyond the grave.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/HkPMjoUqYXU?rel=0&wmode=transparent",
       "letterboxdRating": 3.76,
-      "letterboxdRatingsCount": 279370,
+      "letterboxdRatingsCount": 279380,
       "letterboxdUrl": "https://letterboxd.com/film/enter-the-void/",
       "tags": [],
       "cinemas": [
@@ -3792,7 +4096,7 @@
       "synopsis": "Two lost souls visiting Tokyo -- the young, neglected wife of a photographer and a washed-up movie star shooting a TV commercial -- find an odd solace and pensive freedom to be real in each other's company, away from their lives in America.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/1s4YQqnbnM8?rel=0&wmode=transparent",
       "letterboxdRating": 3.74,
-      "letterboxdRatingsCount": 1662926,
+      "letterboxdRatingsCount": 1662999,
       "letterboxdUrl": "https://letterboxd.com/film/lost-in-translation/",
       "tags": [],
       "cinemas": [
@@ -3823,10 +4127,10 @@
         "Mystery"
       ],
       "tagline": "The taller the skyscrapers, the longer the shadows.",
-      "synopsis": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/oAmCTknTA6I?rel=0&wmode=transparent",
+      "synopsis": "Follows Raymund Gunn, the last human private detective, in a futuristic world inhabited by humans and aliens.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Lo0DJm3tTz0",
       "letterboxdRating": 3.73,
-      "letterboxdRatingsCount": 9114,
+      "letterboxdRatingsCount": 9251,
       "letterboxdUrl": "https://letterboxd.com/film/ray-gunn/",
       "tags": [
         "Membership"
@@ -3960,7 +4264,7 @@
       "synopsis": "In the name of economic recovery, the Brazilian Government created a perennial system of compulsory vertical isolation for seniors over 80 to be confined in a colony. Teca is 77 and lives in the village of Muriti, in the Amazon, when she is surprised by the announcement of the age reduction, including her age group. Cornered, Teca makes an intriguing journey hidden from the officers amidst rivers, boats and the underworld to clandestinely try to fulfill her last dream, to take a plane ride.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/nFQEUuodCQ0?rel=0&wmode=transparent",
       "letterboxdRating": 3.72,
-      "letterboxdRatingsCount": 72731,
+      "letterboxdRatingsCount": 72736,
       "letterboxdUrl": "https://letterboxd.com/film/the-blue-trail/",
       "tags": [
         "Membership"
@@ -3996,7 +4300,7 @@
       "synopsis": "Winner of the NEXT Innovator Award at the 2026 Sundance Film Festival, the heartwarming comedy, THE INCOMER, follows reclusive siblings Sandy (Grant O’Rourke, Outlander) and Isla (Gayle Rankin, GLOW) and the hilarious lengths they will employ to defend their breathtaking remote Scottish isle home from dreaded “incomers”.\n\nOne day, Daniel (Domhnall Gleeson, About Time), an awkward and socially inept council official arrives to evacuate the siblings. Bringing with him the strange mainland ways of laws, paperwork, veganism and internet wizardry, he turns their world upside down. As long-held beliefs begin to crumble, each of them must confront the truth, embrace change, and dare to imagine a life beyond the island while fighting to preserve the heritage they have sworn to defend.\n\nA vibrant, heartfelt and wonderfully weird, genre-defying fairytale that perfectly melds themes of love and loss with those of betrayal and beginnings, THE INCOMER is a prime example of deft storytelling meeting a perfect ensemble, with writer-director Louis Paxton beautifully exploring the delightfully strange dance that is human connection.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/iIwWrsIJUfI",
       "letterboxdRating": 3.71,
-      "letterboxdRatingsCount": 21939,
+      "letterboxdRatingsCount": 21948,
       "letterboxdUrl": "https://letterboxd.com/film/the-incomer/",
       "tags": [],
       "cinemas": [
@@ -4042,9 +4346,9 @@
       ],
       "tagline": null,
       "synopsis": "An affable fox hunter encounters a shape-shifting fox who offers him an opportunity to transform his partner into the perfect woman and in doing so take control. ",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/_XEZHlWlZ_o?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/_XEZHlWlZ_o",
       "letterboxdRating": 3.68,
-      "letterboxdRatingsCount": 6681,
+      "letterboxdRatingsCount": 6684,
       "letterboxdUrl": "https://letterboxd.com/film/the-fox-2025/",
       "tags": [
         "Membership",
@@ -4312,7 +4616,7 @@
       "synopsis": "After 6 years together, Mike's girlfriend leaves him, so he travels to LA to be a star. Six months on, he's still not doing very well— so a few of his friends try to reconnect him to the social scene and hopefully help him forget his failed relationship.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/SoNOlh_zCf8?rel=0&wmode=transparent",
       "letterboxdRating": 3.66,
-      "letterboxdRatingsCount": 92120,
+      "letterboxdRatingsCount": 92124,
       "letterboxdUrl": "https://letterboxd.com/film/swingers/",
       "tags": [],
       "cinemas": [
@@ -4333,8 +4637,8 @@
       "id": "wicker",
       "title": "Wicker",
       "year": 2026,
-      "director": "Eleanor Wilson, Alex Huston Fischer",
-      "runtime": 105,
+      "director": "Alex Huston Fischer, Eleanor Wilson",
+      "runtime": 106,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/0/8/9/2/1080892-wicker-0-600-0-900-crop.jpg?v=7bc9498e8b",
       "genres": [
         "Fantasy",
@@ -4342,10 +4646,10 @@
         "Romance"
       ],
       "tagline": "Marriage material.",
-      "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/kA9NfV4pM_Q?rel=0&wmode=transparent",
+      "synopsis": "Academy Award winner Olivia Colman and Golden Globe winner Alexander Skarsgård deliver wildly funny and wonderfully unexpected performances in Wicker, a fantastical and deliciously raunchy romantic comedy adapted from Ursula Wills-Jones’ acclaimed short story.\n\nIn a remote seaside village bound by tradition and small-minded convention, Fisherwoman (Colman) is relentlessly ridiculed for her single, unloved status. Fed up with her stuffy neighbours, she commissions the local Basketmaker to weave her the perfect husband from wicker.\n\nWhen her creation arrives beyond even her wildest dreams, their unconventional romance sends shockwaves through the village. Jealousies flare, passions ignite and the increasingly unhinged townspeople turn against the unlikely couple.\n\nBrought spectacularly to life through breathtaking cinematography from Academy Award winner Lol Crawley (The Brutalist), extraordinary visual effects from Joe Dunckley (Avatar) and Wētā Workshop, and an ensemble cast that embraces every glorious absurdity, Wicker is bold, strange, romantic and deeply human. A visually sumptuous celebration of desire, individuality and finding love in the most unexpected form.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/3FqCH-Q_3TM",
       "letterboxdRating": 3.65,
-      "letterboxdRatingsCount": 285864,
+      "letterboxdRatingsCount": 286043,
       "letterboxdUrl": "https://letterboxd.com/film/wicker/",
       "tags": [
         "Membership",
@@ -4358,14 +4662,6 @@
         "Palace Electric Cinema Canberra"
       ],
       "sessions": [
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186172?cinemaId=0000000002",
-          "tags": []
-        },
         {
           "cinema": "Dendy Canberra",
           "suburb": "Canberra City",
@@ -4541,7 +4837,7 @@
       "synopsis": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/fJH-wfSXnWg?rel=0&wmode=transparent",
       "letterboxdRating": 3.64,
-      "letterboxdRatingsCount": 64696,
+      "letterboxdRatingsCount": 64866,
       "letterboxdUrl": "https://letterboxd.com/film/the-further-mis-adventures-of-cliff-booth/",
       "tags": [
         "IMAX"
@@ -4550,16 +4846,6 @@
         "Dendy Canberra"
       ],
       "sessions": [
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/999628",
-          "tags": [
-            "IMAX"
-          ]
-        },
         {
           "cinema": "Dendy Canberra",
           "suburb": "Canberra City",
@@ -4633,6 +4919,70 @@
       ]
     },
     {
+      "id": "the-holiday",
+      "title": "The Holiday",
+      "year": 2006,
+      "director": "Nancy Meyers",
+      "runtime": 136,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/5/3/50953-the-holiday-0-600-0-900-crop.jpg?v=6fb4cb65e6",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "tagline": "It's Christmas Eve and we are going to go celebrate being young and being alive.",
+      "synopsis": "Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/NLVLsyE4uUA?rel=0&wmode=transparent",
+      "letterboxdRating": 3.64,
+      "letterboxdRatingsCount": 1139974,
+      "letterboxdUrl": "https://letterboxd.com/film/the-holiday/",
+      "tags": [],
+      "cinemas": [
+        "Dendy Canberra"
+      ],
+      "sessions": [
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-10",
+          "time": "13:15",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1009504",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-11",
+          "time": "10:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1009505",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-13",
+          "time": "10:00",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1009450",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-13",
+          "time": "15:40",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1009451",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-15",
+          "time": "18:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1009506",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "queen-kelly::rep",
       "title": "Queen Kelly",
       "year": 1932,
@@ -4665,6 +5015,79 @@
       ]
     },
     {
+      "id": "primetime",
+      "title": "Primetime",
+      "year": 2026,
+      "director": "Lance Oppenheim",
+      "runtime": 110,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/2/0/1/9/1262019-primetime-2026-0-600-0-900-crop.jpg?v=41640d6988",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Crime"
+      ],
+      "tagline": "Are you ready to make television history?",
+      "synopsis": "Rated MA15+\n\nIn 2006, ambitious television journalist Chris Hansen (Robert Pattinson) sets out to make history with a groundbreaking Dateline NBC investigation. As To Catch a Predator becomes a cultural phenomenon, Hansen’s confrontations with adults attempting to meet minors transform true-crime television and propel him into the national spotlight. But behind the sensational ratings and growing fame, questions emerge about ethics, responsibility and the dangerous line between investigative journalism and entertainment.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/mK1ZEQIaYRA",
+      "letterboxdRating": 3.61,
+      "letterboxdRatingsCount": 1403907,
+      "letterboxdUrl": "https://letterboxd.com/film/primetime-2026/",
+      "tags": [],
+      "cinemas": [
+        "Dendy Canberra"
+      ],
+      "sessions": [
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-07",
+          "time": "15:45",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015939",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-07",
+          "time": "21:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015964",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-08",
+          "time": "15:45",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015993",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-08",
+          "time": "21:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016018",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-09",
+          "time": "15:45",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016047",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-09",
+          "time": "21:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016071",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "a-scanner-darkly::rep",
       "title": "A Scanner Darkly",
       "year": 2006,
@@ -4680,7 +5103,7 @@
       "synopsis": "An undercover cop in a not-too-distant future becomes involved with a dangerous new drug and begins to lose his own identity as a result.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/VUB4s-bHHoQ?rel=0&wmode=transparent",
       "letterboxdRating": 3.6,
-      "letterboxdRatingsCount": 113103,
+      "letterboxdRatingsCount": 113104,
       "letterboxdUrl": "https://letterboxd.com/film/a-scanner-darkly/",
       "tags": [],
       "cinemas": [
@@ -4711,7 +5134,7 @@
       "synopsis": "Plagued by an abusive childhood, a woman finds escape in competitive swimming, sexual experimentation, toxic relationships, and addiction before ultimately finding her voice through writing.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Og1hVn5umZI?rel=0&wmode=transparent",
       "letterboxdRating": 3.6,
-      "letterboxdRatingsCount": 55499,
+      "letterboxdRatingsCount": 55503,
       "letterboxdUrl": "https://letterboxd.com/film/the-chronology-of-water/",
       "tags": [
         "Membership"
@@ -4733,8 +5156,44 @@
       ]
     },
     {
-      "id": "ramayana-rise-of-a-legend-hindi-eng-sub",
-      "title": "Ramayana: Rise Of A Legend (Hindi, Eng Sub)",
+      "id": "bad-apples",
+      "title": "Bad Apples",
+      "year": 2026,
+      "director": "Jonatan Etzler",
+      "runtime": 100,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/3/3/3/1/1083331-bad-apples-2025-0-600-0-900-crop.jpg?v=046d341280",
+      "genres": [
+        "Thriller",
+        "Comedy"
+      ],
+      "tagline": "It only takes one",
+      "synopsis": "How far would you go for a little peace and quiet? Academy Award nominee Saoirse Ronan (Blitz, The Outrun) leads BAD APPLES, a wickedly dark and deliciously twisted satire where one teacher discovers that a very bad decision can have surprisingly good consequences.\n\nMaria (Ronan) is a well-meaning primary school teacher struggling with one relentlessly disruptive student, Danny. With her classroom spiralling out of control and little support around her, an increasingly desperate Maria makes a series of questionable choices that somehow end with Danny locked inside her home…\n\nHorrified by what she’s done, Maria plans to put things right. There’s just one problem: without Danny, her classroom begins to flourish. The students are happier, the parents are thrilled and suddenly everyone thinks Maria is doing an exceptional job.\n\nAlso starring Jacob Anderson, Rakie Ayola and Robert Emms (The Choral), BAD APPLES is deliciously uncomfortable and increasingly twisted, turning one impossible predicament into a sharp examination of how easily doing the wrong thing can start to feel right.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/FIdT_iZBKNU",
+      "letterboxdRating": 3.56,
+      "letterboxdRatingsCount": 105691,
+      "letterboxdUrl": "https://letterboxd.com/film/bad-apples-2025/",
+      "tags": [
+        "Membership"
+      ],
+      "cinemas": [
+        "ANU Film Group"
+      ],
+      "sessions": [
+        {
+          "cinema": "ANU Film Group",
+          "suburb": "Acton",
+          "date": "2027-02-06",
+          "time": "17:00",
+          "bookingUrl": "https://anufg.org.au/filminfo/20270206.html#film-5708",
+          "tags": [
+            "Membership"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ramayana-rise-of-a-legend",
+      "title": "Ramayana: Rise Of A Legend",
       "year": 2026,
       "director": "Nitesh Tiwari",
       "runtime": 208,
@@ -4746,12 +5205,16 @@
       ],
       "tagline": "Our truth. Our history",
       "synopsis": "The story of Rama, a prince bound by sacrifice; Ravana, an immortal king driven by vengeance; and the prophecy that binds their fates together.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/AYkPRN874m8?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=ah8b0yOCYWw",
       "letterboxdRating": 3.54,
-      "letterboxdRatingsCount": 80428,
+      "letterboxdRatingsCount": 80439,
       "letterboxdUrl": "https://letterboxd.com/film/ramayana-rise-of-a-legend/",
-      "tags": [],
+      "tags": [
+        "Hindi, Eng Sub",
+        "Hindi"
+      ],
       "cinemas": [
+        "Dendy Canberra",
         "Hoyts Belconnen"
       ],
       "sessions": [
@@ -4761,7 +5224,19 @@
           "date": "2026-12-07",
           "time": "16:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374838",
-          "tags": []
+          "tags": [
+            "Hindi, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-07",
+          "time": "20:10",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015955",
+          "tags": [
+            "Hindi"
+          ]
         },
         {
           "cinema": "Hoyts Belconnen",
@@ -4769,7 +5244,19 @@
           "date": "2026-12-08",
           "time": "16:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374791",
-          "tags": []
+          "tags": [
+            "Hindi, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-08",
+          "time": "20:10",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016009",
+          "tags": [
+            "Hindi"
+          ]
         },
         {
           "cinema": "Hoyts Belconnen",
@@ -4777,7 +5264,19 @@
           "date": "2026-12-09",
           "time": "16:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374744",
-          "tags": []
+          "tags": [
+            "Hindi, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-09",
+          "time": "20:10",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016062",
+          "tags": [
+            "Hindi"
+          ]
         }
       ]
     },
@@ -4785,7 +5284,7 @@
       "id": "boss-cat",
       "title": "Boss Cat",
       "year": 2026,
-      "director": "Genevieve Clay-Smith",
+      "director": "Genevieve Clay Smith",
       "runtime": 99,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/5/1/3/0/0/1551300-boss-cat-0-600-0-900-crop.jpg?v=4aba719586",
       "genres": [
@@ -4794,7 +5293,7 @@
       ],
       "tagline": "Step up and be a boss.",
       "synopsis": "After her mother dies, a woman with Trisomy 21 (Down Syndrome) must campaign against the plans of her estranged grandmother to sell the family home and send her away.  ",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/lft4KUoTz7E?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/z26BEUxKWOY",
       "letterboxdRating": 3.53,
       "letterboxdRatingsCount": 215,
       "letterboxdUrl": "https://letterboxd.com/film/boss-cat/",
@@ -4817,14 +5316,6 @@
           "tags": [
             "OPEN CAPTION"
           ]
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186207?cinemaId=0000000002",
-          "tags": []
         },
         {
           "cinema": "Dendy Canberra",
@@ -5024,7 +5515,7 @@
       "synopsis": "Eight very different couples deal with their love lives in various loosely interrelated tales all set during a frantic month before Christmas in London.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/r3mJrSA1x5s?rel=0&wmode=transparent",
       "letterboxdRating": 3.52,
-      "letterboxdRatingsCount": 1352785,
+      "letterboxdRatingsCount": 1353213,
       "letterboxdUrl": "https://letterboxd.com/film/love-actually/",
       "tags": [],
       "cinemas": [
@@ -5054,9 +5545,9 @@
       ],
       "tagline": "A life. In pieces.",
       "synopsis": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road.\n\n",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/I6tMFYT9s7E?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/I6tMFYT9s7E",
       "letterboxdRating": 3.5,
-      "letterboxdRatingsCount": 42289,
+      "letterboxdRatingsCount": 43281,
       "letterboxdUrl": "https://letterboxd.com/film/behemoth-2026/",
       "tags": [],
       "cinemas": [
@@ -5066,14 +5557,6 @@
         "Palace Electric Cinema Canberra"
       ],
       "sessions": [
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "10:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015916",
-          "tags": []
-        },
         {
           "cinema": "Hoyts Belconnen",
           "suburb": "Belconnen",
@@ -5436,7 +5919,7 @@
       "synopsis": "An aging Hong Kong couple move to Australia with their two youngest sons. They stay with a daughter who has already begun a successful career. Meanwhile their eldest daughter lives in Germany and their eldest son remains in Hong Kong. The film explores the different ways the family members cope with isolation and alienation.",
       "trailerEmbed": null,
       "letterboxdRating": 3.49,
-      "letterboxdRatingsCount": 726,
+      "letterboxdRatingsCount": 724,
       "letterboxdUrl": "https://letterboxd.com/film/floating-life/",
       "tags": [],
       "cinemas": [
@@ -5467,7 +5950,7 @@
       "synopsis": "Fresh to Las Vegas with no connections, Nomi Malone takes a job as an exotic dancer. Her talents are quickly noticed by Cristal, a headlining dancer who senses an opportunity to bolster her own act. But Nomi won’t play second fiddle and soon begins her venomous path to the top, ruthlessly backstabbing anyone who gets in her way.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/kDJdLxpdU40?rel=0&wmode=transparent",
       "letterboxdRating": 3.47,
-      "letterboxdRatingsCount": 224522,
+      "letterboxdRatingsCount": 224530,
       "letterboxdUrl": "https://letterboxd.com/film/showgirls/",
       "tags": [],
       "cinemas": [
@@ -5500,7 +5983,7 @@
       "synopsis": "When a fishing boat, the Rose of Nevada, lost with all hands 30 years ago, mysteriously reappears in the old harbour of a forgotten Cornish village, for those who remember, it’s surely a sign. The boat must go out to sea again and maybe then the luck of the devastated village will turn. Young father Nick and enigmatic newcomer Liam join captain Murgey, and they head to sea. But when they return, satisfied with their haul, something is amiss – they’ve slipped back in time, and the villagers greet them as if they are the original crew.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/3v-DLPMztqs?rel=0&wmode=transparent",
       "letterboxdRating": 3.47,
-      "letterboxdRatingsCount": 42327,
+      "letterboxdRatingsCount": 42339,
       "letterboxdUrl": "https://letterboxd.com/film/rose-of-nevada/",
       "tags": [
         "Membership"
@@ -5522,6 +6005,39 @@
       ]
     },
     {
+      "id": "elf",
+      "title": "Elf",
+      "year": 2003,
+      "director": "Jon Favreau",
+      "runtime": 97,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/na/qh/1q/84/lJqIgDqRr3nw3PiGu7ESCANCs9I-0-600-0-900-crop.jpg?v=fa8da1bae4",
+      "genres": [
+        "Fantasy",
+        "Family",
+        "Comedy"
+      ],
+      "tagline": "Discover your inner elf.",
+      "synopsis": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/14o38xfHlXc?rel=0&wmode=transparent",
+      "letterboxdRating": 3.45,
+      "letterboxdRatingsCount": 1185496,
+      "letterboxdUrl": "https://letterboxd.com/film/elf/",
+      "tags": [],
+      "cinemas": [
+        "Limelight Cinemas Tuggeranong"
+      ],
+      "sessions": [
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-12",
+          "time": "14:30",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/185403?cinemaId=0000000002",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "the-only-living-pickpocket-in-new-york::2026",
       "title": "The Only Living Pickpocket in New York",
       "year": 2026,
@@ -5537,7 +6053,7 @@
       "synopsis": "From director Noah Segan (Blood Relatives) comes the crime-drama, THE ONLY LIVING PICKPOCKET IN NEW YORK, an unexpectedly poignant reflection on an aging criminal out of time, in more ways than one.\n\nHarry Lehman (Emmy winner John Turturro) is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.\n\nFeaturing a standout supporting cast, including Emmy nominee Giancarlo Esposito, Golden Globe winner Steve Buscemi, Academy Award winner Jamie Lee Curtis and Emmy winner Tatiana Maslany, THE ONLY LIVING PICKPOCKET IN NEW YORK is a powerful blend of old-style filmmaking filled with complexity and infused with irony. Turturro delivers a mesmerizing, soulful, charming, and reflective performance filled with sadness, grace and a sly defiance, with many calling it one of his greatest.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/By5Yh0Y_h_M",
       "letterboxdRating": 3.44,
-      "letterboxdRatingsCount": 51569,
+      "letterboxdRatingsCount": 51589,
       "letterboxdUrl": "https://letterboxd.com/film/the-only-living-pickpocket-in-new-york/",
       "tags": [
         "RECLINER"
@@ -5630,7 +6146,7 @@
       "synopsis": "A victim of his own anger, the Kid is a Minneapolis musician on the rise with his band, the Revolution, escaping a tumultuous home life through music. While trying to avoid making the same mistakes as his truculent father, the Kid navigates the club scene and a rocky relationship with a captivating singer, Apollonia. But another musician, Morris, looks to steal the Kid's spotlight -- and his girl.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/fzp2HP4gaJ0?rel=0&wmode=transparent",
       "letterboxdRating": 3.43,
-      "letterboxdRatingsCount": 53967,
+      "letterboxdRatingsCount": 53969,
       "letterboxdUrl": "https://letterboxd.com/film/purple-rain/",
       "tags": [],
       "cinemas": [
@@ -5756,9 +6272,9 @@
       ],
       "tagline": "Before he was Scrooge, he was…",
       "synopsis": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/D-n-lqKVr78?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/lFG4AoncKIU?si=kISSmQ7MR5MSEIYL",
       "letterboxdRating": 3.2,
-      "letterboxdRatingsCount": 148039,
+      "letterboxdRatingsCount": 148347,
       "letterboxdUrl": "https://letterboxd.com/film/ebenezer-2026/",
       "tags": [],
       "cinemas": [
@@ -5846,7 +6362,7 @@
       "synopsis": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/1dyCLoB0-nA?rel=0&wmode=transparent",
       "letterboxdRating": 3.2,
-      "letterboxdRatingsCount": 218712,
+      "letterboxdRatingsCount": 218962,
       "letterboxdUrl": "https://letterboxd.com/film/whalefall/",
       "tags": [
         "Membership"
@@ -5882,7 +6398,7 @@
       "synopsis": "Two-time Academy Award-winning filmmaker Pedro Almodóvar (Pain and Glory, Talk to Her) returns to Spanish-language cinema with BITTER CHRISTMAS, a visually sumptuous, wickedly witty and intricately layered tragicomedy that blurs the boundaries between life, art and fiction.\n\nWhen advertising director Elsa (Bárbara Lennie) loses her mother, she buries herself in work rather than confronting her grief. Pushed to breaking point, she escapes Madrid for the volcanic landscapes of Lanzarote with her friend Patricia (Victoria Luengo), where personal heartbreak and creative inspiration begin to intertwine. Meanwhile, acclaimed filmmaker Raúl (Leonardo Sbaraglia), struggling with a creative crisis, begins writing a screenplay inspired by the tragedy of a close collaborator, imagining a woman whose life increasingly mirrors his own.\n\nAs their parallel stories fold into one another, intimate relationships become artistic material, exposing the uncomfortable consequences of turning real lives into fiction. Featuring an acclaimed ensemble including Aitana Sánchez-Gijón, Patrick Criado, Milena Smit and Quim Gutiérrez, BITTER CHRISTMAS is Almodóvar at his most playful and provocative, a dazzling exploration of grief, desire and the irresistible urge to transform life into art.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/R-9dlnkY448",
       "letterboxdRating": 3.14,
-      "letterboxdRatingsCount": 73202,
+      "letterboxdRatingsCount": 73225,
       "letterboxdUrl": "https://letterboxd.com/film/bitter-christmas/",
       "tags": [],
       "cinemas": [
@@ -5929,9 +6445,9 @@
       ],
       "tagline": "It's Buddy!",
       "synopsis": "Set inside a children’s television show gone horribly wrong.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/bj7LulOkqUM?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/48KzWN78pXw",
       "letterboxdRating": 3.07,
-      "letterboxdRatingsCount": 462679,
+      "letterboxdRatingsCount": 462917,
       "letterboxdUrl": "https://letterboxd.com/film/buddy-2026/",
       "tags": [],
       "cinemas": [
@@ -5978,9 +6494,9 @@
       ],
       "tagline": "Every family has its traditions.",
       "synopsis": "This November, comedy icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Niro reunite, joined by Grammy winner and Oscar® nominee Ariana Grande. ",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/9CKu3WoMYCg?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Sd7M-9B_40I",
       "letterboxdRating": 3.04,
-      "letterboxdRatingsCount": 133993,
+      "letterboxdRatingsCount": 134706,
       "letterboxdUrl": "https://letterboxd.com/film/focker-in-law/",
       "tags": [
         "Xtremescreen",
@@ -6015,30 +6531,6 @@
           "tags": [
             "Xtremescreen"
           ]
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186302?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "10:30",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186397?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "10:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015913",
-          "tags": []
         },
         {
           "cinema": "Limelight Cinemas Tuggeranong",
@@ -6689,6 +7181,435 @@
       ]
     },
     {
+      "id": "hexed",
+      "title": "Disney's Hexed",
+      "year": 2026,
+      "director": "Jason Hand, Josie Trinidad",
+      "runtime": 109,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/1/3/2/3/5/1413235-hexed-2026-0-600-0-900-crop.jpg?v=89ca8f7bf6",
+      "genres": [
+        "Family",
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "tagline": "Something is happening to Billie...",
+      "synopsis": "“Disney’s Hexed,” an impulsive and unconventional teenage girl named Billie discovers secret magical abilities.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/T3o9J8kC-MY",
+      "letterboxdRating": 3.03,
+      "letterboxdRatingsCount": 47238,
+      "letterboxdUrl": "https://letterboxd.com/film/hexed-2026/",
+      "tags": [
+        "D-BOX",
+        "Xtremescreen"
+      ],
+      "cinemas": [
+        "Dendy Canberra",
+        "Hoyts Belconnen",
+        "Hoyts Woden",
+        "Limelight Cinemas Tuggeranong"
+      ],
+      "sessions": [
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-07",
+          "time": "10:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374810",
+          "tags": [
+            "D-BOX"
+          ]
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-07",
+          "time": "10:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356627",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-07",
+          "time": "11:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374819",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-07",
+          "time": "12:15",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186173?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-07",
+          "time": "12:20",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186367?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-07",
+          "time": "13:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015930",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-07",
+          "time": "13:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374828",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-07",
+          "time": "13:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356640",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-07",
+          "time": "14:25",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186174?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-07",
+          "time": "15:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374831",
+          "tags": [
+            "Xtremescreen"
+          ]
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-07",
+          "time": "16:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356649",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-07",
+          "time": "16:50",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186369?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-07",
+          "time": "18:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374843",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-07",
+          "time": "18:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356655",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-07",
+          "time": "19:00",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186370?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-08",
+          "time": "10:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374763",
+          "tags": [
+            "D-BOX"
+          ]
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-08",
+          "time": "10:10",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186272?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-08",
+          "time": "10:45",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015971",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-08",
+          "time": "11:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374772",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-08",
+          "time": "11:15",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186371?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-08",
+          "time": "12:05",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186178?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-08",
+          "time": "13:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015984",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-08",
+          "time": "13:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374781",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-08",
+          "time": "13:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356779",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-08",
+          "time": "14:15",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186179?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-08",
+          "time": "15:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374784",
+          "tags": [
+            "Xtremescreen"
+          ]
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-08",
+          "time": "16:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356804",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-08",
+          "time": "16:30",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186373?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-08",
+          "time": "18:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374796",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-08",
+          "time": "18:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356799",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-08",
+          "time": "18:45",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186410?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-09",
+          "time": "10:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374716",
+          "tags": [
+            "D-BOX"
+          ]
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-09",
+          "time": "10:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356589",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-09",
+          "time": "10:00",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186251?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-09",
+          "time": "10:45",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016026",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-09",
+          "time": "11:15",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186374?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-09",
+          "time": "11:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374725",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-09",
+          "time": "12:15",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186183?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-09",
+          "time": "13:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016039",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-09",
+          "time": "13:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356602",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-09",
+          "time": "14:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374734",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-09",
+          "time": "14:25",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186184?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-09",
+          "time": "15:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374737",
+          "tags": [
+            "Xtremescreen"
+          ]
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-09",
+          "time": "16:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356611",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-09",
+          "time": "16:30",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186376?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-09",
+          "time": "18:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356617",
+          "tags": []
+        },
+        {
+          "cinema": "Limelight Cinemas Tuggeranong",
+          "suburb": "Greenway",
+          "date": "2026-12-09",
+          "time": "18:40",
+          "bookingUrl": "https://book.limelightcinemas.com.au/session/186377?cinemaId=0000000002",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-09",
+          "time": "19:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374749",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "the-pink-panther::rep",
       "title": "The Pink Panther",
       "year": 2006,
@@ -6706,7 +7627,7 @@
       "synopsis": "When the coach of the France football team is killed by a poisoned dart in the stadium at the end of a game, and his huge, expensive ring with the Pink Panther diamond disappears, the ambitious Chief Inspector Dreyfus assigns the worst police inspector – Jacques Clouseau – to the case.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/er7sxi-ur1A?rel=0&wmode=transparent",
       "letterboxdRating": 2.97,
-      "letterboxdRatingsCount": 164974,
+      "letterboxdRatingsCount": 164980,
       "letterboxdUrl": "https://letterboxd.com/film/the-pink-panther/",
       "tags": [],
       "cinemas": [
@@ -6737,9 +7658,9 @@
       ],
       "tagline": "Rise or die.",
       "synopsis": "Andrew Garfield stars as the legendary leader of a ferocious rebellion against the tyranny of King Richard II. As war burns across England, he forms an army of the people to face the King’s might in a fight for justice and survival.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/ZVkrhHebz1Q?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/H6WCVhHqljo",
       "letterboxdRating": 2.82,
-      "letterboxdRatingsCount": 81027,
+      "letterboxdRatingsCount": 81053,
       "letterboxdUrl": "https://letterboxd.com/film/the-uprising-2026/",
       "tags": [
         "RECLINER"
@@ -6752,14 +7673,6 @@
         "Palace Electric Cinema Canberra"
       ],
       "sessions": [
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "10:10",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186238?cinemaId=0000000002",
-          "tags": []
-        },
         {
           "cinema": "Hoyts Woden",
           "suburb": "Phillip",
@@ -7051,9 +7964,9 @@
       ],
       "tagline": "...and to all a good fight.",
       "synopsis": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen overrunning the town's mall.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/FmM2giDwLAE?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/pu0eo60zPQQ",
       "letterboxdRating": 2.81,
-      "letterboxdRatingsCount": 14310,
+      "letterboxdRatingsCount": 14713,
       "letterboxdUrl": "https://letterboxd.com/film/violent-night-2/",
       "tags": [
         "D-BOX",
@@ -7067,22 +7980,6 @@
         "Limelight Cinemas Tuggeranong"
       ],
       "sessions": [
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186412?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "10:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015915",
-          "tags": []
-        },
         {
           "cinema": "Hoyts Woden",
           "suburb": "Phillip",
@@ -7470,7 +8367,7 @@
       "synopsis": "A weapon systems engineer and former Green Beret protects his Wyoming neighbors against a ruthless corporation threatening their rural community.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/UKaWzMf9Ybc?rel=0&wmode=transparent",
       "letterboxdRating": 2.59,
-      "letterboxdRatingsCount": 6222,
+      "letterboxdRatingsCount": 6224,
       "letterboxdUrl": "https://letterboxd.com/film/ghost-soldier/",
       "tags": [],
       "cinemas": [
@@ -7517,7 +8414,7 @@
       ],
       "tagline": "Meet your doom.",
       "synopsis": "The Avengers, Wakandans, Fantastic Four, New Avengers, and the original X-Men team up to face the formidable villain, Doctor Doom.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Wb8Tq_HD4E8?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Uk_NbFMn5FM",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": "https://letterboxd.com/film/avengers-doomsday/",
@@ -13157,14 +14054,14 @@
     {
       "id": "dune-part-three",
       "title": "Dune: Part Three",
-      "year": null,
+      "year": 2026,
       "director": null,
       "runtime": -1,
       "poster": "https://imgix.hoyts.com.au/mx/posters/au/dune-part-three-25e7dad7.jpg",
       "genres": [],
       "tagline": null,
       "synopsis": "Dune: Part Three delivers the final chapter of Denis Villeneuve’s acclaimed sci‑fi trilogy.",
-      "trailerEmbed": null,
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/nuGDxthobZY",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": null,
@@ -15144,445 +16041,6 @@
       ]
     },
     {
-      "id": "disney-s-hexed",
-      "title": "Disney's Hexed",
-      "year": null,
-      "director": null,
-      "runtime": 109,
-      "poster": "https://imgix.hoyts.com.au/mx/posters/au/disneys-hexed-24c4150a.jpg",
-      "genres": [],
-      "tagline": null,
-      "synopsis": "“Disney’s Hexed,” an impulsive and unconventional teenage girl named Billie discovers secret magical abilities.",
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "D-BOX",
-        "Xtremescreen"
-      ],
-      "cinemas": [
-        "Dendy Canberra",
-        "Hoyts Belconnen",
-        "Hoyts Woden",
-        "Limelight Cinemas Tuggeranong"
-      ],
-      "sessions": [
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374810",
-          "tags": [
-            "D-BOX"
-          ]
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356627",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "10:10",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186268?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "10:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015917",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-07",
-          "time": "11:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374819",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "12:15",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186173?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "12:20",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186367?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "13:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015930",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-07",
-          "time": "13:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374828",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-07",
-          "time": "13:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356640",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "14:25",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186174?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-07",
-          "time": "15:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374831",
-          "tags": [
-            "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-07",
-          "time": "16:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356649",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "16:50",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186369?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-07",
-          "time": "18:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374843",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-07",
-          "time": "18:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356655",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "19:00",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186370?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374763",
-          "tags": [
-            "D-BOX"
-          ]
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-08",
-          "time": "10:10",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186272?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-08",
-          "time": "10:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015971",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-08",
-          "time": "11:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374772",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-08",
-          "time": "11:15",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186371?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-08",
-          "time": "12:05",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186178?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-08",
-          "time": "13:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015984",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-08",
-          "time": "13:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374781",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-08",
-          "time": "13:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356779",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-08",
-          "time": "14:15",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186179?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-08",
-          "time": "15:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374784",
-          "tags": [
-            "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-08",
-          "time": "16:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356804",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-08",
-          "time": "16:30",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186373?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-08",
-          "time": "18:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374796",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-08",
-          "time": "18:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356799",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-08",
-          "time": "18:45",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186410?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-09",
-          "time": "10:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374716",
-          "tags": [
-            "D-BOX"
-          ]
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-09",
-          "time": "10:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356589",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-09",
-          "time": "10:00",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186251?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-09",
-          "time": "10:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016026",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-09",
-          "time": "11:15",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186374?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-09",
-          "time": "11:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374725",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-09",
-          "time": "12:15",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186183?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-09",
-          "time": "13:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016039",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-09",
-          "time": "13:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356602",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-09",
-          "time": "14:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374734",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-09",
-          "time": "14:25",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186184?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-09",
-          "time": "15:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374737",
-          "tags": [
-            "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-09",
-          "time": "16:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356611",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-09",
-          "time": "16:30",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186376?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-09",
-          "time": "18:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356617",
-          "tags": []
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-09",
-          "time": "18:40",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186377?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-09",
-          "time": "19:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374749",
-          "tags": []
-        }
-      ]
-    },
-    {
       "id": "jumanji-open-world",
       "title": "Jumanji: Open World",
       "year": null,
@@ -15956,7 +16414,7 @@
       "id": "above-the-below",
       "title": "Above The Below",
       "year": 2026,
-      "director": "Martin Owen, Idris Elba",
+      "director": "Idris Elba, Martin Owen",
       "runtime": 86,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/3/8/2/4/1083824-above-the-below-0-600-0-900-crop.jpg?v=0c3208054c",
       "genres": [
@@ -15966,7 +16424,7 @@
       ],
       "tagline": "Rise to survive.",
       "synopsis": "A trio of astronauts survive a destructive re-entry to Earth and find that they are cut off from the world.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/uO4wsV7HEUY?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/T9hlzHwn_h0",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": "https://letterboxd.com/film/above-the-below/",
@@ -16091,256 +16549,152 @@
       ]
     },
     {
-      "id": "spider-man-brand-new-brand-new-day",
-      "title": "Spider-Man: (Brand New) Brand New Day",
-      "year": null,
-      "director": null,
-      "runtime": 152,
-      "poster": "https://imgix.hoyts.com.au/mx/posters/au/spider-man-brand-new-brand-new-day-023d36c6.jpg",
-      "genres": [],
+      "id": "maatrubhumi-may-war-rest-in-peace",
+      "title": "Maatrubhumi: May War Rest in Peace",
+      "year": 2026,
+      "director": "Apoorva Lakhia",
+      "runtime": 162,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/5/2/8/1/6/1352816-maatrubhumi-0-600-0-900-crop.jpg?v=4d936867d4",
+      "genres": [
+        "Drama",
+        "Action",
+        "History"
+      ],
       "tagline": null,
-      "synopsis": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him.",
-      "trailerEmbed": null,
+      "synopsis": "“The supreme art of war is to subdue the enemy without fighting.”  Sun Tzu\r\nMAATRUBHUMI: MAY WAR REST IN PEACE is a story of extraordinary courage on the battlefield.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/iKxTJTd4aoQ?si=rdXksyiP-Z5XPZJr",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
+      "letterboxdUrl": "https://letterboxd.com/film/maatrubhumi-may-war-rest-in-peace/",
       "tags": [
-        "Xtremescreen"
+        "Hindi, Eng Sub",
+        "Hindi"
       ],
       "cinemas": [
+        "Dendy Canberra",
         "Hoyts Belconnen",
-        "Hoyts Woden",
-        "Limelight Cinemas Tuggeranong"
-      ],
-      "sessions": [
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-07",
-          "time": "13:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356828",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-07",
-          "time": "14:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374829",
-          "tags": [
-            "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374839",
-          "tags": [
-            "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356651",
-          "tags": [
-            "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186241?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-08",
-          "time": "13:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356829",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-08",
-          "time": "18:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374792",
-          "tags": [
-            "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-08",
-          "time": "18:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356786",
-          "tags": [
-            "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-08",
-          "time": "18:00",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186245?cinemaId=0000000002",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-09",
-          "time": "14:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374735",
-          "tags": [
-            "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-09",
-          "time": "18:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374745",
-          "tags": [
-            "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-09",
-          "time": "18:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356613",
-          "tags": [
-            "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-09",
-          "time": "18:00",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/186250?cinemaId=0000000002",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "the-odyssey",
-      "title": "The Odyssey",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://indy-systems.imgix.net/em3cee6u7ajua9ou50vvkrg3zgr4",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Dendy Canberra"
+        "Hoyts Woden"
       ],
       "sessions": [
         {
           "cinema": "Dendy Canberra",
           "suburb": "Canberra City",
-          "date": "2026-12-10",
-          "time": "10:00",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015590",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-10",
-          "time": "19:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1014420",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-11",
-          "time": "10:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015594",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-11",
-          "time": "20:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015593",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-12",
+          "date": "2026-12-07",
           "time": "13:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1014400",
-          "tags": []
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015911",
+          "tags": [
+            "Hindi"
+          ]
         },
         {
           "cinema": "Dendy Canberra",
           "suburb": "Canberra City",
-          "date": "2026-12-12",
-          "time": "20:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1014402",
-          "tags": []
+          "date": "2026-12-07",
+          "time": "20:45",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015943",
+          "tags": [
+            "Hindi"
+          ]
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-07",
+          "time": "21:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356659",
+          "tags": [
+            "Hindi, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-07",
+          "time": "21:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374851",
+          "tags": [
+            "Hindi, Eng Sub"
+          ]
         },
         {
           "cinema": "Dendy Canberra",
           "suburb": "Canberra City",
-          "date": "2026-12-13",
-          "time": "13:00",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1014403",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-13",
-          "time": "19:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1014405",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-14",
-          "time": "10:00",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015589",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-14",
-          "time": "19:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015588",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-15",
+          "date": "2026-12-08",
           "time": "10:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1014415",
-          "tags": []
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015965",
+          "tags": [
+            "Hindi"
+          ]
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-08",
+          "time": "17:00",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015997",
+          "tags": [
+            "Hindi"
+          ]
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-08",
+          "time": "21:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356800",
+          "tags": [
+            "Hindi, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-08",
+          "time": "21:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374804",
+          "tags": [
+            "Hindi, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-09",
+          "time": "13:45",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016020",
+          "tags": [
+            "Hindi"
+          ]
+        },
+        {
+          "cinema": "Dendy Canberra",
+          "suburb": "Canberra City",
+          "date": "2026-12-09",
+          "time": "20:30",
+          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016051",
+          "tags": [
+            "Hindi"
+          ]
+        },
+        {
+          "cinema": "Hoyts Woden",
+          "suburb": "Phillip",
+          "date": "2026-12-09",
+          "time": "21:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356621",
+          "tags": [
+            "Hindi, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-09",
+          "time": "21:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374757",
+          "tags": [
+            "Hindi, Eng Sub"
+          ]
         }
       ]
     },
@@ -16466,113 +16820,49 @@
       ]
     },
     {
-      "id": "maatrubhumi-may-war-rest-in-peace-hindi-eng-sub",
-      "title": "Maatrubhumi: May War Rest in Peace (Hindi, Eng Sub)",
+      "id": "eetha",
+      "title": "Eetha",
       "year": 2026,
-      "director": "Apoorva Lakhia",
-      "runtime": 162,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/5/2/8/1/6/1352816-maatrubhumi-0-600-0-900-crop.jpg?v=4d936867d4",
+      "director": "Laxman Utekar",
+      "runtime": 180,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/6/6/4/1/2/1366412-eetha-0-600-0-900-crop.jpg?v=9b88db618f",
       "genres": [
-        "Drama",
-        "Action",
-        "History"
+        "Drama"
       ],
       "tagline": null,
-      "synopsis": "“The supreme art of war is to subdue the enemy without fighting.”  Sun Tzu\r\nMAATRUBHUMI: MAY WAR REST IN PEACE is a story of extraordinary courage on the battlefield.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/fA8-gXDoAk8?rel=0&wmode=transparent",
+      "synopsis": "The movie spans four decades and traces the extraordinary life, struggles, and triumphs of Vithabai Narayangaonkar, who rose from humble beginnings to become an icon of Maharashtra’s folk theatre.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/nCa4BGy3MJ8?rel=0&wmode=transparent",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
-      "letterboxdUrl": "https://letterboxd.com/film/maatrubhumi-may-war-rest-in-peace/",
-      "tags": [],
+      "letterboxdUrl": "https://letterboxd.com/film/eetha/",
+      "tags": [
+        "Hindi, Eng Sub",
+        "Hindi"
+      ],
       "cinemas": [
-        "Hoyts Belconnen",
-        "Hoyts Woden"
+        "Dendy Canberra",
+        "Hoyts Belconnen"
       ],
       "sessions": [
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-07",
-          "time": "21:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356659",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-07",
-          "time": "21:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374851",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-08",
-          "time": "21:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356800",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-08",
-          "time": "21:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374804",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Woden",
-          "suburb": "Phillip",
-          "date": "2026-12-09",
-          "time": "21:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356621",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-09",
-          "time": "21:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374757",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "eetha-hindi",
-      "title": "Eetha (Hindi)",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://indy-systems.imgix.net/7qyb4rx71ayptohxjeii206hxqpj",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Dendy Canberra"
-      ],
-      "sessions": [
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "10:20",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015931",
-          "tags": []
-        },
         {
           "cinema": "Dendy Canberra",
           "suburb": "Canberra City",
           "date": "2026-12-07",
           "time": "16:50",
           "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015958",
-          "tags": []
+          "tags": [
+            "Hindi"
+          ]
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-07",
+          "time": "21:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374850",
+          "tags": [
+            "Hindi, Eng Sub"
+          ]
         },
         {
           "cinema": "Dendy Canberra",
@@ -16580,7 +16870,9 @@
           "date": "2026-12-08",
           "time": "13:40",
           "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015985",
-          "tags": []
+          "tags": [
+            "Hindi"
+          ]
         },
         {
           "cinema": "Dendy Canberra",
@@ -16588,7 +16880,19 @@
           "date": "2026-12-08",
           "time": "20:30",
           "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016012",
-          "tags": []
+          "tags": [
+            "Hindi"
+          ]
+        },
+        {
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-08",
+          "time": "21:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374803",
+          "tags": [
+            "Hindi, Eng Sub"
+          ]
         },
         {
           "cinema": "Dendy Canberra",
@@ -16596,7 +16900,9 @@
           "date": "2026-12-09",
           "time": "10:30",
           "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016040",
-          "tags": []
+          "tags": [
+            "Hindi"
+          ]
         },
         {
           "cinema": "Dendy Canberra",
@@ -16604,145 +16910,19 @@
           "date": "2026-12-09",
           "time": "16:50",
           "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016065",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "maatrubhumi-may-war-rest-in-peace-hindi",
-      "title": "Maatrubhumi: May War Rest in Peace (Hindi)",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://indy-systems.imgix.net/ogoylbe7psm9hue6pisrci82ui7c",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Dendy Canberra"
-      ],
-      "sessions": [
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "13:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015911",
-          "tags": []
+          "tags": [
+            "Hindi"
+          ]
         },
         {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
+          "cinema": "Hoyts Belconnen",
+          "suburb": "Belconnen",
+          "date": "2026-12-09",
           "time": "20:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015943",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-08",
-          "time": "10:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015965",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-08",
-          "time": "17:00",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015997",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-09",
-          "time": "13:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016020",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-09",
-          "time": "20:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016051",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "primetime",
-      "title": "Primetime",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://indy-systems.imgix.net/i6vmefhkj94eel5zwtbv64g6k0sn",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Dendy Canberra"
-      ],
-      "sessions": [
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "15:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015939",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "21:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015964",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-08",
-          "time": "15:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015993",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-08",
-          "time": "21:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016018",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-09",
-          "time": "15:45",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016047",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-09",
-          "time": "21:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016071",
-          "tags": []
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374756",
+          "tags": [
+            "Hindi, Eng Sub"
+          ]
         }
       ]
     },
@@ -16803,67 +16983,6 @@
           "date": "2026-12-14",
           "time": "18:15",
           "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/946344",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "the-holiday",
-      "title": "The Holiday",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://indy-systems.imgix.net/723827xz88pb7pqpe154fozmypmg",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Dendy Canberra"
-      ],
-      "sessions": [
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-10",
-          "time": "13:15",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1009504",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-11",
-          "time": "10:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1009505",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-13",
-          "time": "10:00",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1009450",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-13",
-          "time": "15:40",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1009451",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-15",
-          "time": "18:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1009506",
           "tags": []
         }
       ]
@@ -16983,55 +17102,8 @@
       ]
     },
     {
-      "id": "eetha-hindi-eng-sub",
-      "title": "Eetha (Hindi, Eng Sub)",
-      "year": 2026,
-      "director": "Laxman Utekar",
-      "runtime": 180,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/6/6/4/1/2/1366412-eetha-0-600-0-900-crop.jpg?v=9b88db618f",
-      "genres": [
-        "Drama"
-      ],
-      "tagline": null,
-      "synopsis": "The movie spans four decades and traces the extraordinary life, struggles, and triumphs of Vithabai Narayangaonkar, who rose from humble beginnings to become an icon of Maharashtra’s folk theatre.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/nCa4BGy3MJ8?rel=0&wmode=transparent",
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": "https://letterboxd.com/film/eetha/",
-      "tags": [],
-      "cinemas": [
-        "Hoyts Belconnen"
-      ],
-      "sessions": [
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-07",
-          "time": "21:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374850",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-08",
-          "time": "21:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374803",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Belconnen",
-          "suburb": "Belconnen",
-          "date": "2026-12-09",
-          "time": "20:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=BELCON&sessionId=374756",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "vrushakarma-telugu-eng-sub",
-      "title": "Vrushakarma (Telugu, Eng Sub)",
+      "id": "vrushakarma",
+      "title": "Vrushakarma",
       "year": 2026,
       "director": "Karthik Varma Dandu",
       "runtime": 175,
@@ -17047,7 +17119,9 @@
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": "https://letterboxd.com/film/vrushakarma/",
-      "tags": [],
+      "tags": [
+        "Telugu, Eng Sub"
+      ],
       "cinemas": [
         "Hoyts Woden"
       ],
@@ -17058,7 +17132,9 @@
           "date": "2026-12-07",
           "time": "20:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356660",
-          "tags": []
+          "tags": [
+            "Telugu, Eng Sub"
+          ]
         },
         {
           "cinema": "Hoyts Woden",
@@ -17066,7 +17142,9 @@
           "date": "2026-12-08",
           "time": "20:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356801",
-          "tags": []
+          "tags": [
+            "Telugu, Eng Sub"
+          ]
         },
         {
           "cinema": "Hoyts Woden",
@@ -17074,21 +17152,23 @@
           "date": "2026-12-09",
           "time": "20:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WODENP&sessionId=356622",
-          "tags": []
+          "tags": [
+            "Telugu, Eng Sub"
+          ]
         }
       ]
     },
     {
       "id": "little-monsters-2",
       "title": "Little Monsters 2",
-      "year": null,
-      "director": null,
-      "runtime": null,
+      "year": 2026,
+      "director": "Denis Chernov",
+      "runtime": 87,
       "poster": "https://indy-systems.imgix.net/pbkn6v3hojkme24m9id4cnzh8fty",
       "genres": [],
       "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
+      "synopsis": "Finnick, a mischievous house spirit, accidentally activates an ancient magical staff and loses his power of invisibility, threatening the existence of his fellow spirits (Finns). Together with his human friend Christine, he embarks on an adventure to recover his powers, escape a monster hunter and save the Finns.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/YzqawkflRA0",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": null,
@@ -17173,51 +17253,6 @@
           "tags": [
             "IMAX"
           ]
-        }
-      ]
-    },
-    {
-      "id": "ramayana-rise-of-a-legend-hindi",
-      "title": "Ramayana: Rise of a Legend (Hindi)",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://indy-systems.imgix.net/6un2008rvn8bdv8g0hjf5vn51iox",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Dendy Canberra"
-      ],
-      "sessions": [
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "20:10",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015955",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-08",
-          "time": "20:10",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016009",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-09",
-          "time": "20:10",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1016062",
-          "tags": []
         }
       ]
     },
@@ -17504,43 +17539,6 @@
       ]
     },
     {
-      "id": "die-hard",
-      "title": "Die Hard",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://indy-systems.imgix.net/wa0xf8sev2olavsnq84akzzjc97z",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Dendy Canberra"
-      ],
-      "sessions": [
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-07",
-          "time": "18:15",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/946332",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-08",
-          "time": "19:00",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1015482",
-          "tags": []
-        }
-      ]
-    },
-    {
       "id": "pulp-fiction",
       "title": "Pulp Fiction",
       "year": null,
@@ -17578,43 +17576,6 @@
       ]
     },
     {
-      "id": "the-debut",
-      "title": "The Debut",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://indy-systems.imgix.net/jd2ft7f8lc0k30m624s9sz6kcnd6",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Dendy Canberra"
-      ],
-      "sessions": [
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-11",
-          "time": "18:00",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1003299",
-          "tags": []
-        },
-        {
-          "cinema": "Dendy Canberra",
-          "suburb": "Canberra City",
-          "date": "2026-12-11",
-          "time": "18:30",
-          "bookingUrl": "https://canberra.dendy.com.au/checkout/showing/1003298",
-          "tags": []
-        }
-      ]
-    },
-    {
       "id": "festive-fun-with-peppa",
       "title": "Festive Fun with Peppa",
       "year": 2026,
@@ -17626,7 +17587,7 @@
         "Animation"
       ],
       "tagline": null,
-      "synopsis": "Join Peppa Pig and her family as they celebrate baby Evie’s first Christmas. This festive cinema experience brings together seven classic festive-themed Peppa Pig episodes, new interstitial content, and four brand-new songs with music videos. From snowy adventures and festive plays to decorating the Christmas tree, Peppa and her family share treasured Christmas memories in this special big-screen experience.",
+      "synopsis": "Join Peppa Pig and her family at the cinema for a festive big-screen experience as they celebrate Evie’s first Christmas!",
       "trailerEmbed": null,
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
@@ -18354,39 +18315,6 @@
       ]
     },
     {
-      "id": "bad-apples",
-      "title": "Bad Apples",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://anufg.org.au/uploads/film/poster/5708/ffa005ba8f71fd6dd2d17649d7416146.jpg",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "Membership"
-      ],
-      "cinemas": [
-        "ANU Film Group"
-      ],
-      "sessions": [
-        {
-          "cinema": "ANU Film Group",
-          "suburb": "Acton",
-          "date": "2027-02-06",
-          "time": "17:00",
-          "bookingUrl": "https://anufg.org.au/filminfo/20270206.html#film-5708",
-          "tags": [
-            "Membership"
-          ]
-        }
-      ]
-    },
-    {
       "id": "storm-bird",
       "title": "Storm Bird",
       "year": 2026,
@@ -18486,64 +18414,6 @@
             "Restoration",
             "Membership"
           ]
-        }
-      ]
-    },
-    {
-      "id": "elf",
-      "title": "Elf",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://tickets.limelightcinemas.com.au/CDN/media/entity/get/FilmPosterGraphic/HO00002468",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Limelight Cinemas Tuggeranong"
-      ],
-      "sessions": [
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-12",
-          "time": "14:30",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/185403?cinemaId=0000000002",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "home-alone",
-      "title": "Home Alone",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://tickets.limelightcinemas.com.au/CDN/media/entity/get/FilmPosterGraphic/HO00002469",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Limelight Cinemas Tuggeranong"
-      ],
-      "sessions": [
-        {
-          "cinema": "Limelight Cinemas Tuggeranong",
-          "suburb": "Greenway",
-          "date": "2026-12-19",
-          "time": "14:30",
-          "bookingUrl": "https://book.limelightcinemas.com.au/session/185402?cinemaId=0000000002",
-          "tags": []
         }
       ]
     },

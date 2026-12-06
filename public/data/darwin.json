@@ -7,11 +7,11 @@
     "lat": -12.4634,
     "lon": 130.8456
   },
-  "updatedAt": "2026-12-06T22:55:18.112Z",
+  "updatedAt": "2026-12-06T23:49:30.965Z",
   "today": "2026-12-07",
   "totalFilms": 41,
   "totalSessions": 165,
-  "ratedFilms": 17,
+  "ratedFilms": 19,
   "cinemas": [
     {
       "name": "BCC Cinemas Casuarina",
@@ -40,144 +40,144 @@
   ],
   "sources": [
     {
-      "name": "Sun Theatre",
-      "ok": true,
-      "sessions": 158,
-      "invalid": 0,
-      "ms": 276
-    },
-    {
       "name": "Eclipse Cinema",
       "ok": true,
       "sessions": 128,
       "invalid": 0,
-      "ms": 361
+      "ms": 256
+    },
+    {
+      "name": "Sun Theatre",
+      "ok": true,
+      "sessions": 157,
+      "invalid": 0,
+      "ms": 314
     },
     {
       "name": "HOYTS Cinemas AU",
       "ok": true,
-      "sessions": 8343,
+      "sessions": 8342,
       "invalid": 0,
-      "ms": 934
+      "ms": 1004
     },
     {
       "name": "Thornbury Picture House",
       "ok": true,
       "sessions": 30,
       "invalid": 0,
-      "ms": 1659
+      "ms": 1744
     },
     {
       "name": "Canberra Indies",
       "ok": true,
-      "sessions": 376,
+      "sessions": 368,
       "invalid": 0,
-      "ms": 2131
-    },
-    {
-      "name": "Lido / Classic / Cameo",
-      "ok": true,
-      "sessions": 411,
-      "invalid": 0,
-      "ms": 2828
-    },
-    {
-      "name": "The Astor Theatre",
-      "ok": true,
-      "sessions": 32,
-      "invalid": 0,
-      "ms": 3163
-    },
-    {
-      "name": "Reading Cinemas AU",
-      "ok": true,
-      "sessions": 1866,
-      "invalid": 0,
-      "ms": 3212
-    },
-    {
-      "name": "Hobart Cinemas",
-      "ok": true,
-      "sessions": 692,
-      "invalid": 0,
-      "ms": 3391
+      "ms": 2055
     },
     {
       "name": "Darwin Cinemas",
       "ok": true,
       "sessions": 165,
       "invalid": 0,
-      "ms": 3453
+      "ms": 2973
     },
     {
-      "name": "Sydney Indies",
+      "name": "The Astor Theatre",
       "ok": true,
-      "sessions": 811,
+      "sessions": 32,
       "invalid": 0,
-      "ms": 4584
+      "ms": 3481
     },
     {
-      "name": "Dendy Cinemas AU",
+      "name": "Hobart Cinemas",
       "ok": true,
-      "sessions": 2321,
+      "sessions": 683,
       "invalid": 0,
-      "ms": 5132
+      "ms": 3667
     },
     {
       "name": "Event / BCC Cinemas AU",
       "ok": true,
-      "sessions": 9164,
+      "sessions": 9085,
       "invalid": 0,
-      "ms": 5177
+      "ms": 3920
+    },
+    {
+      "name": "Reading Cinemas AU",
+      "ok": true,
+      "sessions": 1851,
+      "invalid": 0,
+      "ms": 4189
+    },
+    {
+      "name": "Lido / Classic / Cameo",
+      "ok": true,
+      "sessions": 408,
+      "invalid": 0,
+      "ms": 4189
+    },
+    {
+      "name": "Sydney Indies",
+      "ok": true,
+      "sessions": 806,
+      "invalid": 0,
+      "ms": 5225
+    },
+    {
+      "name": "Dendy Cinemas AU",
+      "ok": true,
+      "sessions": 2303,
+      "invalid": 0,
+      "ms": 5787
     },
     {
       "name": "ACMI",
       "ok": true,
       "sessions": 22,
       "invalid": 0,
-      "ms": 7707
-    },
-    {
-      "name": "Cinema Nova",
-      "ok": true,
-      "sessions": 956,
-      "invalid": 0,
-      "ms": 8488
+      "ms": 6965
     },
     {
       "name": "Palace Cinemas AU",
       "ok": true,
-      "sessions": 2462,
+      "sessions": 2426,
       "invalid": 0,
-      "ms": 8634
+      "ms": 8260
+    },
+    {
+      "name": "Cinema Nova",
+      "ok": true,
+      "sessions": 924,
+      "invalid": 0,
+      "ms": 9765
     },
     {
       "name": "Perth Indies",
       "ok": true,
       "sessions": 770,
       "invalid": 0,
-      "ms": 11411
-    },
-    {
-      "name": "Brisbane Indies",
-      "ok": true,
-      "sessions": 1982,
-      "invalid": 0,
-      "ms": 19428
+      "ms": 14898
     },
     {
       "name": "Adelaide Indies",
       "ok": true,
-      "sessions": 1147,
+      "sessions": 1143,
       "invalid": 0,
-      "ms": 94489
+      "ms": 72620
+    },
+    {
+      "name": "Brisbane Indies",
+      "ok": true,
+      "sessions": 1979,
+      "invalid": 0,
+      "ms": 125011
     },
     {
       "name": "Melbourne Extras",
       "ok": true,
-      "sessions": 3156,
+      "sessions": 3152,
       "invalid": 0,
-      "ms": 155701
+      "ms": 175183
     }
   ],
   "films": [
@@ -186,16 +186,16 @@
       "title": "You Can See Everything",
       "year": 2026,
       "director": "Nathan Fielder, Lance Oppenheim",
-      "runtime": 175,
+      "runtime": 174,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74",
       "genres": [
         "Documentary"
       ],
       "tagline": null,
       "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/IEx8D1Wb__U?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/HvW_N5p1q44",
       "letterboxdRating": 4.61,
-      "letterboxdRatingsCount": 1381273,
+      "letterboxdRatingsCount": 1384067,
       "letterboxdUrl": "https://letterboxd.com/film/you-can-see-everything/",
       "tags": [
         "Original",
@@ -283,7 +283,7 @@
       "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/lBVxKt0gKDY?rel=0&wmode=transparent",
       "letterboxdRating": 4.46,
-      "letterboxdRatingsCount": 438992,
+      "letterboxdRatingsCount": 439569,
       "letterboxdUrl": "https://letterboxd.com/film/la-bola-negra/",
       "tags": [
         "MAGNT"
@@ -309,7 +309,7 @@
       "title": "Wild Horse Nine",
       "year": 2026,
       "director": "Martin McDonagh",
-      "runtime": 117,
+      "runtime": 116,
       "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c",
       "genres": [
         "Comedy",
@@ -317,10 +317,10 @@
         "Thriller"
       ],
       "tagline": "Sometimes you've got to do a terrible thing for the greater good.",
-      "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/kqxuamKxRTo?rel=0&wmode=transparent",
+      "synopsis": "Rated MA15+\n\nShortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter island by their bureau chief, MJ (Steve Buscemi). Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students (Mariana di Girolamo and Ailín Salas) threatens to send everyone’s trip to this remote paradise sideways.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/U3aeVKrTpeU",
       "letterboxdRating": 4.14,
-      "letterboxdRatingsCount": 405097,
+      "letterboxdRatingsCount": 405445,
       "letterboxdUrl": "https://letterboxd.com/film/wild-horse-nine/",
       "tags": [
         "MAGNT"
@@ -362,11 +362,79 @@
       ]
     },
     {
+      "id": "spider-man-brand-new-day",
+      "title": "Spider-Man: Brand New Day",
+      "year": 2026,
+      "director": "Destin Daniel  Cretton",
+      "runtime": 152,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-600-0-900-crop.jpg?v=ebe6beb4fc",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "tagline": "A brand new day starts now.",
+      "synopsis": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him -- and the pressure of seeing his old friends move on without him -- sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.\r\n\r\nThe world may have forgotten Peter Parker, but he hasn't forgotten them",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/P3uI5sLosKU?rel=0&wmode=transparent",
+      "letterboxdRating": 4.02,
+      "letterboxdRatingsCount": 4967643,
+      "letterboxdUrl": "https://letterboxd.com/film/spider-man-brand-new-day/",
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "BCC Cinemas Casuarina",
+        "Event Cinemas Palmerston"
+      ],
+      "sessions": [
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-07",
+          "time": "12:45",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790385&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-07",
+          "time": "14:50",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794779&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-08",
+          "time": "12:45",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790409&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "14:50",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794814&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
       "id": "the-hunger-games-sunrise-on-the-reaping",
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": 2026,
       "director": "Francis Lawrence",
-      "runtime": 159,
+      "runtime": 158,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76",
       "genres": [
         "Action",
@@ -375,9 +443,9 @@
       ],
       "tagline": "Welcome to the Second Quarter Quell.",
       "synopsis": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Dr060OLTodE?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/hY6NjsnjRTw",
       "letterboxdRating": 3.92,
-      "letterboxdRatingsCount": 1767395,
+      "letterboxdRatingsCount": 1771107,
       "letterboxdUrl": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "tags": [
         "Original",
@@ -644,7 +712,7 @@
       "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/SzopCeFAWF0?rel=0&wmode=transparent",
       "letterboxdRating": 3.91,
-      "letterboxdRatingsCount": 28362,
+      "letterboxdRatingsCount": 28610,
       "letterboxdUrl": "https://letterboxd.com/film/elsinore/",
       "tags": [
         "MAGNT"
@@ -698,9 +766,9 @@
       ],
       "tagline": null,
       "synopsis": "An affable fox hunter encounters a shape-shifting fox who offers him an opportunity to transform his partner into the perfect woman and in doing so take control.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/_XEZHlWlZ_o?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/_XEZHlWlZ_o",
       "letterboxdRating": 3.68,
-      "letterboxdRatingsCount": 6681,
+      "letterboxdRatingsCount": 6684,
       "letterboxdUrl": "https://letterboxd.com/film/the-fox-2025/",
       "tags": [
         "Original"
@@ -767,7 +835,7 @@
       "title": "Wicker",
       "year": 2026,
       "director": "Alex Huston Fischer, Eleanor Wilson",
-      "runtime": 105,
+      "runtime": 106,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/0/8/9/2/1080892-wicker-0-600-0-900-crop.jpg?v=7bc9498e8b",
       "genres": [
         "Fantasy",
@@ -776,9 +844,9 @@
       ],
       "tagline": "Marriage material.",
       "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbors, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/kA9NfV4pM_Q?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/3FqCH-Q_3TM",
       "letterboxdRating": 3.65,
-      "letterboxdRatingsCount": 285811,
+      "letterboxdRatingsCount": 286043,
       "letterboxdUrl": "https://letterboxd.com/film/wicker/",
       "tags": [
         "Original"
@@ -877,7 +945,7 @@
       ],
       "tagline": "Step up and be a boss.",
       "synopsis": "After her mother dies, a woman with Trisomy 21 (Down Syndrome) must campaign against the plans of her estranged grandmother to sell the family home and send her away.  To gain the support she needs, she must first channel an explosive temper into something more positive…Krump dance.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/lft4KUoTz7E?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/z26BEUxKWOY",
       "letterboxdRating": 3.53,
       "letterboxdRatingsCount": 215,
       "letterboxdUrl": "https://letterboxd.com/film/boss-cat/",
@@ -943,9 +1011,9 @@
       ],
       "tagline": "A life. In pieces.",
       "synopsis": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road.\r\n\r\nMusic, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/I6tMFYT9s7E?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/I6tMFYT9s7E",
       "letterboxdRating": 3.5,
-      "letterboxdRatingsCount": 42289,
+      "letterboxdRatingsCount": 43281,
       "letterboxdUrl": "https://letterboxd.com/film/behemoth-2026/",
       "tags": [
         "Original"
@@ -1021,7 +1089,7 @@
       "title": "Ebenezer",
       "year": 2026,
       "director": "Ti West",
-      "runtime": 115,
+      "runtime": 116,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/4/0/0/5/2/1440052-ebenezer-2026-0-600-0-900-crop.jpg?v=f9a47d0baf",
       "genres": [
         "Comedy",
@@ -1029,9 +1097,9 @@
       ],
       "tagline": "Before he was Scrooge, he was…",
       "synopsis": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/D-n-lqKVr78?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/lFG4AoncKIU?si=kISSmQ7MR5MSEIYL",
       "letterboxdRating": 3.2,
-      "letterboxdRatingsCount": 148039,
+      "letterboxdRatingsCount": 148347,
       "letterboxdUrl": "https://letterboxd.com/film/ebenezer-2026/",
       "tags": [
         "Original"
@@ -1064,10 +1132,10 @@
         "Comedy"
       ],
       "tagline": "You’re confusing fiction with reality.",
-      "synopsis": "In 2025 Spain, a celebrated film director struggles to write the screenplay for an autofictional film set in 2004 Spain about an unsuccessful movie director turned director of commercials who suffers a panic attack that forces her to take a break by visiting the Canary Islands, where she begins work on a new film.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/R-9dlnkY448?rel=0&wmode=transparent",
+      "synopsis": "Two-time Academy Award-winning filmmaker Pedro Almodóvar (Pain and Glory, Talk to Her) returns to Spanish-language cinema with BITTER CHRISTMAS, a visually sumptuous, wickedly witty and intricately layered tragicomedy that blurs the boundaries between life, art and fiction.\n\nWhen advertising director Elsa (Bárbara Lennie) loses her mother, she buries herself in work rather than confronting her grief. Pushed to breaking point, she escapes Madrid for the volcanic landscapes of Lanzarote with her friend Patricia (Victoria Luengo), where personal heartbreak and creative inspiration begin to intertwine. Meanwhile, acclaimed filmmaker Raúl (Leonardo Sbaraglia), struggling with a creative crisis, begins writing a screenplay inspired by the tragedy of a close collaborator, imagining a woman whose life increasingly mirrors his own.\n\nAs their parallel stories fold into one another, intimate relationships become artistic material, exposing the uncomfortable consequences of turning real lives into fiction. Featuring an acclaimed ensemble including Aitana Sánchez-Gijón, Patrick Criado, Milena Smit and Quim Gutiérrez, BITTER CHRISTMAS is Almodóvar at his most playful and provocative, a dazzling exploration of grief, desire and the irresistible urge to transform life into art.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/R-9dlnkY448",
       "letterboxdRating": 3.14,
-      "letterboxdRatingsCount": 73203,
+      "letterboxdRatingsCount": 73225,
       "letterboxdUrl": "https://letterboxd.com/film/bitter-christmas/",
       "tags": [
         "MAGNT"
@@ -1122,9 +1190,9 @@
       ],
       "tagline": "It's Buddy!",
       "synopsis": "Set inside a children’s television show gone horribly wrong.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/bj7LulOkqUM?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/48KzWN78pXw",
       "letterboxdRating": 3.07,
-      "letterboxdRatingsCount": 462679,
+      "letterboxdRatingsCount": 462917,
       "letterboxdUrl": "https://letterboxd.com/film/buddy-2026/",
       "tags": [
         "Original"
@@ -1168,9 +1236,9 @@
       ],
       "tagline": "Every family has its traditions.",
       "synopsis": "This November, comedy icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Niro reunite, joined by Grammy winner and Oscar® nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet the Parents franchise.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/9CKu3WoMYCg?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Sd7M-9B_40I",
       "letterboxdRating": 3.04,
-      "letterboxdRatingsCount": 133993,
+      "letterboxdRatingsCount": 134706,
       "letterboxdUrl": "https://letterboxd.com/film/focker-in-law/",
       "tags": [
         "Original",
@@ -1384,6 +1452,146 @@
       ]
     },
     {
+      "id": "hexed",
+      "title": "Disney's Hexed",
+      "year": 2026,
+      "director": "Jason Hand, Josie Trinidad",
+      "runtime": 109,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/1/3/2/3/5/1413235-hexed-2026-0-600-0-900-crop.jpg?v=89ca8f7bf6",
+      "genres": [
+        "Family",
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "tagline": "Something is happening to Billie...",
+      "synopsis": "An unconventional teenage girl discovers secret magical abilities which, once unleashed, hurtle her into a vast witch realm called Hexe. Teaming up with her mother, they uncover family mysteries that could change the world of witches forever.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/T3o9J8kC-MY",
+      "letterboxdRating": 3.03,
+      "letterboxdRatingsCount": 47238,
+      "letterboxdUrl": "https://letterboxd.com/film/hexed-2026/",
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "BCC Cinemas Casuarina",
+        "Event Cinemas Palmerston"
+      ],
+      "sessions": [
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-07",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794773&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-07",
+          "time": "14:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794781&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-07",
+          "time": "15:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790379&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-07",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794777&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-07",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790394&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794808&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-08",
+          "time": "10:05",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790399&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "14:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794816&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-08",
+          "time": "15:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790403&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794812&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-08",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790417&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
       "id": "the-uprising",
       "title": "The Uprising",
       "year": 2026,
@@ -1397,9 +1605,9 @@
       ],
       "tagline": "Rise or die.",
       "synopsis": "Andrew Garfield stars as the legendary leader of a ferocious rebellion against the tyranny of King Richard II. As war burns across England, he forms an army of the people to face the King's might in a fight for justice and survival.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/ZVkrhHebz1Q?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/H6WCVhHqljo",
       "letterboxdRating": 2.82,
-      "letterboxdRatingsCount": 81027,
+      "letterboxdRatingsCount": 81053,
       "letterboxdUrl": "https://letterboxd.com/film/the-uprising-2026/",
       "tags": [
         "Original"
@@ -1463,9 +1671,9 @@
       ],
       "tagline": "...and to all a good fight.",
       "synopsis": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/FmM2giDwLAE?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/pu0eo60zPQQ",
       "letterboxdRating": 2.81,
-      "letterboxdRatingsCount": 14310,
+      "letterboxdRatingsCount": 14713,
       "letterboxdUrl": "https://letterboxd.com/film/violent-night-2/",
       "tags": [
         "Original",
@@ -1613,7 +1821,7 @@
       "synopsis": "In the action-thriller Ghost Soldier, Jim Caviezel stars as Henry \"Fitz\" Fitzgerald, a solitary man with a mysterious past, living a quiet life off the grid in his hometown. But when a powerful foreign corporation descends on his community determined to seize his and his neighbours' land for a massive payday, Fitz takes action—he's actually aformer Special Forces soldier and advanced weapons developer. Armed with weapons no one has ever seen, a lifetime of lethal military training, and an unwavering code of justice, Fitz becomes the one thing his enemies never anticipated: a one-man war they can't win.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/UKaWzMf9Ybc?rel=0&wmode=transparent",
       "letterboxdRating": 2.59,
-      "letterboxdRatingsCount": 6222,
+      "letterboxdRatingsCount": 6224,
       "letterboxdUrl": "https://letterboxd.com/film/ghost-soldier/",
       "tags": [
         "Original"
@@ -1655,150 +1863,16 @@
       ]
     },
     {
-      "id": "disney-s-hexed",
-      "title": "Disney's Hexed",
-      "year": null,
-      "director": "Jason Hand, Josie Trinidad",
-      "runtime": null,
-      "poster": "https://cdn.eventcinemas.com.au/cdn/resources/movies/20461/images/largeposter.jpg",
-      "genres": [],
-      "tagline": null,
-      "synopsis": "An unconventional teenage girl discovers secret magical abilities which, once unleashed, hurtle her into a vast witch realm called Hexe. Teaming up with her mother, they uncover family mysteries that could change the world of witches forever.",
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "BCC Cinemas Casuarina",
-        "Event Cinemas Palmerston"
-      ],
-      "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794773&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "14:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794781&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "15:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790379&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794777&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790394&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794808&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "10:05",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790399&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "14:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794816&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "15:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790403&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794812&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790417&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
       "id": "little-monsters-2",
       "title": "Little Monsters 2",
-      "year": null,
+      "year": 2026,
       "director": "Denis Chernov",
-      "runtime": null,
+      "runtime": 87,
       "poster": "https://cdn.eventcinemas.com.au/cdn/resources/movies/21679/images/largeposter.jpg",
       "genres": [],
       "tagline": null,
       "synopsis": "Finnick, a mischievous house spirit, accidentally activates an ancient magical staff and loses his power of invisibility, threatening the existence of his fellow spirits (Finns). Together with his human friend Christine, he embarks on an adventure to recover his powers, escape a monster hunter and save the Finns.",
-      "trailerEmbed": null,
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/YzqawkflRA0",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": null,
@@ -1853,75 +1927,11 @@
       ]
     },
     {
-      "id": "spider-man-brand-new-brand-new-day",
-      "title": "Spider-Man: (Brand New) Brand New Day",
-      "year": null,
-      "director": "Destin Daniel  Cretton",
-      "runtime": null,
-      "poster": "https://cdn.eventcinemas.com.au/cdn/resources/movies/21727/images/largeposter.jpg",
-      "genres": [],
-      "tagline": null,
-      "synopsis": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him -- and the pressure of seeing his old friends move on without him -- sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.\r\n\r\nThe world may have forgotten Peter Parker, but he hasn't forgotten them",
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "BCC Cinemas Casuarina",
-        "Event Cinemas Palmerston"
-      ],
-      "sessions": [
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "12:45",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790385&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "14:50",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794779&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "12:45",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790409&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "14:50",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794814&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
       "id": "above-the-below",
       "title": "Above the Below",
       "year": 2026,
       "director": "Idris Elba, Martin Owen",
-      "runtime": 87,
+      "runtime": 86,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/3/8/2/4/1083824-above-the-below-0-600-0-900-crop.jpg?v=0c3208054c",
       "genres": [
         "Science Fiction",
@@ -1930,7 +1940,7 @@
       ],
       "tagline": "Rise to survive.",
       "synopsis": "A trio of astronauts survive a destructive re-entry to Earth and find that they are cut off from the world.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/uO4wsV7HEUY?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/T9hlzHwn_h0",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": "https://letterboxd.com/film/above-the-below/",
@@ -2297,14 +2307,14 @@
     {
       "id": "zero-a-d-the-birth-of-christ",
       "title": "ZERO A.D.: The Birth of Christ",
-      "year": null,
+      "year": 2026,
       "director": "Alejandro Monteverde",
-      "runtime": null,
+      "runtime": 115,
       "poster": "https://cdn.eventcinemas.com.au/cdn/resources/movies/21708/images/largeposter.jpg",
       "genres": [],
       "tagline": null,
       "synopsis": "An empire in decay. A ruler consumed by fear. A star rising over Bethlehem. When Christ is born, Herod's terror erupts into the slaughter of the innocents, and Mary must protect the child promised to save the world. As violence spreads and hope flickers, the true battle begins—not for a throne, but for the soul of mankind.",
-      "trailerEmbed": null,
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/mSBwJWdRYuI?si=6dYgc50AT54eGutf",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": null,
@@ -2390,7 +2400,7 @@
       "title": "Eetha",
       "year": 2026,
       "director": "Laxman Utekar",
-      "runtime": 172,
+      "runtime": 180,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/6/6/4/1/2/1366412-eetha-0-600-0-900-crop.jpg?v=9b88db618f",
       "genres": [
         "Drama"
@@ -2435,7 +2445,7 @@
       "title": "Maatrubhumi: May War Rest in Peace",
       "year": 2026,
       "director": "Apoorva Lakhia",
-      "runtime": 152,
+      "runtime": 162,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/5/2/8/1/6/1352816-maatrubhumi-0-600-0-900-crop.jpg?v=4d936867d4",
       "genres": [
         "Drama",
@@ -2444,7 +2454,7 @@
       ],
       "tagline": null,
       "synopsis": "“The supreme art of war is to subdue the enemy without fighting.” Sun Tzu MAATRUBHUMI: MAY WAR REST IN PEACE is a story of extraordinary courage on the battlefield.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/fA8-gXDoAk8?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/iKxTJTd4aoQ?si=rdXksyiP-Z5XPZJr",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": "https://letterboxd.com/film/maatrubhumi-may-war-rest-in-peace/",
@@ -2685,7 +2695,7 @@
       "title": "Train",
       "year": 2026,
       "director": "Mysskin",
-      "runtime": 147,
+      "runtime": 146,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/9/7/4/8/5/1097485-train-3-0-600-0-900-crop.jpg?v=1101476bf7",
       "genres": [
         "Thriller",
@@ -2694,7 +2704,7 @@
       ],
       "tagline": null,
       "synopsis": "Follows a man who fights against armed personnel on a moving train in an attempt to rescue hostages.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/RpjvbsqyUUQ?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/7ztrak8Q4sc",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": "https://letterboxd.com/film/train-2026/",
@@ -2722,7 +2732,7 @@
       "title": "Vrushakarma",
       "year": 2026,
       "director": "Karthik Varma Dandu",
-      "runtime": 174,
+      "runtime": 175,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/7/9/7/7/2/1279772-vrushakarma-0-600-0-900-crop.jpg?v=be3bd9672c",
       "genres": [
         "Adventure",

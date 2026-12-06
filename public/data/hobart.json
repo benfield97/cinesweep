@@ -7,11 +7,11 @@
     "lat": -42.8821,
     "lon": 147.3272
   },
-  "updatedAt": "2026-12-06T22:55:18.112Z",
+  "updatedAt": "2026-12-06T23:49:30.965Z",
   "today": "2026-12-07",
-  "totalFilms": 60,
-  "totalSessions": 683,
-  "ratedFilms": 21,
+  "totalFilms": 59,
+  "totalSessions": 674,
+  "ratedFilms": 25,
   "cinemas": [
     {
       "name": "MyState Bank Arena Outdoor Cinema",
@@ -41,161 +41,161 @@
       "name": "Village Cinemas Eastlands",
       "suburb": "Rosny Park",
       "tier": "chain",
-      "sessions": 92
+      "sessions": 90
     },
     {
       "name": "Village Cinemas Glenorchy",
       "suburb": "Glenorchy",
       "tier": "chain",
-      "sessions": 97
+      "sessions": 94
     },
     {
       "name": "Village Cinemas Hobart",
       "suburb": "Hobart",
       "tier": "chain",
-      "sessions": 238
+      "sessions": 234
     }
   ],
   "sources": [
-    {
-      "name": "Sun Theatre",
-      "ok": true,
-      "sessions": 158,
-      "invalid": 0,
-      "ms": 276
-    },
     {
       "name": "Eclipse Cinema",
       "ok": true,
       "sessions": 128,
       "invalid": 0,
-      "ms": 361
+      "ms": 256
+    },
+    {
+      "name": "Sun Theatre",
+      "ok": true,
+      "sessions": 157,
+      "invalid": 0,
+      "ms": 314
     },
     {
       "name": "HOYTS Cinemas AU",
       "ok": true,
-      "sessions": 8343,
+      "sessions": 8342,
       "invalid": 0,
-      "ms": 934
+      "ms": 1004
     },
     {
       "name": "Thornbury Picture House",
       "ok": true,
       "sessions": 30,
       "invalid": 0,
-      "ms": 1659
+      "ms": 1744
     },
     {
       "name": "Canberra Indies",
       "ok": true,
-      "sessions": 376,
+      "sessions": 368,
       "invalid": 0,
-      "ms": 2131
-    },
-    {
-      "name": "Lido / Classic / Cameo",
-      "ok": true,
-      "sessions": 411,
-      "invalid": 0,
-      "ms": 2828
-    },
-    {
-      "name": "The Astor Theatre",
-      "ok": true,
-      "sessions": 32,
-      "invalid": 0,
-      "ms": 3163
-    },
-    {
-      "name": "Reading Cinemas AU",
-      "ok": true,
-      "sessions": 1866,
-      "invalid": 0,
-      "ms": 3212
-    },
-    {
-      "name": "Hobart Cinemas",
-      "ok": true,
-      "sessions": 692,
-      "invalid": 0,
-      "ms": 3391
+      "ms": 2055
     },
     {
       "name": "Darwin Cinemas",
       "ok": true,
       "sessions": 165,
       "invalid": 0,
-      "ms": 3453
+      "ms": 2973
     },
     {
-      "name": "Sydney Indies",
+      "name": "The Astor Theatre",
       "ok": true,
-      "sessions": 811,
+      "sessions": 32,
       "invalid": 0,
-      "ms": 4584
+      "ms": 3481
     },
     {
-      "name": "Dendy Cinemas AU",
+      "name": "Hobart Cinemas",
       "ok": true,
-      "sessions": 2321,
+      "sessions": 683,
       "invalid": 0,
-      "ms": 5132
+      "ms": 3667
     },
     {
       "name": "Event / BCC Cinemas AU",
       "ok": true,
-      "sessions": 9164,
+      "sessions": 9085,
       "invalid": 0,
-      "ms": 5177
+      "ms": 3920
+    },
+    {
+      "name": "Reading Cinemas AU",
+      "ok": true,
+      "sessions": 1851,
+      "invalid": 0,
+      "ms": 4189
+    },
+    {
+      "name": "Lido / Classic / Cameo",
+      "ok": true,
+      "sessions": 408,
+      "invalid": 0,
+      "ms": 4189
+    },
+    {
+      "name": "Sydney Indies",
+      "ok": true,
+      "sessions": 806,
+      "invalid": 0,
+      "ms": 5225
+    },
+    {
+      "name": "Dendy Cinemas AU",
+      "ok": true,
+      "sessions": 2303,
+      "invalid": 0,
+      "ms": 5787
     },
     {
       "name": "ACMI",
       "ok": true,
       "sessions": 22,
       "invalid": 0,
-      "ms": 7707
-    },
-    {
-      "name": "Cinema Nova",
-      "ok": true,
-      "sessions": 956,
-      "invalid": 0,
-      "ms": 8488
+      "ms": 6965
     },
     {
       "name": "Palace Cinemas AU",
       "ok": true,
-      "sessions": 2462,
+      "sessions": 2426,
       "invalid": 0,
-      "ms": 8634
+      "ms": 8260
+    },
+    {
+      "name": "Cinema Nova",
+      "ok": true,
+      "sessions": 924,
+      "invalid": 0,
+      "ms": 9765
     },
     {
       "name": "Perth Indies",
       "ok": true,
       "sessions": 770,
       "invalid": 0,
-      "ms": 11411
-    },
-    {
-      "name": "Brisbane Indies",
-      "ok": true,
-      "sessions": 1982,
-      "invalid": 0,
-      "ms": 19428
+      "ms": 14898
     },
     {
       "name": "Adelaide Indies",
       "ok": true,
-      "sessions": 1147,
+      "sessions": 1143,
       "invalid": 0,
-      "ms": 94489
+      "ms": 72620
+    },
+    {
+      "name": "Brisbane Indies",
+      "ok": true,
+      "sessions": 1979,
+      "invalid": 0,
+      "ms": 125011
     },
     {
       "name": "Melbourne Extras",
       "ok": true,
-      "sessions": 3156,
+      "sessions": 3152,
       "invalid": 0,
-      "ms": 155701
+      "ms": 175183
     }
   ],
   "films": [
@@ -213,7 +213,7 @@
       "synopsis": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=HvW_N5p1q44",
       "letterboxdRating": 4.61,
-      "letterboxdRatingsCount": 1381273,
+      "letterboxdRatingsCount": 1384067,
       "letterboxdUrl": "https://letterboxd.com/film/you-can-see-everything/",
       "tags": [
         "Wheelchair"
@@ -323,23 +323,15 @@
       ],
       "tagline": "How far would you go for those you love?",
       "synopsis": "From the makers of Coraline, Wildwood is a sweeping, darkly magical adventure about a young girl who ventures into a dangerous hidden forest to rescue her brother.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/bJQGtSeLPII?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Q26nSA8EMR0",
       "letterboxdRating": 4.37,
-      "letterboxdRatingsCount": 691686,
+      "letterboxdRatingsCount": 691897,
       "letterboxdUrl": "https://letterboxd.com/film/wildwood-2026/",
       "tags": [],
       "cinemas": [
         "Village Cinemas Hobart"
       ],
       "sessions": [
-        {
-          "cinema": "Village Cinemas Hobart",
-          "suburb": "Hobart",
-          "date": "2026-12-07",
-          "time": "10:30",
-          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=351&sessionId=335465",
-          "tags": []
-        },
         {
           "cinema": "Village Cinemas Hobart",
           "suburb": "Hobart",
@@ -366,7 +358,7 @@
       "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter Island by their bureau chief, MJ (Steve Buscemi). Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students (Mariana di Girolamo and Ailín Salas) threatens to send everyone’s trip to this remote paradise sideways.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/U3aeVKrTpeU?si=EYl-2hy6_Zj92841",
       "letterboxdRating": 4.14,
-      "letterboxdRatingsCount": 405021,
+      "letterboxdRatingsCount": 405445,
       "letterboxdUrl": "https://letterboxd.com/film/wild-horse-nine/",
       "tags": [
         "Standard",
@@ -469,6 +461,138 @@
       ]
     },
     {
+      "id": "die-hard",
+      "title": "Die Hard",
+      "year": 1988,
+      "director": "John McTiernan",
+      "runtime": 132,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/5/5/6/51556-die-hard-0-600-0-900-crop.jpg?v=e24e92754d",
+      "genres": [
+        "Thriller",
+        "Action"
+      ],
+      "tagline": "40 stories of sheer adventure!",
+      "synopsis": "NYPD cop John McClane's plan to reconcile with his estranged wife is thrown for a serious loop when, minutes after he arrives at her office's Christmas Party, the entire building is overtaken by a group of terrorists. With little help from the LAPD, wisecracking McClane sets out to single-handedly rescue the hostages and bring the bad guys down.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/TotSHi0ViUc?rel=0&wmode=transparent",
+      "letterboxdRating": 4.06,
+      "letterboxdRatingsCount": 1322070,
+      "letterboxdUrl": "https://letterboxd.com/film/die-hard/",
+      "tags": [],
+      "cinemas": [
+        "Rewind Cinema at Kingborough Community Hub"
+      ],
+      "sessions": [
+        {
+          "cinema": "Rewind Cinema at Kingborough Community Hub",
+          "suburb": "Kingston",
+          "date": "2026-12-18",
+          "time": "20:35",
+          "bookingUrl": "https://www.rewindcinema.net/movie/die-hard/",
+          "tags": []
+        },
+        {
+          "cinema": "Rewind Cinema at Kingborough Community Hub",
+          "suburb": "Kingston",
+          "date": "2026-12-20",
+          "time": "18:30",
+          "bookingUrl": "https://www.rewindcinema.net/movie/die-hard/",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "the-muppet-christmas-carol",
+      "title": "The Muppet Christmas Carol",
+      "year": 1992,
+      "director": "Brian Henson",
+      "runtime": 86,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57",
+      "genres": [
+        "Drama",
+        "Family",
+        "Comedy",
+        "Music",
+        "Fantasy"
+      ],
+      "tagline": null,
+      "synopsis": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during night-time visitations by the Ghosts of Christmas Past, Present and Future.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/JXaVI60BFJM?rel=0&wmode=transparent",
+      "letterboxdRating": 4.05,
+      "letterboxdRatingsCount": 412951,
+      "letterboxdUrl": "https://letterboxd.com/film/the-muppet-christmas-carol/",
+      "tags": [],
+      "cinemas": [
+        "Rewind Cinema at Kingborough Community Hub"
+      ],
+      "sessions": [
+        {
+          "cinema": "Rewind Cinema at Kingborough Community Hub",
+          "suburb": "Kingston",
+          "date": "2026-12-19",
+          "time": "14:00",
+          "bookingUrl": "https://www.rewindcinema.net/movie/the-muppet-christmas-carol/",
+          "tags": []
+        },
+        {
+          "cinema": "Rewind Cinema at Kingborough Community Hub",
+          "suburb": "Kingston",
+          "date": "2026-12-20",
+          "time": "14:00",
+          "bookingUrl": "https://www.rewindcinema.net/movie/the-muppet-christmas-carol/",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "spider-man-brand-new-day::2026",
+      "title": "Spider-Man: Brand New Day",
+      "year": 2026,
+      "director": "Destin Daniel  Cretton",
+      "runtime": 152,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-600-0-900-crop.jpg?v=ebe6beb4fc",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "tagline": "A brand new day starts now.",
+      "synopsis": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/P3uI5sLosKU?rel=0&wmode=transparent",
+      "letterboxdRating": 4.02,
+      "letterboxdRatingsCount": 4967643,
+      "letterboxdUrl": "https://letterboxd.com/film/spider-man-brand-new-day/",
+      "tags": [],
+      "cinemas": [
+        "Village Cinemas Hobart"
+      ],
+      "sessions": [
+        {
+          "cinema": "Village Cinemas Hobart",
+          "suburb": "Hobart",
+          "date": "2026-12-07",
+          "time": "20:50",
+          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=351&sessionId=335472",
+          "tags": []
+        },
+        {
+          "cinema": "Village Cinemas Hobart",
+          "suburb": "Hobart",
+          "date": "2026-12-08",
+          "time": "20:50",
+          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=351&sessionId=335527",
+          "tags": []
+        },
+        {
+          "cinema": "Village Cinemas Hobart",
+          "suburb": "Hobart",
+          "date": "2026-12-09",
+          "time": "20:50",
+          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=351&sessionId=335560",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "look-back::2026",
       "title": "Look Back",
       "year": 2026,
@@ -482,7 +606,7 @@
       "synopsis": "Palme d’Or-winning director Koreeda Hirokazu ('Shoplifters', 'Like Father Like Son', 'The Truth') brings his signature humanism to LOOK BACK, a deeply moving adaptation of Tatsuki Fujimoto’s acclaimed 'one-shot' manga about the wild emotional swings of childhood friendship, and the process of finding your voice through art. Nikaho City, northern Japan. Fourth-grader Fujino enjoys the admiration of her classmates, who delight in the four-panel comics she publishes in the school newspaper. But her confidence is shaken when Kyōmoto. – a reclusive classmate whose social anxiety keeps her from attending school - begins submitting work of extraordinary and superior skill. What starts as quiet rivalry soon evolves into a profound creative partnership, bound by a shared devotion to illustration. As they grow together - and eventually apart - their journey traces the fragile interplay of connection, ambition and regret... First published on Shonen Jump+ in 2021, Look Back sparked immediate buzz, recording 2.5 million views on its first day. It has sold over 900,000 copies in Japan and has been published in 37 countries worldwide with more than 750,000 copies sold internationally. Koreeda’s adaptation follows Oshiyama Kiyotaka’s 2024 animated feature adaptation of the same name, a critical and box office success that earned a Japan Academy Film Prize for Best Animated Feature, and a nomination for Best Animated Feature (Independent) at the Annie Awards.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=SMaT_21Frh0",
       "letterboxdRating": 4,
-      "letterboxdRatingsCount": 26750,
+      "letterboxdRatingsCount": 26756,
       "letterboxdUrl": "https://letterboxd.com/film/look-back-2026/",
       "tags": [
         "Standard",
@@ -620,7 +744,7 @@
       "synopsis": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/ci3FYIfWyaI?si=HzwceMSfA0r4E_Cm",
       "letterboxdRating": 3.92,
-      "letterboxdRatingsCount": 1767395,
+      "letterboxdRatingsCount": 1771107,
       "letterboxdUrl": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "tags": [
         "Wheelchair"
@@ -641,30 +765,6 @@
           "tags": [
             "Wheelchair"
           ]
-        },
-        {
-          "cinema": "Village Cinemas Hobart",
-          "suburb": "Hobart",
-          "date": "2026-12-07",
-          "time": "10:15",
-          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=351&sessionId=335466",
-          "tags": []
-        },
-        {
-          "cinema": "Village Cinemas Glenorchy",
-          "suburb": "Glenorchy",
-          "date": "2026-12-07",
-          "time": "10:20",
-          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=359&sessionId=200851",
-          "tags": []
-        },
-        {
-          "cinema": "Village Cinemas Eastlands",
-          "suburb": "Rosny Park",
-          "date": "2026-12-07",
-          "time": "10:30",
-          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=358&sessionId=201886",
-          "tags": []
         },
         {
           "cinema": "Village Cinemas Hobart",
@@ -1211,6 +1311,59 @@
       ]
     },
     {
+      "id": "home-alone",
+      "title": "Home Alone",
+      "year": 1990,
+      "director": "Chris Columbus",
+      "runtime": 103,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/e6/mn/oi/ky/8IWPBT1rkAaI8Kpk5V3WfQRklJ7-0-600-0-900-crop.jpg?v=cb22d36a0e",
+      "genres": [
+        "Family",
+        "Comedy"
+      ],
+      "tagline": "A family comedy without the family.",
+      "synopsis": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/sptc2IcHnc4?rel=0&wmode=transparent",
+      "letterboxdRating": 3.87,
+      "letterboxdRatingsCount": 3212280,
+      "letterboxdUrl": "https://letterboxd.com/film/home-alone/",
+      "tags": [
+        "Outdoor"
+      ],
+      "cinemas": [
+        "MyState Bank Arena Outdoor Cinema",
+        "Rewind Cinema at Kingborough Community Hub"
+      ],
+      "sessions": [
+        {
+          "cinema": "MyState Bank Arena Outdoor Cinema",
+          "suburb": "Glenorchy",
+          "date": "2026-12-12",
+          "time": "15:00",
+          "bookingUrl": "https://www.mystatebankarena.com.au/events/mystate-bank-arena-outdoor-cinema---christmas-edition",
+          "tags": [
+            "Outdoor"
+          ]
+        },
+        {
+          "cinema": "Rewind Cinema at Kingborough Community Hub",
+          "suburb": "Kingston",
+          "date": "2026-12-18",
+          "time": "18:15",
+          "bookingUrl": "https://www.rewindcinema.net/movie/home-alone/",
+          "tags": []
+        },
+        {
+          "cinema": "Rewind Cinema at Kingborough Community Hub",
+          "suburb": "Kingston",
+          "date": "2026-12-20",
+          "time": "16:00",
+          "bookingUrl": "https://www.rewindcinema.net/movie/home-alone/",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "i-play-rocky::2027",
       "title": "I Play Rocky",
       "year": 2027,
@@ -1225,7 +1378,7 @@
       "synopsis": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/hnhS5zvuzGM",
       "letterboxdRating": 3.84,
-      "letterboxdRatingsCount": 132725,
+      "letterboxdRatingsCount": 132990,
       "letterboxdUrl": "https://letterboxd.com/film/i-play-rocky/",
       "tags": [],
       "cinemas": [
@@ -1283,7 +1436,7 @@
       "synopsis": "Follows Raymund Gunn, the last human private detective, in a futuristic world inhabited by humans and aliens.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Lo0DJm3tTz0",
       "letterboxdRating": 3.73,
-      "letterboxdRatingsCount": 9091,
+      "letterboxdRatingsCount": 9251,
       "letterboxdUrl": "https://letterboxd.com/film/ray-gunn/",
       "tags": [],
       "cinemas": [
@@ -1355,7 +1508,7 @@
       "synopsis": "On an Orkney isle, siblings Isla and Sandy hunt birds and talk to mythical beings while fighting off outsiders. Their lives change when Daniel, an awkward official, arrives to relocate them.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/iIwWrsIJUfI?si=BTtiXHZYezv4FmiJ",
       "letterboxdRating": 3.71,
-      "letterboxdRatingsCount": 21939,
+      "letterboxdRatingsCount": 21948,
       "letterboxdUrl": "https://letterboxd.com/film/the-incomer/",
       "tags": [
         "Standard",
@@ -1462,7 +1615,7 @@
       "synopsis": "Nick (JAI COURTNEY), affable heir to a wealthy rural landowner, discovers his fiancée, Kori (EMILY BROWNING), is cheating on him and wants nothing more than to just fix the problem. One night, he captures a rogue Fox (OLIVIA COLMAN), and she offers him a trade-off: if Nick lets her live, the Fox will help him save his relationship. All he has to do is push Kori into a magic hole with the power to change her into the perfect partner. Nick follows the Fox’s advice and the Kori who re-emerges seems to be everything he ever wanted. Until her strange new quirks make him question his decision.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=_XEZHlWlZ_o",
       "letterboxdRating": 3.68,
-      "letterboxdRatingsCount": 6681,
+      "letterboxdRatingsCount": 6684,
       "letterboxdUrl": "https://letterboxd.com/film/the-fox-2025/",
       "tags": [
         "Wheelchair"
@@ -1663,7 +1816,7 @@
       "synopsis": "FATHERLAND centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) - actress, writer and rally driver. In the summer of 1949, at the height of the Cold War, father and daughter embark on a challenging and emotional road trip in a black Buick taking them across a Germany in ruins - from US dominated Frankfurt to Soviet controlled Weimar. Returning home after sixteen years of exile in the US, Thomas Mann has to face not only a divided fatherland, but also a deep fracture within his own family. With FATHERLAND, Pawlikowski picks up where he left off with his award-winning Ida and Cold War, exploring – in his elliptic, distilled style - the themes of identity, family, love and guilt amid the turmoil and confusion of post-war Europe.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=k6Gt4BZGK5c",
       "letterboxdRating": 3.66,
-      "letterboxdRatingsCount": 71478,
+      "letterboxdRatingsCount": 71567,
       "letterboxdUrl": "https://letterboxd.com/film/fatherland-2026/",
       "tags": [
         "Standard",
@@ -1739,7 +1892,7 @@
       "id": "wicker::2026",
       "title": "Wicker",
       "year": 2026,
-      "director": "Eleanor Wilson, Alex Huston Fischer",
+      "director": "Alex Huston Fischer, Eleanor Wilson",
       "runtime": 106,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/0/8/9/2/1080892-wicker-0-600-0-900-crop.jpg?v=7bc9498e8b",
       "genres": [
@@ -1751,7 +1904,7 @@
       "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbors, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/3FqCH-Q_3TM?si=jOD-vGrcsCe9o5UE",
       "letterboxdRating": 3.65,
-      "letterboxdRatingsCount": 285811,
+      "letterboxdRatingsCount": 286043,
       "letterboxdUrl": "https://letterboxd.com/film/wicker/",
       "tags": [
         "Standard",
@@ -1869,7 +2022,7 @@
       "synopsis": "One year after Kevin was left home alone and had to defeat a pair of bumbling burglars, he accidentally finds himself in New York City with the same criminals.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/k0kJieJ1k6k?rel=0&wmode=transparent",
       "letterboxdRating": 3.62,
-      "letterboxdRatingsCount": 1332918,
+      "letterboxdRatingsCount": 1333120,
       "letterboxdUrl": "https://letterboxd.com/film/home-alone-2-lost-in-new-york/",
       "tags": [],
       "cinemas": [
@@ -1899,9 +2052,9 @@
       ],
       "tagline": "It only takes one",
       "synopsis": "A struggling primary school teacher begins to make some questionable decisions after one of her students is injured.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/4nhu80EmVQE?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/FIdT_iZBKNU",
       "letterboxdRating": 3.56,
-      "letterboxdRatingsCount": 105654,
+      "letterboxdRatingsCount": 105691,
       "letterboxdUrl": "https://letterboxd.com/film/bad-apples-2025/",
       "tags": [
         "Wheelchair"
@@ -1966,7 +2119,7 @@
       "id": "boss-cat::2026",
       "title": "Boss Cat",
       "year": 2026,
-      "director": "Genevieve Clay-Smith",
+      "director": "Genevieve Clay Smith",
       "runtime": 99,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/5/1/3/0/0/1551300-boss-cat-0-600-0-900-crop.jpg?v=4aba719586",
       "genres": [
@@ -2172,7 +2325,7 @@
       "synopsis": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/khQznzqhegE?si=YBkETDwgrWVzzKAU",
       "letterboxdRating": 3.5,
-      "letterboxdRatingsCount": 42289,
+      "letterboxdRatingsCount": 43281,
       "letterboxdUrl": "https://letterboxd.com/film/behemoth-2026/",
       "tags": [
         "Wheelchair",
@@ -2347,9 +2500,9 @@
       ],
       "tagline": "You’re confusing fiction with reality.",
       "synopsis": "Bitter Christmas tells two alternating stories, one starring Elsa, an advertising director, in 2004, during a long weekend in December. The second takes place in 2026 and stars Raúl, a screenwriter and director who is writing a script that we soon discover is the story of Elsa, her boyfriend Bonifacio, and her friends Patricia and Natalia. Mixed with fiction, Elsa is, in a way, Raúl's alter ego, who resorts to autofiction as a solution to a long period of creative drought. He looks inside himself, and he can't help but also look at the people who make up his most intimate universe: his partner and his assistant.\n\nThe film narrates the close relationship between reality and fiction, between inspiration and life, raising the debate about the limits of autofiction.\n\nSpanish language with English subtitles.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/R-9dlnkY448?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/R-9dlnkY448",
       "letterboxdRating": 3.14,
-      "letterboxdRatingsCount": 73202,
+      "letterboxdRatingsCount": 73225,
       "letterboxdUrl": "https://letterboxd.com/film/bitter-christmas/",
       "tags": [
         "Wheelchair",
@@ -2467,7 +2620,7 @@
       "synopsis": "Set inside a children’s television show gone horribly wrong.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/48KzWN78pXw",
       "letterboxdRating": 3.07,
-      "letterboxdRatingsCount": 462679,
+      "letterboxdRatingsCount": 462917,
       "letterboxdUrl": "https://letterboxd.com/film/buddy-2026/",
       "tags": [],
       "cinemas": [
@@ -2515,7 +2668,7 @@
       "synopsis": "This November, comedy icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Niro reunite, joined by Grammy winner and Oscar® nominee Ariana Grande.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/WU1867esUQw?si=NSi3Ja53XxP0RsOi",
       "letterboxdRating": 3.04,
-      "letterboxdRatingsCount": 133993,
+      "letterboxdRatingsCount": 134706,
       "letterboxdUrl": "https://letterboxd.com/film/focker-in-law/",
       "tags": [
         "Standard",
@@ -2529,14 +2682,6 @@
       ],
       "sessions": [
         {
-          "cinema": "Village Cinemas Hobart",
-          "suburb": "Hobart",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=351&sessionId=335464",
-          "tags": []
-        },
-        {
           "cinema": "State Cinema",
           "suburb": "North Hobart",
           "date": "2026-12-07",
@@ -2545,14 +2690,6 @@
           "tags": [
             "Standard"
           ]
-        },
-        {
-          "cinema": "Village Cinemas Glenorchy",
-          "suburb": "Glenorchy",
-          "date": "2026-12-07",
-          "time": "10:40",
-          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=359&sessionId=200852",
-          "tags": []
         },
         {
           "cinema": "Village Cinemas Hobart",
@@ -3062,8 +3199,8 @@
       "id": "hexed::2026",
       "title": "Hexed",
       "year": 2026,
-      "director": "Jason Hand, Fawn Veerasunthorn",
-      "runtime": 109,
+      "director": "Jason Hand, Josie Trinidad",
+      "runtime": 105,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/1/3/2/3/5/1413235-hexed-2026-0-600-0-900-crop.jpg?v=89ca8f7bf6",
       "genres": [
         "Family",
@@ -3073,41 +3210,31 @@
         "Fantasy"
       ],
       "tagline": "Something is happening to Billie...",
-      "synopsis": "“Disney’s Hexed,” an impulsive and unconventional teenage girl named Billie discovers secret magical abilities.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/nKy9eiWFXZo",
+      "synopsis": "An awkward teen and her Type-A mother learn her peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=T3o9J8kC-MY&t=1s",
       "letterboxdRating": 3.03,
-      "letterboxdRatingsCount": 47031,
+      "letterboxdRatingsCount": 47238,
       "letterboxdUrl": "https://letterboxd.com/film/hexed-2026/",
-      "tags": [],
+      "tags": [
+        "Wheelchair",
+        "Standard"
+      ],
       "cinemas": [
+        "State Cinema",
         "Village Cinemas Eastlands",
         "Village Cinemas Glenorchy",
         "Village Cinemas Hobart"
       ],
       "sessions": [
         {
-          "cinema": "Village Cinemas Hobart",
-          "suburb": "Hobart",
-          "date": "2026-12-07",
-          "time": "09:45",
-          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=351&sessionId=335463",
-          "tags": []
-        },
-        {
-          "cinema": "Village Cinemas Eastlands",
-          "suburb": "Rosny Park",
-          "date": "2026-12-07",
-          "time": "10:20",
-          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=358&sessionId=201884",
-          "tags": []
-        },
-        {
-          "cinema": "Village Cinemas Glenorchy",
-          "suburb": "Glenorchy",
+          "cinema": "State Cinema",
+          "suburb": "North Hobart",
           "date": "2026-12-07",
           "time": "10:30",
-          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=359&sessionId=200850",
-          "tags": []
+          "bookingUrl": "https://statecinema.com.au/cinemas/State/sessions/148140/HO00004609",
+          "tags": [
+            "Wheelchair"
+          ]
         },
         {
           "cinema": "Village Cinemas Hobart",
@@ -3174,6 +3301,16 @@
           "tags": []
         },
         {
+          "cinema": "State Cinema",
+          "suburb": "North Hobart",
+          "date": "2026-12-07",
+          "time": "18:00",
+          "bookingUrl": "https://statecinema.com.au/cinemas/State/sessions/148160/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
           "cinema": "Village Cinemas Glenorchy",
           "suburb": "Glenorchy",
           "date": "2026-12-07",
@@ -3204,6 +3341,16 @@
           "time": "10:15",
           "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=359&sessionId=200920",
           "tags": []
+        },
+        {
+          "cinema": "State Cinema",
+          "suburb": "North Hobart",
+          "date": "2026-12-08",
+          "time": "10:30",
+          "bookingUrl": "https://statecinema.com.au/cinemas/State/sessions/148193/HO00004609",
+          "tags": [
+            "Standard"
+          ]
         },
         {
           "cinema": "Village Cinemas Eastlands",
@@ -3302,6 +3449,16 @@
           "tags": []
         },
         {
+          "cinema": "State Cinema",
+          "suburb": "North Hobart",
+          "date": "2026-12-09",
+          "time": "10:30",
+          "bookingUrl": "https://statecinema.com.au/cinemas/State/sessions/148241/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
           "cinema": "Village Cinemas Glenorchy",
           "suburb": "Glenorchy",
           "date": "2026-12-09",
@@ -3382,6 +3539,16 @@
           "tags": []
         },
         {
+          "cinema": "State Cinema",
+          "suburb": "North Hobart",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "bookingUrl": "https://statecinema.com.au/cinemas/State/sessions/148260/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
           "cinema": "Village Cinemas Glenorchy",
           "suburb": "Glenorchy",
           "date": "2026-12-09",
@@ -3415,7 +3582,7 @@
       "synopsis": "Andrew Garfield stars as the legendary leader of a ferocious rebellion against the tyranny of King Richard II. As war burns across England, he forms an army of the people to face the King’s might in a fight for justice and survival.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/H6WCVhHqljo?si=SEEToTzdeG7qt3Eb",
       "letterboxdRating": 2.82,
-      "letterboxdRatingsCount": 81027,
+      "letterboxdRatingsCount": 81053,
       "letterboxdUrl": "https://letterboxd.com/film/the-uprising-2026/",
       "tags": [
         "Standard",
@@ -3611,7 +3778,7 @@
       "synopsis": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen. ",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/pu0eo60zPQQ",
       "letterboxdRating": 2.81,
-      "letterboxdRatingsCount": 14310,
+      "letterboxdRatingsCount": 14713,
       "letterboxdUrl": "https://letterboxd.com/film/violent-night-2/",
       "tags": [],
       "cinemas": [
@@ -6149,7 +6316,7 @@
       "id": "above-the-below::2026",
       "title": "Above the Below",
       "year": 2026,
-      "director": "Martin Owen, Idris Elba",
+      "director": "Idris Elba, Martin Owen",
       "runtime": 86,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/3/8/2/4/1083824-above-the-below-0-600-0-900-crop.jpg?v=0c3208054c",
       "genres": [
@@ -6219,80 +6386,6 @@
       ]
     },
     {
-      "id": "disney-s-hexed::2026",
-      "title": "Disney’s Hexed",
-      "year": 2026,
-      "director": null,
-      "runtime": 105,
-      "poster": "https://d2apwscfoijj3f.cloudfront.net/wpdata/images/115492-l.jpg",
-      "genres": [],
-      "tagline": null,
-      "synopsis": "An awkward teen and her Type-A mother learn her peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=T3o9J8kC-MY&t=1s",
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "Wheelchair",
-        "Standard"
-      ],
-      "cinemas": [
-        "State Cinema"
-      ],
-      "sessions": [
-        {
-          "cinema": "State Cinema",
-          "suburb": "North Hobart",
-          "date": "2026-12-07",
-          "time": "10:30",
-          "bookingUrl": "https://statecinema.com.au/cinemas/State/sessions/148140/HO00004609",
-          "tags": [
-            "Wheelchair"
-          ]
-        },
-        {
-          "cinema": "State Cinema",
-          "suburb": "North Hobart",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "bookingUrl": "https://statecinema.com.au/cinemas/State/sessions/148160/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
-          "cinema": "State Cinema",
-          "suburb": "North Hobart",
-          "date": "2026-12-08",
-          "time": "10:30",
-          "bookingUrl": "https://statecinema.com.au/cinemas/State/sessions/148193/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
-          "cinema": "State Cinema",
-          "suburb": "North Hobart",
-          "date": "2026-12-09",
-          "time": "10:30",
-          "bookingUrl": "https://statecinema.com.au/cinemas/State/sessions/148241/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
-          "cinema": "State Cinema",
-          "suburb": "North Hobart",
-          "date": "2026-12-09",
-          "time": "18:00",
-          "bookingUrl": "https://statecinema.com.au/cinemas/State/sessions/148260/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        }
-      ]
-    },
-    {
       "id": "moonstruck",
       "title": "Moonstruck",
       "year": null,
@@ -6333,101 +6426,6 @@
           "date": "2026-12-14",
           "time": "19:30",
           "bookingUrl": "https://www.rewindcinema.net/movie/moonstruck/",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "home-alone",
-      "title": "Home Alone",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": null,
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "Outdoor"
-      ],
-      "cinemas": [
-        "MyState Bank Arena Outdoor Cinema",
-        "Rewind Cinema at Kingborough Community Hub"
-      ],
-      "sessions": [
-        {
-          "cinema": "MyState Bank Arena Outdoor Cinema",
-          "suburb": "Glenorchy",
-          "date": "2026-12-12",
-          "time": "15:00",
-          "bookingUrl": "https://www.mystatebankarena.com.au/events/mystate-bank-arena-outdoor-cinema---christmas-edition",
-          "tags": [
-            "Outdoor"
-          ]
-        },
-        {
-          "cinema": "Rewind Cinema at Kingborough Community Hub",
-          "suburb": "Kingston",
-          "date": "2026-12-18",
-          "time": "18:15",
-          "bookingUrl": "https://www.rewindcinema.net/movie/home-alone/",
-          "tags": []
-        },
-        {
-          "cinema": "Rewind Cinema at Kingborough Community Hub",
-          "suburb": "Kingston",
-          "date": "2026-12-20",
-          "time": "16:00",
-          "bookingUrl": "https://www.rewindcinema.net/movie/home-alone/",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "spider-man-brand-new-brand-new-day::2026",
-      "title": "Spider-Man: (Brand New) Brand New Day",
-      "year": 2026,
-      "director": null,
-      "runtime": 152,
-      "poster": "https://images.ctfassets.net/0scfp84lysj4/1TeBoRlLeWLG2yx79f2qYf/beeed8e7ecd11c6fce82511191a91cde/10ar8f0_SMBND_EXT_A4poster_500px.jpg",
-      "genres": [],
-      "tagline": null,
-      "synopsis": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him.",
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Village Cinemas Hobart"
-      ],
-      "sessions": [
-        {
-          "cinema": "Village Cinemas Hobart",
-          "suburb": "Hobart",
-          "date": "2026-12-07",
-          "time": "20:50",
-          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=351&sessionId=335472",
-          "tags": []
-        },
-        {
-          "cinema": "Village Cinemas Hobart",
-          "suburb": "Hobart",
-          "date": "2026-12-08",
-          "time": "20:50",
-          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=351&sessionId=335527",
-          "tags": []
-        },
-        {
-          "cinema": "Village Cinemas Hobart",
-          "suburb": "Hobart",
-          "date": "2026-12-09",
-          "time": "20:50",
-          "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=351&sessionId=335560",
           "tags": []
         }
       ]
@@ -6946,80 +6944,6 @@
       ]
     },
     {
-      "id": "die-hard",
-      "title": "Die Hard",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": null,
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Rewind Cinema at Kingborough Community Hub"
-      ],
-      "sessions": [
-        {
-          "cinema": "Rewind Cinema at Kingborough Community Hub",
-          "suburb": "Kingston",
-          "date": "2026-12-18",
-          "time": "20:35",
-          "bookingUrl": "https://www.rewindcinema.net/movie/die-hard/",
-          "tags": []
-        },
-        {
-          "cinema": "Rewind Cinema at Kingborough Community Hub",
-          "suburb": "Kingston",
-          "date": "2026-12-20",
-          "time": "18:30",
-          "bookingUrl": "https://www.rewindcinema.net/movie/die-hard/",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "the-muppet-christmas-carol",
-      "title": "The Muppet Christmas Carol",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": null,
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Rewind Cinema at Kingborough Community Hub"
-      ],
-      "sessions": [
-        {
-          "cinema": "Rewind Cinema at Kingborough Community Hub",
-          "suburb": "Kingston",
-          "date": "2026-12-19",
-          "time": "14:00",
-          "bookingUrl": "https://www.rewindcinema.net/movie/the-muppet-christmas-carol/",
-          "tags": []
-        },
-        {
-          "cinema": "Rewind Cinema at Kingborough Community Hub",
-          "suburb": "Kingston",
-          "date": "2026-12-20",
-          "time": "14:00",
-          "bookingUrl": "https://www.rewindcinema.net/movie/the-muppet-christmas-carol/",
-          "tags": []
-        }
-      ]
-    },
-    {
       "id": "mayan::2026",
       "title": "Mayan",
       "year": 2026,
@@ -7277,7 +7201,7 @@
       "year": null,
       "director": null,
       "runtime": null,
-      "poster": null,
+      "poster": "https://img.vwassets.com/fivestarcinemas.com.au/new-farm/vertical_74d0b9da-4ed3-4d2e-a579-f01c24b0d1fc.jpg",
       "genres": [],
       "tagline": null,
       "synopsis": null,

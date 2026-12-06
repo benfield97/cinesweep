@@ -571,219 +571,192 @@
       cursor: pointer;
     }
 
-    /* ============================================================
-       FILM DETAIL SHEET (Paired backdrop + iOS-like drawer curve, asymmetric open/close)
-    ============================================================ */
-    .sheet-backdrop {
-      position: fixed;
-      inset: 0;
-      width: 100vw;
-      height: 100vh;
-      height: 100dvh;
-      z-index: 40;
-      background: rgba(10, 10, 10, 0.45);
-      opacity: 0;
-      pointer-events: none;
-      overscroll-behavior: contain;
-      touch-action: none;
-      transition: opacity 190ms var(--ease-drawer);
-    }
-
-    .sheet-backdrop.open {
-      opacity: 1;
-      pointer-events: auto;
-      transition: opacity 300ms var(--ease-drawer);
-    }
-
+    /* Film detail sheet */
     .sheet {
       position: fixed;
-      top: 0;
-      left: 0;
-      bottom: 0;
-      width: min(520px, 100vw);
+      inset: 0;
+      z-index: 50;
+      width: 100vw;
+      max-width: 100vw;
       height: 100vh;
       height: 100dvh;
-      background: var(--bg);
-      border-right: 2px solid var(--rule);
-      z-index: 50;
-      transform: translateX(-100%);
-      transition: transform 190ms var(--ease-drawer);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
+      overflow-y: auto;
       overscroll-behavior: contain;
+      background: var(--bg);
+      visibility: hidden;
+      opacity: 0;
+      transition: opacity 150ms ease-out, visibility 0s 150ms;
     }
 
     .sheet.open {
-      transform: translateX(0);
-      transition: transform 300ms var(--ease-drawer);
+      visibility: visible;
+      opacity: 1;
+      transition: opacity 190ms ease-out;
     }
 
     .sheet-bar {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      background: var(--bg);
+      border-bottom: 1px solid var(--ink);
+    }
+
+    .sheet-bar-inner, .sheet-body {
+      width: calc(100% - 40px);
+      max-width: 1160px;
+      margin-inline: auto;
+    }
+
+    .sheet-bar-inner {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: calc(14px + env(safe-area-inset-top, 0px)) 20px 14px;
-      border-bottom: 1px solid var(--rule);
-      font-family: var(--font-mono);
-      font-size: 11px;
+      padding-block: calc(12px + env(safe-area-inset-top, 0px)) 12px;
+      font: 500 11px var(--font-mono);
+      letter-spacing: .05em;
       text-transform: uppercase;
-      flex-shrink: 0;
     }
 
     .sheet-close {
-      border: 1px solid var(--rule);
+      border: 1px solid var(--ink);
       background: var(--bg);
       color: var(--ink);
-      padding: 4px 10px;
-      font-family: var(--font-display);
-      font-size: 12px;
-      font-weight: 700;
+      padding: 8px 16px;
+      font: inherit;
+      text-transform: uppercase;
       cursor: pointer;
     }
 
-    .sheet-close:hover { background: var(--ink); color: #fff; }
-
     .sheet-body {
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-      overscroll-behavior: contain;
-      padding: 20px 20px calc(28px + env(safe-area-inset-bottom, 0px));
-      flex: 1;
-      min-height: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      align-items: start;
+      gap: 32px;
+      padding-block: 24px calc(48px + env(safe-area-inset-bottom, 0px));
+      overflow-wrap: anywhere;
     }
 
     .sheet-hero {
       display: grid;
-      grid-template-columns: 116px 1fr;
+      grid-template-columns: minmax(84px, 30%) minmax(0, 1fr);
+      align-items: start;
       gap: 18px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--rule);
     }
 
-    .sheet-hero img {
-      width: 116px;
+    .sheet-poster {
       aspect-ratio: 2 / 3;
-      object-fit: cover;
-      display: block;
       background: var(--paper);
+    }
+
+    .sheet-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .sheet-poster img + .poster-fallback { display: none; }
+    .sheet-poster .pf-title {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+      overflow: hidden;
     }
 
     .sheet-title {
       margin: 0;
-      font-family: var(--font-display);
-      font-size: 24px;
-      font-weight: 700;
-      line-height: 1.08;
-      letter-spacing: -0.025em;
+      font: 700 clamp(24px, 3.3vw, 46px)/1.04 var(--font-display);
+      letter-spacing: -.04em;
     }
 
-    .sheet-meta {
-      margin-top: 6px;
-      font-size: 13px;
-      color: var(--ink-2);
-    }
+    .sheet-meta { margin-top: 8px; color: var(--ink-2); }
 
     .sheet-lb {
-      margin-top: 12px;
+      margin-top: 16px;
       display: inline-flex;
-      align-items: baseline;
-      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      color: var(--cobalt);
       text-decoration: none;
-      color: var(--ink);
     }
 
     .sheet-lb strong {
-      color: var(--cobalt);
-      font-family: var(--font-display);
-      font-size: 28px;
-      font-weight: 700;
-      line-height: 1;
+      font: 700 26px/1 var(--font-display);
       font-variant-numeric: tabular-nums;
     }
 
-    .sheet-lb span {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      text-decoration: underline;
-    }
+    .sheet-lb span { font: 11px var(--font-mono); text-decoration: underline; }
 
     .sheet-about {
-      padding: 16px 0;
-      border-bottom: 1px solid var(--rule);
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--ink);
+      display: grid;
+      gap: 16px;
     }
 
-    .sheet-tagline {
-      font-family: var(--font-display);
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--ink);
-      margin-bottom: 6px;
-    }
+    .sheet-tagline { margin: 0; font: italic 22px/1.3 Georgia, serif; }
+    .sheet-synopsis { margin: 0; max-width: 65ch; font-size: 15px; line-height: 1.65; }
 
-    .sheet-synopsis {
-      margin: 0;
-      font-size: 13.5px;
-      line-height: 1.55;
-      color: var(--ink-2);
-    }
-
-    .trailer-frame {
-      margin-top: 14px;
+    .trailer-frame, .trailer-play {
       width: 100%;
       aspect-ratio: 16 / 9;
-      border: 1px solid var(--rule);
-      background: #000;
+      border: 0;
+      background: var(--ink);
       display: block;
     }
 
-    .sheet-sessions {
-      margin-top: 16px;
+    .trailer-play {
+      position: relative;
+      overflow: hidden;
+      padding: 0;
+      color: white;
+      cursor: pointer;
     }
 
-    .sheet-day {
-      padding: 12px 0;
-      border-bottom: 1px solid var(--rule-soft);
-    }
-
-    .sheet-day:last-child { border-bottom: 0; }
-
-    .sheet-day-title {
-      font-family: var(--font-display);
-      font-size: 12px;
-      font-weight: 700;
+    .trailer-play img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .trailer-play span {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      padding: 12px 16px;
+      background: var(--ink);
+      font: 500 12px var(--font-mono);
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--cobalt);
-      margin-bottom: 8px;
+    }
+
+    .sheet-day { border-top: 1px solid var(--ink); padding-bottom: 20px; }
+    .sheet-day-title {
+      margin: 0;
+      padding-block: 10px;
+      font: 600 13px var(--font-mono);
+      text-transform: uppercase;
     }
 
     .sheet-cin-row {
+      border-top: 1px solid var(--rule-soft);
       display: flex;
-      justify-content: space-between;
       align-items: baseline;
+      justify-content: space-between;
       flex-wrap: wrap;
-      gap: 6px 12px;
-      padding: 5px 0;
+      gap: 8px 16px;
+      padding: 12px 0;
     }
 
-    .sheet-cin-name {
-      font-weight: 600;
-      font-size: 13px;
-    }
+    .sheet-cin-name { font-weight: 600; }
+    .sheet-cin-name small { display: block; color: var(--ink-2); font-weight: 400; }
+    .sheet-times { display: flex; flex-wrap: wrap; gap: 6px; }
 
-    .sheet-cin-name small {
-      font-weight: 400;
-      color: var(--ink-3);
-      margin-left: 4px;
-    }
-
-    .sheet-times {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
+    @media (min-width: 900px) {
+      .sheet-bar-inner, .sheet-body { width: calc(100% - 96px); }
+      .sheet-body {
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+        column-gap: 52px;
+        padding-block: 40px 64px;
+      }
+      .sheet-hero { grid-template-columns: clamp(175px, 15vw, 195px) minmax(0, 1fr); gap: 24px; }
     }
 
     .time-btn {
@@ -855,15 +828,12 @@
       }
       .cinema-drawer-inner { padding: 0 14px; }
       .cinema-drawer.open .cinema-drawer-inner { padding: 12px 14px; }
-      .sheet {
-        width: 100vw;
-        height: 100dvh;
-        border-right: 0;
-      }
+
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .sheet, .film-entry, .poster-box img, .wall-anim-left, .wall-anim-right {
+      .sheet, .sheet.open { transition: none; }
+      .film-entry, .poster-box img, .wall-anim-left, .wall-anim-right {
         transition-property: opacity, color, background-color, border-color;
         animation: none;
       }
@@ -927,11 +897,12 @@
 
   <main id="wall"></main>
 
-  <div class="sheet-backdrop" id="sheetBackdrop"></div>
-  <aside class="sheet" id="sheet" aria-hidden="true">
+  <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" inert aria-hidden="true">
     <div class="sheet-bar">
-      <span id="sheetKicker">Film details</span>
-      <button class="sheet-close" id="sheetClose">Close</button>
+      <div class="sheet-bar-inner">
+        <span id="sheetKicker">Film details</span>
+        <button class="sheet-close" id="sheetClose">Close</button>
+      </div>
     </div>
     <div class="sheet-body" id="sheetBody"></div>
   </aside>
@@ -1117,6 +1088,8 @@
       return out;
     }
 
+    const lbDotsSvg = `<svg class="lb-dots" viewBox="0 0 18 6" aria-hidden="true"><circle cx="3" cy="3" r="2.6" fill="#ff8000"/><circle cx="9" cy="3" r="2.6" fill="#00e054"/><circle cx="15" cy="3" r="2.6" fill="#40bcf4"/></svg>`;
+
     function renderCard(f, daySessions) {
       const primary = daySessions[0];
       const uniqueCins = [...new Set(daySessions.map((s) => s.cinema))];
@@ -1142,7 +1115,6 @@
           ? `<img src="${esc(f.poster)}" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" /><div class="poster-fallback" style="display:none"><span class="pf-year">${esc(f.year || cityMeta().state)}</span><span class="pf-title">${esc(f.title)}</span><span class="pf-cin">${esc(primary.cinema)}</span></div>`
           : fallbackHtml;
 
-      const lbDotsSvg = `<svg class="lb-dots" viewBox="0 0 18 6" aria-hidden="true"><circle cx="3" cy="3" r="2.6" fill="#ff8000"/><circle cx="9" cy="3" r="2.6" fill="#00e054"/><circle cx="15" cy="3" r="2.6" fill="#40bcf4"/></svg>`;
 
       const scoreHtml =
         f.letterboxdRating !== null
@@ -1259,6 +1231,7 @@
         .join("");
     }
 
+    let sheetOpener;
     let savedScrollY = 0;
 
     function lockBodyScroll() {
@@ -1300,14 +1273,16 @@
       if (f.director) metaParts.push(f.director);
       if (f.runtime) metaParts.push(`${f.runtime} min`);
 
-      const posterHtml = f.poster
-        ? `<img src="${esc(f.poster)}" alt="" />`
-        : `<div class="poster-fallback" style="width:116px;aspect-ratio:2/3"><span class="pf-year">${esc(f.year || cityMeta().state)}</span><span class="pf-title" style="font-size:14px">${esc(f.title)}</span><span></span></div>`;
+      const posterHtml = `<div class="sheet-poster" aria-hidden="true">
+        ${f.poster ? `<img src="${esc(f.poster)}" alt="" onerror="this.remove()" />` : ""}
+        <div class="poster-fallback"><span class="pf-year">${esc(f.year || cityMeta().state)}</span>
+          <span class="pf-title">${esc(f.title)}</span><span class="pf-cin">${esc(sess[0]?.cinema || "")}</span></div>
+      </div>`;
 
       const lbHtml =
         f.letterboxdRating !== null
           ? `<a class="sheet-lb" href="${esc(f.letterboxdUrl)}" target="_blank" rel="noopener">
-               <strong>${f.letterboxdRating.toFixed(2)}</strong>
+               ${lbDotsSvg}<strong>${f.letterboxdRating.toFixed(2)}</strong>
                <span>Letterboxd${f.letterboxdRatingsCount ? ` (${fmtCount(f.letterboxdRatingsCount)})` : ""}</span>
              </a>`
           : f.letterboxdUrl
@@ -1330,31 +1305,34 @@
               </div>`
             )
             .join("");
-          return `<div class="sheet-day"><div class="sheet-day-title">${p.full}</div>${rows}</div>`;
+          return `<div class="sheet-day"><h3 class="sheet-day-title">${p.full}</h3>${rows}</div>`;
         })
         .join("");
 
+      const trailerId = f.trailerEmbed?.match(/(?:embed\/|[?&]v=)([A-Za-z0-9_-]{11})(?=[?&#/]|$)/)?.[1];
       const aboutHtml =
-        (f.letterboxdUrl && f.tagline) || f.synopsis || f.trailerEmbed
+        f.tagline || f.synopsis || f.trailerEmbed
           ? `<div class="sheet-about">
-               ${f.letterboxdUrl && f.tagline ? `<div class="sheet-tagline">${esc(f.tagline)}</div>` : ""}
+               ${f.tagline ? `<div class="sheet-tagline">${esc(f.tagline)}</div>` : ""}
                ${f.synopsis ? `<p class="sheet-synopsis">${esc(f.synopsis)}</p>` : ""}
-               ${f.trailerEmbed ? `<div id="trailerSlot"><iframe class="trailer-frame" src="${esc(f.trailerEmbed)}" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>` : ""}
+               ${f.trailerEmbed ? `<div id="trailerSlot"><button type="button" class="trailer-play">${trailerId ? `<img src="https://i.ytimg.com/vi/${trailerId}/hqdefault.jpg" alt="" loading="lazy">` : ""}<span>Play trailer</span></button></div>` : ""}
              </div>`
           : "";
 
       $("sheetKicker").textContent = `${sess.length} screening${sess.length === 1 ? "" : "s"} in ${cityMeta().name}`;
       $("sheetBody").innerHTML = `
-        <div class="sheet-hero">
-          ${posterHtml}
-          <div>
-            <h2 class="sheet-title">${esc(f.title)}</h2>
-            <div class="sheet-meta">${esc(metaParts.join(" · "))}</div>
-            ${f.genres?.length ? `<div class="sheet-meta">${esc(f.genres.slice(0, 4).join(", "))}</div>` : ""}
-            ${lbHtml}
+        <div class="sheet-info">
+          <div class="sheet-hero">
+            ${posterHtml}
+            <div>
+              <h2 class="sheet-title" id="sheetTitle">${esc(f.title)}</h2>
+              <div class="sheet-meta">${esc(metaParts.join(" · "))}</div>
+              ${f.genres?.length ? `<div class="sheet-meta">${esc(f.genres.slice(0, 4).join(", "))}</div>` : ""}
+              ${lbHtml}
+            </div>
           </div>
+          ${aboutHtml}
         </div>
-        ${aboutHtml}
         <div class="sheet-sessions">${sessionsHtml}</div>
       `;
 
@@ -1362,21 +1340,35 @@
       trackEvent("film_open", filmProps);
       function trackLink(e) {
         if (e.type === "auxclick" && e.button !== 1) return;
+        if (e.type === "click" && e.target.closest(".trailer-play")) {
+          const url = new URL(trailerId ? `https://www.youtube-nocookie.com/embed/${trailerId}` : f.trailerEmbed);
+          url.searchParams.set("autoplay", "1");
+          $("trailerSlot").innerHTML = `<iframe class="trailer-frame" title="${esc(f.title)} trailer" src="${esc(url.href)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+          $("trailerSlot").firstElementChild.focus();
+        }
         const link = e.target.closest("a");
         if (link?.matches(".sheet-lb")) trackEvent("letterboxd_click", filmProps);
         if (link?.matches(".time-btn")) trackEvent("booking_click", { film: f.title, ...link.dataset });
       }
       $("sheetBody").onclick = trackLink;
       $("sheetBody").onauxclick = trackLink;
-      $("sheetBody").scrollTop = 0;
+      sheetOpener = document.activeElement;
+      $("sheet").scrollTop = 0;
       lockBodyScroll();
-      $("sheetBackdrop").classList.add("open");
+      document.querySelector(".masthead").inert = true;
+      $("wall").inert = true;
+      $("sheet").inert = false;
       $("sheet").classList.add("open");
       $("sheet").setAttribute("aria-hidden", "false");
+      $("sheetClose").focus({ preventScroll: true });
     }
 
     function closeSheet() {
-      $("sheetBackdrop").classList.remove("open");
+      if (!$("sheet").classList.contains("open")) return;
+      $("sheet").inert = true;
+      document.querySelector(".masthead").inert = false;
+      $("wall").inert = false;
+      sheetOpener?.focus({ preventScroll: true });
       $("sheet").classList.remove("open");
       $("sheet").setAttribute("aria-hidden", "true");
       unlockBodyScroll();
@@ -1484,7 +1476,6 @@
     });
 
     $("sheetClose").addEventListener("click", closeSheet);
-    $("sheetBackdrop").addEventListener("click", closeSheet);
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") closeSheet();
     });
