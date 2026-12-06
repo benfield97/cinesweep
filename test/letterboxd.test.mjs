@@ -122,3 +122,10 @@ test("city sessions keep an unmatched first-run listing separate from a verified
   assert.deepEqual([...verified.cinemas], ["ACMI", "Astor"]);
   assert.equal(verified.tagline, "Classic tagline");
 });
+
+test("a first-run feature does not pick a same-title short on recency alone", async () => {
+  const feature = { title: "Bad Apples", slug: "bad-apples-2025", year: 2025, runtime: 100 };
+  const short = { title: "Bad Apples", slug: "bad-apples-2026", year: 2026, runtime: 6 };
+  assert.equal(await lookup({ title: feature.title }, [short, feature]), feature);
+  assert.equal(await lookup({ title: short.title, year: 2026, runtime: 6 }, [short, feature]), short);
+});

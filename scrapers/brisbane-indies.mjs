@@ -69,10 +69,12 @@ async function gomaListings() {
     if (!link.length || /Event Ended|Cancelled/i.test(card.find(".card__admission").text())) return [];
     const when = card.find(".card__when").text().match(/(\d{1,2}(?:[.:]\d{2})?)\s*(am|pm),\s*\w+\s+(\d+\s+\w+\s+\d{4})/i);
     if (!when) return [];
+    const release = link.find('[title="Release Date"]').text().match(/\b(?:19|20)\d{2}\b/);
     const title = link.clone();
     title.find('[title="Release Date"], [title="Age Restriction/Classification"]').remove();
     return [{
       city: "brisbane", cinema: "GOMA Australian Cinémathèque", suburb: "South Brisbane",
+      year: release ? Number(release[0]) : null,
       rawTitle: title.text().replace(/\s+/g, " ").trim(), date: new Date(when[3] + " GMT").toISOString().slice(0, 10),
       time: parseTimeTo24h(when[1].replace(".", ":") + when[2]), bookingUrl: new URL(card.find('a[href*="qtix"]').attr("href") || link.attr("href"), goma).href,
       poster: card.find("img").attr("src") || null, tags: card.find(".card__info").map((_, tag) => $(tag).text().trim()).get().filter(Boolean),
