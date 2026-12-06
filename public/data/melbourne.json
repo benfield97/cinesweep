@@ -7,11 +7,11 @@
     "lat": -37.8136,
     "lon": 144.9631
   },
-  "updatedAt": "2026-12-06T11:26:26.929Z",
+  "updatedAt": "2026-12-06T12:39:20.561Z",
   "today": "2026-12-06",
-  "totalFilms": 211,
-  "totalSessions": 6128,
-  "ratedFilms": 165,
+  "totalFilms": 208,
+  "totalSessions": 6125,
+  "ratedFilms": 162,
   "cinemas": [
     {
       "name": "ACMI",
@@ -59,7 +59,7 @@
       "name": "Dromana Drive-In",
       "suburb": "Dromana",
       "tier": "indie",
-      "sessions": 11
+      "sessions": 8
     },
     {
       "name": "Eclipse Cinema",
@@ -346,123 +346,144 @@
   ],
   "sources": [
     {
-      "name": "Eclipse Cinema",
+      "name": "HOYTS Cinemas AU",
       "ok": true,
-      "sessions": 118,
+      "sessions": 8202,
       "invalid": 0,
-      "ms": 241
+      "ms": 758
     },
     {
       "name": "The Astor Theatre",
       "ok": true,
       "sessions": 33,
       "invalid": 0,
-      "ms": 353
+      "ms": 1226
+    },
+    {
+      "name": "Eclipse Cinema",
+      "ok": true,
+      "sessions": 118,
+      "invalid": 0,
+      "ms": 1286
     },
     {
       "name": "Thornbury Picture House",
       "ok": true,
       "sessions": 34,
       "invalid": 0,
-      "ms": 618
+      "ms": 1499
     },
     {
       "name": "Canberra Indies",
       "ok": true,
       "sessions": 376,
       "invalid": 0,
-      "ms": 1366
+      "ms": 1888
     },
     {
-      "name": "Sun Theatre",
+      "name": "Event / BCC Cinemas AU",
       "ok": true,
-      "sessions": 160,
+      "sessions": 8452,
       "invalid": 0,
-      "ms": 1707
-    },
-    {
-      "name": "Hobart Cinemas",
-      "ok": true,
-      "sessions": 663,
-      "invalid": 0,
-      "ms": 1882
-    },
-    {
-      "name": "Lido / Classic / Cameo",
-      "ok": true,
-      "sessions": 388,
-      "invalid": 0,
-      "ms": 2465
+      "ms": 2088
     },
     {
       "name": "Darwin Cinemas",
       "ok": true,
       "sessions": 165,
       "invalid": 0,
-      "ms": 2470
+      "ms": 2247
     },
     {
-      "name": "Dendy Cinemas AU",
+      "name": "Sun Theatre",
       "ok": true,
-      "sessions": 2323,
+      "sessions": 160,
       "invalid": 0,
-      "ms": 4416
+      "ms": 2343
+    },
+    {
+      "name": "Hobart Cinemas",
+      "ok": true,
+      "sessions": 663,
+      "invalid": 0,
+      "ms": 2992
+    },
+    {
+      "name": "Lido / Classic / Cameo",
+      "ok": true,
+      "sessions": 388,
+      "invalid": 0,
+      "ms": 3298
+    },
+    {
+      "name": "Reading Cinemas AU",
+      "ok": true,
+      "sessions": 1757,
+      "invalid": 0,
+      "ms": 3656
     },
     {
       "name": "Sydney Indies",
       "ok": true,
-      "sessions": 810,
+      "sessions": 811,
       "invalid": 0,
-      "ms": 4447
+      "ms": 4727
     },
     {
-      "name": "ACMI",
+      "name": "Dendy Cinemas AU",
       "ok": true,
-      "sessions": 20,
+      "sessions": 2322,
       "invalid": 0,
-      "ms": 6225
+      "ms": 5193
     },
     {
       "name": "Brisbane Indies",
       "ok": true,
-      "sessions": 1986,
+      "sessions": 1982,
       "invalid": 0,
-      "ms": 6265
-    },
-    {
-      "name": "Palace Cinemas AU",
-      "ok": true,
-      "sessions": 2374,
-      "invalid": 0,
-      "ms": 8412
+      "ms": 6758
     },
     {
       "name": "Cinema Nova",
       "ok": true,
       "sessions": 1179,
       "invalid": 0,
-      "ms": 8454
+      "ms": 8890
+    },
+    {
+      "name": "Palace Cinemas AU",
+      "ok": true,
+      "sessions": 2367,
+      "invalid": 0,
+      "ms": 8962
+    },
+    {
+      "name": "ACMI",
+      "ok": true,
+      "sessions": 20,
+      "invalid": 0,
+      "ms": 9061
     },
     {
       "name": "Perth Indies",
       "ok": true,
-      "sessions": 854,
+      "sessions": 849,
       "invalid": 0,
-      "ms": 8980
+      "ms": 12062
     },
     {
       "name": "Melbourne Extras",
       "ok": true,
-      "sessions": 4005,
+      "sessions": 4002,
       "invalid": 0,
-      "ms": 40900
+      "ms": 42334
     },
     {
       "name": "Adelaide Indies",
       "ok": true,
       "sessions": 1148,
       "invalid": 0,
-      "ms": 86001
+      "ms": 66106
     }
   ],
   "films": [
@@ -4765,7 +4786,7 @@
       ]
     },
     {
-      "id": "the-odyssey::2026",
+      "id": "the-odyssey",
       "title": "The Odyssey",
       "year": 2026,
       "director": "Christopher Nolan",
@@ -4782,11 +4803,26 @@
       "letterboxdRating": 4.33,
       "letterboxdRatingsCount": 4977671,
       "letterboxdUrl": "https://letterboxd.com/film/the-odyssey-2026/",
-      "tags": [],
+      "tags": [
+        "CC & AD",
+        "IMAX 70mm"
+      ],
       "cinemas": [
+        "Cinema Nova",
+        "IMAX Melbourne",
         "Pentridge Cinema"
       ],
       "sessions": [
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-07",
+          "time": "15:45",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427507",
+          "tags": [
+            "CC & AD"
+          ]
+        },
         {
           "cinema": "Pentridge Cinema",
           "suburb": "Coburg",
@@ -4802,6 +4838,106 @@
           "time": "03:00",
           "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150752",
           "tags": []
+        },
+        {
+          "cinema": "IMAX Melbourne",
+          "suburb": "Carlton",
+          "date": "2026-12-10",
+          "time": "16:10",
+          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23806/tickets",
+          "tags": [
+            "IMAX 70mm"
+          ]
+        },
+        {
+          "cinema": "IMAX Melbourne",
+          "suburb": "Carlton",
+          "date": "2026-12-10",
+          "time": "19:45",
+          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23807/tickets",
+          "tags": [
+            "IMAX 70mm"
+          ]
+        },
+        {
+          "cinema": "IMAX Melbourne",
+          "suburb": "Carlton",
+          "date": "2026-12-11",
+          "time": "16:10",
+          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23808/tickets",
+          "tags": [
+            "IMAX 70mm"
+          ]
+        },
+        {
+          "cinema": "IMAX Melbourne",
+          "suburb": "Carlton",
+          "date": "2026-12-11",
+          "time": "19:45",
+          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23809/tickets",
+          "tags": [
+            "IMAX 70mm"
+          ]
+        },
+        {
+          "cinema": "IMAX Melbourne",
+          "suburb": "Carlton",
+          "date": "2026-12-12",
+          "time": "13:50",
+          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23810/tickets",
+          "tags": [
+            "IMAX 70mm"
+          ]
+        },
+        {
+          "cinema": "IMAX Melbourne",
+          "suburb": "Carlton",
+          "date": "2026-12-12",
+          "time": "17:25",
+          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23811/tickets",
+          "tags": [
+            "IMAX 70mm"
+          ]
+        },
+        {
+          "cinema": "IMAX Melbourne",
+          "suburb": "Carlton",
+          "date": "2026-12-12",
+          "time": "21:00",
+          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23812/tickets",
+          "tags": [
+            "IMAX 70mm"
+          ]
+        },
+        {
+          "cinema": "IMAX Melbourne",
+          "suburb": "Carlton",
+          "date": "2026-12-13",
+          "time": "12:40",
+          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23813/tickets",
+          "tags": [
+            "IMAX 70mm"
+          ]
+        },
+        {
+          "cinema": "IMAX Melbourne",
+          "suburb": "Carlton",
+          "date": "2026-12-13",
+          "time": "16:15",
+          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23814/tickets",
+          "tags": [
+            "IMAX 70mm"
+          ]
+        },
+        {
+          "cinema": "IMAX Melbourne",
+          "suburb": "Carlton",
+          "date": "2026-12-13",
+          "time": "19:50",
+          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23815/tickets",
+          "tags": [
+            "IMAX 70mm"
+          ]
         }
       ]
     },
@@ -6669,9 +6805,9 @@
       "tags": [
         "Preview",
         "Rooftop",
+        "Event",
         "Special Event",
-        "SPECIAL EVENT",
-        "Event"
+        "SPECIAL EVENT"
       ],
       "cinemas": [
         "Cinema Nova",
@@ -6843,6 +6979,45 @@
       ]
     },
     {
+      "id": "the-muppet-christmas-carol",
+      "title": "The Muppet Christmas Carol",
+      "year": 1992,
+      "director": "Brian Henson",
+      "runtime": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57",
+      "genres": [
+        "Drama",
+        "Family",
+        "Comedy",
+        "Music",
+        "Fantasy"
+      ],
+      "tagline": null,
+      "synopsis": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during night-time visitations by the Ghosts of Christmas Past, Present and Future.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/JXaVI60BFJM?rel=0&wmode=transparent",
+      "letterboxdRating": 4.05,
+      "letterboxdRatingsCount": 410129,
+      "letterboxdUrl": "https://letterboxd.com/film/the-muppet-christmas-carol/",
+      "tags": [
+        "Double Feature"
+      ],
+      "cinemas": [
+        "The Astor Theatre"
+      ],
+      "sessions": [
+        {
+          "cinema": "The Astor Theatre",
+          "suburb": "St Kilda",
+          "date": "2026-12-20",
+          "time": "14:00",
+          "bookingUrl": "https://www.astortheatre.net.au/sessions",
+          "tags": [
+            "Double Feature"
+          ]
+        }
+      ]
+    },
+    {
       "id": "cache-hidden",
       "title": "Cache (Hidden)",
       "year": 2005,
@@ -6905,45 +7080,6 @@
           "time": "18:00",
           "bookingUrl": "https://ticketing.oz.veezi.com/purchase/2452?siteToken=vp8p94rb2b46tshes7ac8j70sr",
           "tags": []
-        }
-      ]
-    },
-    {
-      "id": "the-muppet-christmas-carol",
-      "title": "The Muppet Christmas Carol",
-      "year": 1992,
-      "director": "Brian Henson",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57",
-      "genres": [
-        "Drama",
-        "Family",
-        "Comedy",
-        "Music",
-        "Fantasy"
-      ],
-      "tagline": null,
-      "synopsis": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during night-time visitations by the Ghosts of Christmas Past, Present and Future.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/JXaVI60BFJM?rel=0&wmode=transparent",
-      "letterboxdRating": 4.05,
-      "letterboxdRatingsCount": 410129,
-      "letterboxdUrl": "https://letterboxd.com/film/the-muppet-christmas-carol/",
-      "tags": [
-        "Double Feature"
-      ],
-      "cinemas": [
-        "The Astor Theatre"
-      ],
-      "sessions": [
-        {
-          "cinema": "The Astor Theatre",
-          "suburb": "St Kilda",
-          "date": "2026-12-20",
-          "time": "14:00",
-          "bookingUrl": "https://www.astortheatre.net.au/sessions",
-          "tags": [
-            "Double Feature"
-          ]
         }
       ]
     },
@@ -8264,7 +8400,7 @@
       ]
     },
     {
-      "id": "look-back::2026",
+      "id": "look-back",
       "title": "Look Back",
       "year": 2026,
       "director": "Hirokazu Kore-eda",
@@ -9594,6 +9730,224 @@
       ]
     },
     {
+      "id": "sense-and-sensibility",
+      "title": "Sense and Sensibility",
+      "year": 2026,
+      "director": "Georgia Oakley",
+      "runtime": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/7/9/9/0/1/1379901-sense-and-sensibility-2026-0-600-0-900-crop.jpg?v=b5907f1c8c",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "tagline": "No one knows your heart like a sister.",
+      "synopsis": "No one knows your heart like a sister.\n\nFrom BAFTA nominated director Georgia Oakley (Blue Jean), comes the adaptation of Jane Austen’s beloved novel, SENSE AND SENSIBILITY, a sweeping period drama that follows three sisters’ experiences of love, loss and heartbreak.\n\nFollowing the death of their father, the Dashwood sisters; the sensible and prudent Elinor, the romantic and passionate Marianne, and the young Margaret, and their mother are left financially destitute, when their family estate, Norland Park, is left to their half-brother John on the basis of a law that limits the transfer of property to male heirs. Although he is instructed to take care of his sisters, John is dissuaded of his duty by his greedy wife and they are forced to move to Barton Cottage in rural Devonshire, offered to them by a generous relative Sir John Middleton.\n\nBefore leaving Norland, Elinor forms a quiet connection to Edward Ferrars, the brother of John’s wife, but they are separated when she moves and discovers his prior engagement to Lucy Steele. While Marianne struggles with her romantic aspirations when she must choose between the young and attractive John Willoughby and the older and sensible Colonel Brandon.\n\nFeaturing an outstanding lead cast, including Golden Globe nominee Daisy Edgar-Jones (Normal People) as Elinor, Esmé Creed-Miles (Hanna) as Marianne, BAFTA nominee George MacKay (1917) as Edward, Golden Globe nominee Caitríona Balfe (Outlander) as Mrs. Dashwood and BAFTA winner Fiona Shaw (Killing Eve) as Mrs. Jennings, SENSE AND SENSIBILITY artfully explores the contention between living by your head or by your heart, showcasing that by having a balance of both rational thought (sense) and genuine feeling (sensibility) one will live a truly content life.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/XPas2JTqspE",
+      "letterboxdRating": 3.95,
+      "letterboxdRatingsCount": 328462,
+      "letterboxdUrl": "https://letterboxd.com/film/sense-and-sensibility-2026/",
+      "tags": [
+        "OC"
+      ],
+      "cinemas": [
+        "Arts Centre Warburton",
+        "Cinema Nova",
+        "Palace Balwyn Cinema",
+        "Peninsula Cinemas Rosebud",
+        "Pentridge Cinema",
+        "The Memo Healesville",
+        "Waverley Cinemas"
+      ],
+      "sessions": [
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-06",
+          "time": "10:40",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427430",
+          "tags": []
+        },
+        {
+          "cinema": "Arts Centre Warburton",
+          "suburb": "Warburton",
+          "date": "2026-12-06",
+          "time": "13:00",
+          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
+          "tags": []
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-06",
+          "time": "18:05",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427431",
+          "tags": []
+        },
+        {
+          "cinema": "Waverley Cinemas",
+          "suburb": "Mount Waverley",
+          "date": "2026-12-07",
+          "time": "10:20",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/11824?siteToken=rh731nbzy5pq2z06myngtnavg0",
+          "tags": []
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-07",
+          "time": "10:40",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427430",
+          "tags": []
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-07",
+          "time": "18:05",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427431",
+          "tags": []
+        },
+        {
+          "cinema": "Palace Balwyn Cinema",
+          "suburb": "Balwyn",
+          "date": "2026-12-08",
+          "time": "05:00",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=100&session=396607",
+          "tags": []
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-08",
+          "time": "10:40",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427430",
+          "tags": []
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-08",
+          "time": "18:05",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427431",
+          "tags": []
+        },
+        {
+          "cinema": "The Memo Healesville",
+          "suburb": "Healesville",
+          "date": "2026-12-08",
+          "time": "19:00",
+          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-08",
+          "time": "21:45",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150715",
+          "tags": []
+        },
+        {
+          "cinema": "Palace Balwyn Cinema",
+          "suburb": "Balwyn",
+          "date": "2026-12-09",
+          "time": "05:00",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=100&session=396632",
+          "tags": []
+        },
+        {
+          "cinema": "Waverley Cinemas",
+          "suburb": "Mount Waverley",
+          "date": "2026-12-09",
+          "time": "10:30",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/10874?siteToken=rh731nbzy5pq2z06myngtnavg0",
+          "tags": []
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-09",
+          "time": "10:40",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427430",
+          "tags": []
+        },
+        {
+          "cinema": "The Memo Healesville",
+          "suburb": "Healesville",
+          "date": "2026-12-09",
+          "time": "13:00",
+          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
+          "tags": [
+            "OC"
+          ]
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-09",
+          "time": "18:05",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427431",
+          "tags": []
+        },
+        {
+          "cinema": "The Memo Healesville",
+          "suburb": "Healesville",
+          "date": "2026-12-09",
+          "time": "19:00",
+          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-09",
+          "time": "21:45",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150773",
+          "tags": []
+        },
+        {
+          "cinema": "Palace Balwyn Cinema",
+          "suburb": "Balwyn",
+          "date": "2026-12-10",
+          "time": "05:00",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=100&session=396673",
+          "tags": []
+        },
+        {
+          "cinema": "Arts Centre Warburton",
+          "suburb": "Warburton",
+          "date": "2026-12-11",
+          "time": "13:00",
+          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
+          "tags": []
+        },
+        {
+          "cinema": "Arts Centre Warburton",
+          "suburb": "Warburton",
+          "date": "2026-12-12",
+          "time": "16:00",
+          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
+          "tags": []
+        },
+        {
+          "cinema": "Peninsula Cinemas Rosebud",
+          "suburb": "Rosebud",
+          "date": "2026-12-15",
+          "time": "11:30",
+          "bookingUrl": "https://www.movietkts.com.au/redirectURL.jsp?venuecode=ROSBUD&moviecode=SENSEANDSE&sessioncode=223834&linktype=TICKET",
+          "tags": []
+        },
+        {
+          "cinema": "The Memo Healesville",
+          "suburb": "Healesville",
+          "date": "2026-12-16",
+          "time": "16:00",
+          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "a-better-tomorrow",
       "title": "A Better Tomorrow",
       "year": 1986,
@@ -9686,71 +10040,6 @@
           "date": "2026-12-16",
           "time": "18:45",
           "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=423529",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "sense-and-sensibility::2026",
-      "title": "Sense and Sensibility",
-      "year": 2026,
-      "director": "Georgia Oakley",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/7/9/9/0/1/1379901-sense-and-sensibility-2026-0-600-0-900-crop.jpg?v=b5907f1c8c",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "tagline": "No one knows your heart like a sister.",
-      "synopsis": "No one knows your heart like a sister.\n\nFrom BAFTA nominated director Georgia Oakley (Blue Jean), comes the adaptation of Jane Austen’s beloved novel, SENSE AND SENSIBILITY, a sweeping period drama that follows three sisters’ experiences of love, loss and heartbreak.\n\nFollowing the death of their father, the Dashwood sisters; the sensible and prudent Elinor, the romantic and passionate Marianne, and the young Margaret, and their mother are left financially destitute, when their family estate, Norland Park, is left to their half-brother John on the basis of a law that limits the transfer of property to male heirs. Although he is instructed to take care of his sisters, John is dissuaded of his duty by his greedy wife and they are forced to move to Barton Cottage in rural Devonshire, offered to them by a generous relative Sir John Middleton.\n\nBefore leaving Norland, Elinor forms a quiet connection to Edward Ferrars, the brother of John’s wife, but they are separated when she moves and discovers his prior engagement to Lucy Steele. While Marianne struggles with her romantic aspirations when she must choose between the young and attractive John Willoughby and the older and sensible Colonel Brandon.\n\nFeaturing an outstanding lead cast, including Golden Globe nominee Daisy Edgar-Jones (Normal People) as Elinor, Esmé Creed-Miles (Hanna) as Marianne, BAFTA nominee George MacKay (1917) as Edward, Golden Globe nominee Caitríona Balfe (Outlander) as Mrs. Dashwood and BAFTA winner Fiona Shaw (Killing Eve) as Mrs. Jennings, SENSE AND SENSIBILITY artfully explores the contention between living by your head or by your heart, showcasing that by having a balance of both rational thought (sense) and genuine feeling (sensibility) one will live a truly content life.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/XPas2JTqspE",
-      "letterboxdRating": 3.95,
-      "letterboxdRatingsCount": 328462,
-      "letterboxdUrl": "https://letterboxd.com/film/sense-and-sensibility-2026/",
-      "tags": [],
-      "cinemas": [
-        "Palace Balwyn Cinema",
-        "Pentridge Cinema"
-      ],
-      "sessions": [
-        {
-          "cinema": "Palace Balwyn Cinema",
-          "suburb": "Balwyn",
-          "date": "2026-12-08",
-          "time": "05:00",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=100&session=396607",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-08",
-          "time": "21:45",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150715",
-          "tags": []
-        },
-        {
-          "cinema": "Palace Balwyn Cinema",
-          "suburb": "Balwyn",
-          "date": "2026-12-09",
-          "time": "05:00",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=100&session=396632",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-09",
-          "time": "21:45",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150773",
-          "tags": []
-        },
-        {
-          "cinema": "Palace Balwyn Cinema",
-          "suburb": "Balwyn",
-          "date": "2026-12-10",
-          "time": "05:00",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=100&session=396673",
           "tags": []
         }
       ]
@@ -9893,8 +10182,8 @@
       "letterboxdRatingsCount": 1729925,
       "letterboxdUrl": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "tags": [
-        "Rooftop",
         "ATMOS",
+        "Rooftop",
         "NO LIFT",
         "DELUXE",
         "OPEN CAPTIONS",
@@ -9906,13 +10195,11 @@
         "Xtremescreen",
         "OC",
         "D-BOX",
-        "TitanLuxe",
-        "Drive-In"
+        "TitanLuxe"
       ],
       "cinemas": [
         "Cameo Cinemas",
         "Classic Cinemas",
-        "Dromana Drive-In",
         "FOMO Cinemas",
         "Hoyts Broadmeadows",
         "Hoyts Chadstone",
@@ -11486,16 +11773,6 @@
           "time": "20:45",
           "bookingUrl": "https://readingcinemas.com.au/cinemas/Sunbury/sessions/65948/10391",
           "tags": []
-        },
-        {
-          "cinema": "Dromana Drive-In",
-          "suburb": "Dromana",
-          "date": "2026-12-06",
-          "time": "20:45",
-          "bookingUrl": "https://dromanadrivein.com.au/checkout/showing/1015157/",
-          "tags": [
-            "Drive-In"
-          ]
         },
         {
           "cinema": "Reading Cinemas Epping",
@@ -18739,182 +19016,6 @@
       ]
     },
     {
-      "id": "sense-and-sensibility",
-      "title": "Sense and Sensibility",
-      "year": 1995,
-      "director": "Ang Lee",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/2/3/2/49232-sense-and-sensibility-0-600-0-900-crop.jpg?v=15cebc0b43",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "tagline": "Lose your heart and come to your senses.",
-      "synopsis": "The Dashwood sisters, sensible Elinor and passionate Marianne, learn that their prospects of marriage seem doomed by their family's sudden loss of fortune. After Henry Dashwood dies unexpectedly, his estate must pass on by law to his son. These circumstances leave Mr. Dashwood's wife and daughters without a home and with barely enough money to live on. As Elinor and Marianne struggle to find romantic fulfillment in a society obsessed with financial and social status, they must learn to mix sense with sensibility in their dealings with both money and men.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/5unqnd-CGz4?rel=0&wmode=transparent",
-      "letterboxdRating": 3.88,
-      "letterboxdRatingsCount": 271797,
-      "letterboxdUrl": "https://letterboxd.com/film/sense-and-sensibility/",
-      "tags": [
-        "OC"
-      ],
-      "cinemas": [
-        "Arts Centre Warburton",
-        "Cinema Nova",
-        "Peninsula Cinemas Rosebud",
-        "The Memo Healesville",
-        "Waverley Cinemas"
-      ],
-      "sessions": [
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-06",
-          "time": "10:40",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427430",
-          "tags": []
-        },
-        {
-          "cinema": "Arts Centre Warburton",
-          "suburb": "Warburton",
-          "date": "2026-12-06",
-          "time": "13:00",
-          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
-          "tags": []
-        },
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-06",
-          "time": "18:05",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427431",
-          "tags": []
-        },
-        {
-          "cinema": "Waverley Cinemas",
-          "suburb": "Mount Waverley",
-          "date": "2026-12-07",
-          "time": "10:20",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/11824?siteToken=rh731nbzy5pq2z06myngtnavg0",
-          "tags": []
-        },
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-07",
-          "time": "10:40",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427430",
-          "tags": []
-        },
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-07",
-          "time": "18:05",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427431",
-          "tags": []
-        },
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-08",
-          "time": "10:40",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427430",
-          "tags": []
-        },
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-08",
-          "time": "18:05",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427431",
-          "tags": []
-        },
-        {
-          "cinema": "The Memo Healesville",
-          "suburb": "Healesville",
-          "date": "2026-12-08",
-          "time": "19:00",
-          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
-          "tags": []
-        },
-        {
-          "cinema": "Waverley Cinemas",
-          "suburb": "Mount Waverley",
-          "date": "2026-12-09",
-          "time": "10:30",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/10874?siteToken=rh731nbzy5pq2z06myngtnavg0",
-          "tags": []
-        },
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-09",
-          "time": "10:40",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427430",
-          "tags": []
-        },
-        {
-          "cinema": "The Memo Healesville",
-          "suburb": "Healesville",
-          "date": "2026-12-09",
-          "time": "13:00",
-          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
-          "tags": [
-            "OC"
-          ]
-        },
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-09",
-          "time": "18:05",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427431",
-          "tags": []
-        },
-        {
-          "cinema": "The Memo Healesville",
-          "suburb": "Healesville",
-          "date": "2026-12-09",
-          "time": "19:00",
-          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
-          "tags": []
-        },
-        {
-          "cinema": "Arts Centre Warburton",
-          "suburb": "Warburton",
-          "date": "2026-12-11",
-          "time": "13:00",
-          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
-          "tags": []
-        },
-        {
-          "cinema": "Arts Centre Warburton",
-          "suburb": "Warburton",
-          "date": "2026-12-12",
-          "time": "16:00",
-          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
-          "tags": []
-        },
-        {
-          "cinema": "Peninsula Cinemas Rosebud",
-          "suburb": "Rosebud",
-          "date": "2026-12-15",
-          "time": "11:30",
-          "bookingUrl": "https://www.movietkts.com.au/redirectURL.jsp?venuecode=ROSBUD&moviecode=SENSEANDSE&sessioncode=223834&linktype=TICKET",
-          "tags": []
-        },
-        {
-          "cinema": "The Memo Healesville",
-          "suburb": "Healesville",
-          "date": "2026-12-16",
-          "time": "16:00",
-          "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
-          "tags": []
-        }
-      ]
-    },
-    {
       "id": "the-history-of-concrete",
       "title": "The History of Concrete",
       "year": 2026,
@@ -19320,38 +19421,6 @@
       ]
     },
     {
-      "id": "the-virgin-suicides",
-      "title": "The Virgin Suicides",
-      "year": 1999,
-      "director": "Sofia Coppola",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/0/2/4/51024-the-virgin-suicides-0-600-0-900-crop.jpg?v=b869f3409a",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "tagline": "Beautiful, mysterious, haunting, invariably fatal. Just like life.",
-      "synopsis": "A group of male friends become obsessed with five mysterious sisters who are sheltered by their strict, religious parents.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/8kDcCGlaBwY?rel=0&wmode=transparent",
-      "letterboxdRating": 3.87,
-      "letterboxdRatingsCount": 1491453,
-      "letterboxdUrl": "https://letterboxd.com/film/the-virgin-suicides/",
-      "tags": [],
-      "cinemas": [
-        "Eclipse Cinema"
-      ],
-      "sessions": [
-        {
-          "cinema": "Eclipse Cinema",
-          "suburb": "Collingwood",
-          "date": "2026-12-19",
-          "time": "21:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/2472?siteToken=vp8p94rb2b46tshes7ac8j70sr",
-          "tags": []
-        }
-      ]
-    },
-    {
       "id": "endless-poetry",
       "title": "Endless Poetry",
       "year": 2016,
@@ -19384,6 +19453,38 @@
           "tags": [
             "Double Feature"
           ]
+        }
+      ]
+    },
+    {
+      "id": "the-virgin-suicides",
+      "title": "The Virgin Suicides",
+      "year": 1999,
+      "director": "Sofia Coppola",
+      "runtime": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/0/2/4/51024-the-virgin-suicides-0-600-0-900-crop.jpg?v=b869f3409a",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "tagline": "Beautiful, mysterious, haunting, invariably fatal. Just like life.",
+      "synopsis": "A group of male friends become obsessed with five mysterious sisters who are sheltered by their strict, religious parents.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/8kDcCGlaBwY?rel=0&wmode=transparent",
+      "letterboxdRating": 3.87,
+      "letterboxdRatingsCount": 1491453,
+      "letterboxdUrl": "https://letterboxd.com/film/the-virgin-suicides/",
+      "tags": [],
+      "cinemas": [
+        "Eclipse Cinema"
+      ],
+      "sessions": [
+        {
+          "cinema": "Eclipse Cinema",
+          "suburb": "Collingwood",
+          "date": "2026-12-19",
+          "time": "21:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/2472?siteToken=vp8p94rb2b46tshes7ac8j70sr",
+          "tags": []
         }
       ]
     },
@@ -20443,38 +20544,6 @@
       ]
     },
     {
-      "id": "serial-mom",
-      "title": "Serial Mom",
-      "year": 1994,
-      "director": "John Waters",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/1/5/8/45158-serial-mom-0-600-0-900-crop.jpg?v=324410ed55",
-      "genres": [
-        "Crime",
-        "Comedy"
-      ],
-      "tagline": "Every mom wants to be wanted, but not for murder!",
-      "synopsis": "Beverly is the perfect happy homemaker, along with her doting husband and two children, but this nuclear family just might explode when her fascination with serial killers collides with her ever-so-proper code of ethics.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Ut9GvlhB9f4?rel=0&wmode=transparent",
-      "letterboxdRating": 3.83,
-      "letterboxdRatingsCount": 116478,
-      "letterboxdUrl": "https://letterboxd.com/film/serial-mom/",
-      "tags": [],
-      "cinemas": [
-        "Eclipse Cinema"
-      ],
-      "sessions": [
-        {
-          "cinema": "Eclipse Cinema",
-          "suburb": "Collingwood",
-          "date": "2026-12-16",
-          "time": "18:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/2451?siteToken=vp8p94rb2b46tshes7ac8j70sr",
-          "tags": []
-        }
-      ]
-    },
-    {
       "id": "the-dance-of-reality",
       "title": "The Dance of Reality",
       "year": 2013,
@@ -20507,6 +20576,38 @@
           "tags": [
             "Double Feature"
           ]
+        }
+      ]
+    },
+    {
+      "id": "serial-mom",
+      "title": "Serial Mom",
+      "year": 1994,
+      "director": "John Waters",
+      "runtime": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/1/5/8/45158-serial-mom-0-600-0-900-crop.jpg?v=324410ed55",
+      "genres": [
+        "Crime",
+        "Comedy"
+      ],
+      "tagline": "Every mom wants to be wanted, but not for murder!",
+      "synopsis": "Beverly is the perfect happy homemaker, along with her doting husband and two children, but this nuclear family just might explode when her fascination with serial killers collides with her ever-so-proper code of ethics.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Ut9GvlhB9f4?rel=0&wmode=transparent",
+      "letterboxdRating": 3.83,
+      "letterboxdRatingsCount": 116478,
+      "letterboxdUrl": "https://letterboxd.com/film/serial-mom/",
+      "tags": [],
+      "cinemas": [
+        "Eclipse Cinema"
+      ],
+      "sessions": [
+        {
+          "cinema": "Eclipse Cinema",
+          "suburb": "Collingwood",
+          "date": "2026-12-16",
+          "time": "18:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/2451?siteToken=vp8p94rb2b46tshes7ac8j70sr",
+          "tags": []
         }
       ]
     },
@@ -21819,39 +21920,6 @@
       ]
     },
     {
-      "id": "rush-hour",
-      "title": "Rush Hour",
-      "year": 1998,
-      "director": "Brett Ratner",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/5/1/7/50517-rush-hour-0-600-0-900-crop.jpg?v=43dae7f97d",
-      "genres": [
-        "Crime",
-        "Action",
-        "Comedy"
-      ],
-      "tagline": "The fastest hands in the East meet the biggest mouth in the West.",
-      "synopsis": "When Hong Kong Inspector Lee is summoned to Los Angeles to investigate a kidnapping, the FBI doesn't want any outside help and assigns cocky LAPD Detective James Carter to distract Lee from the case. Not content to watch the action from the sidelines, Lee and Carter form an unlikely partnership and investigate the case themselves.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Q7RVm5Lc-EE?rel=0&wmode=transparent",
-      "letterboxdRating": 3.69,
-      "letterboxdRatingsCount": 807560,
-      "letterboxdUrl": "https://letterboxd.com/film/rush-hour/",
-      "tags": [],
-      "cinemas": [
-        "Eclipse Cinema"
-      ],
-      "sessions": [
-        {
-          "cinema": "Eclipse Cinema",
-          "suburb": "Collingwood",
-          "date": "2026-12-20",
-          "time": "18:30",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/2479?siteToken=vp8p94rb2b46tshes7ac8j70sr",
-          "tags": []
-        }
-      ]
-    },
-    {
       "id": "the-misfits",
       "title": "The Misfits",
       "year": 1961,
@@ -21885,6 +21953,39 @@
           "tags": [
             "Double Feature"
           ]
+        }
+      ]
+    },
+    {
+      "id": "rush-hour",
+      "title": "Rush Hour",
+      "year": 1998,
+      "director": "Brett Ratner",
+      "runtime": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/5/1/7/50517-rush-hour-0-600-0-900-crop.jpg?v=43dae7f97d",
+      "genres": [
+        "Crime",
+        "Action",
+        "Comedy"
+      ],
+      "tagline": "The fastest hands in the East meet the biggest mouth in the West.",
+      "synopsis": "When Hong Kong Inspector Lee is summoned to Los Angeles to investigate a kidnapping, the FBI doesn't want any outside help and assigns cocky LAPD Detective James Carter to distract Lee from the case. Not content to watch the action from the sidelines, Lee and Carter form an unlikely partnership and investigate the case themselves.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Q7RVm5Lc-EE?rel=0&wmode=transparent",
+      "letterboxdRating": 3.69,
+      "letterboxdRatingsCount": 807560,
+      "letterboxdUrl": "https://letterboxd.com/film/rush-hour/",
+      "tags": [],
+      "cinemas": [
+        "Eclipse Cinema"
+      ],
+      "sessions": [
+        {
+          "cinema": "Eclipse Cinema",
+          "suburb": "Collingwood",
+          "date": "2026-12-20",
+          "time": "18:30",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/2479?siteToken=vp8p94rb2b46tshes7ac8j70sr",
+          "tags": []
         }
       ]
     },
@@ -24667,9 +24768,9 @@
       ]
     },
     {
-      "id": "marie-antoinette-20th-anniversary",
-      "title": "Marie Antoinette (20th Anniversary)",
-      "year": 1938,
+      "id": "marie-antoinette",
+      "title": "Marie Antoinette",
+      "year": 2026,
       "director": "W.S. Van Dyke",
       "runtime": null,
       "poster": "https://a.ltrbxd.com/resized/film-poster/2/1/3/1/0/21310-marie-antoinette-0-600-0-900-crop.jpg?v=011f03d451",
@@ -24678,7 +24779,7 @@
         "Drama"
       ],
       "tagline": "A Queen... but, first of all... a woman in love!",
-      "synopsis": "The young Austrian princess Marie Antoinette is arranged to marry Louis XVI, future king of France, in a politically advantageous marriage for the rival countries. The opulent Marie indulges in various whims and flirtations. When Louis XV passes and Louis XVI ascends the French throne, his queen's extravagant lifestyle earns the hatred of the French people, who despise her Austrian heritage.",
+      "synopsis": "This is ridiculous. This madame, is Versailles.\n\nTwo decades on from its stylish debut, Academy Award winner Sofia Coppola’s MARIE ANTOINETTE, sashays back into cinemas for a special anniversary screening.\n\nA young Marie Antoinette (Academy Award nominee Kirsten Dunst), the daughter and youngest child of Holy Roman Empress Maria Theresa of Austria, is sent to marry the Dauphin of France (Jason Schwartzman). She later becomes the countries queen following the death of King Louis XV (Academy Award nominee Judy Davis) in 1774, leading a life of luxury and pleasure that quickly becomes overtaken by revolution.\n\nFeaturing an all-star ensemble cast, including Academy Award nominee Rose Byrne, Golden Globe Nominee Jamie Dornan and Tom Hardy.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/UsQAmrFRXUQ?rel=0&wmode=transparent",
       "letterboxdRating": 3.6,
       "letterboxdRatingsCount": 2398,
@@ -27266,7 +27367,7 @@
       ]
     },
     {
-      "id": "pressure::2026",
+      "id": "pressure",
       "title": "Pressure",
       "year": 2026,
       "director": "Anthony Maras",
@@ -32532,143 +32633,6 @@
       ]
     },
     {
-      "id": "the-odyssey",
-      "title": "The Odyssey",
-      "year": 1997,
-      "director": "Andrei Konchalovsky",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/1/0/9/6/41096-the-odyssey-0-600-0-900-crop.jpg?v=b2a55713ac",
-      "genres": [
-        "Drama"
-      ],
-      "tagline": null,
-      "synopsis": "Warrior Odysseus leaves his idyllic life in the kingdom of Ithaca to fight in the Trojan War. Following victory, he now must endure a lengthy, decade-long return journey, and with all his wits, overcome deadly monsters, powerful forces of nature, seductive enchantresses, and even journey into the bowels of the Underworld.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/OfTs-mJZLD8?rel=0&wmode=transparent",
-      "letterboxdRating": 3.19,
-      "letterboxdRatingsCount": 17177,
-      "letterboxdUrl": "https://letterboxd.com/film/the-odyssey/",
-      "tags": [
-        "CC & AD",
-        "IMAX 70mm"
-      ],
-      "cinemas": [
-        "Cinema Nova",
-        "IMAX Melbourne"
-      ],
-      "sessions": [
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-07",
-          "time": "15:45",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427507",
-          "tags": [
-            "CC & AD"
-          ]
-        },
-        {
-          "cinema": "IMAX Melbourne",
-          "suburb": "Carlton",
-          "date": "2026-12-10",
-          "time": "16:10",
-          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23806/tickets",
-          "tags": [
-            "IMAX 70mm"
-          ]
-        },
-        {
-          "cinema": "IMAX Melbourne",
-          "suburb": "Carlton",
-          "date": "2026-12-10",
-          "time": "19:45",
-          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23807/tickets",
-          "tags": [
-            "IMAX 70mm"
-          ]
-        },
-        {
-          "cinema": "IMAX Melbourne",
-          "suburb": "Carlton",
-          "date": "2026-12-11",
-          "time": "16:10",
-          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23808/tickets",
-          "tags": [
-            "IMAX 70mm"
-          ]
-        },
-        {
-          "cinema": "IMAX Melbourne",
-          "suburb": "Carlton",
-          "date": "2026-12-11",
-          "time": "19:45",
-          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23809/tickets",
-          "tags": [
-            "IMAX 70mm"
-          ]
-        },
-        {
-          "cinema": "IMAX Melbourne",
-          "suburb": "Carlton",
-          "date": "2026-12-12",
-          "time": "13:50",
-          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23810/tickets",
-          "tags": [
-            "IMAX 70mm"
-          ]
-        },
-        {
-          "cinema": "IMAX Melbourne",
-          "suburb": "Carlton",
-          "date": "2026-12-12",
-          "time": "17:25",
-          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23811/tickets",
-          "tags": [
-            "IMAX 70mm"
-          ]
-        },
-        {
-          "cinema": "IMAX Melbourne",
-          "suburb": "Carlton",
-          "date": "2026-12-12",
-          "time": "21:00",
-          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23812/tickets",
-          "tags": [
-            "IMAX 70mm"
-          ]
-        },
-        {
-          "cinema": "IMAX Melbourne",
-          "suburb": "Carlton",
-          "date": "2026-12-13",
-          "time": "12:40",
-          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23813/tickets",
-          "tags": [
-            "IMAX 70mm"
-          ]
-        },
-        {
-          "cinema": "IMAX Melbourne",
-          "suburb": "Carlton",
-          "date": "2026-12-13",
-          "time": "16:15",
-          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23814/tickets",
-          "tags": [
-            "IMAX 70mm"
-          ]
-        },
-        {
-          "cinema": "IMAX Melbourne",
-          "suburb": "Carlton",
-          "date": "2026-12-13",
-          "time": "19:50",
-          "bookingUrl": "https://web.imaxmelbourne.com.au/order/showtimes/IMAX-23815/tickets",
-          "tags": [
-            "IMAX 70mm"
-          ]
-        }
-      ]
-    },
-    {
       "id": "bitter-christmas",
       "title": "Bitter Christmas",
       "year": 2026,
@@ -33019,7 +32983,7 @@
       ]
     },
     {
-      "id": "buddy::2026",
+      "id": "buddy",
       "title": "Buddy",
       "year": 2026,
       "director": "Casper Kelly",
@@ -33036,18 +33000,258 @@
       "letterboxdRating": 3.07,
       "letterboxdRatingsCount": 460613,
       "letterboxdUrl": "https://letterboxd.com/film/buddy-2026/",
-      "tags": [],
+      "tags": [
+        "AD"
+      ],
       "cinemas": [
+        "Cinema Nova",
+        "Hoyts Chadstone",
+        "Hoyts Eastland",
+        "Hoyts Frankston",
+        "Hoyts Greensborough",
+        "Hoyts Highpoint",
+        "Hoyts Northland",
         "Pentridge Cinema",
-        "Village Cinemas Coburg Drive-In"
+        "Reading Cinemas Burwood",
+        "Reading Cinemas Chirnside Park",
+        "Reading Cinemas Dandenong",
+        "Reading Cinemas Epping",
+        "Reading Cinemas Millers Junction",
+        "United Cinemas Craigieburn",
+        "Village Cinemas Coburg Drive-In",
+        "Waverley Cinemas"
       ],
       "sessions": [
+        {
+          "cinema": "Reading Cinemas Dandenong",
+          "suburb": "Dandenong",
+          "date": "2026-12-06",
+          "time": "10:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119148/10650",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Epping",
+          "suburb": "Epping",
+          "date": "2026-12-06",
+          "time": "13:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193377/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Chirnside Park",
+          "suburb": "Chirnside Park",
+          "date": "2026-12-06",
+          "time": "13:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/chirnside/sessions/119208/10650",
+          "tags": []
+        },
+        {
+          "cinema": "Waverley Cinemas",
+          "suburb": "Mount Waverley",
+          "date": "2026-12-06",
+          "time": "20:30",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/11907?siteToken=rh731nbzy5pq2z06myngtnavg0",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Burwood",
+          "suburb": "Burwood",
+          "date": "2026-12-06",
+          "time": "20:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/Burwood/sessions/77910/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Millers Junction",
+          "suburb": "Altona North",
+          "date": "2026-12-06",
+          "time": "21:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/altona/sessions/74889/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Dandenong",
+          "suburb": "Dandenong",
+          "date": "2026-12-06",
+          "time": "21:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119171/10650",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Frankston",
+          "suburb": "Frankston",
+          "date": "2026-12-06",
+          "time": "21:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=FRANKS&sessionId=367349",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Greensborough",
+          "suburb": "Greensborough",
+          "date": "2026-12-06",
+          "time": "21:20",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=GRENSB&sessionId=304314",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Epping",
+          "suburb": "Epping",
+          "date": "2026-12-06",
+          "time": "21:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193400/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "United Cinemas Craigieburn",
+          "suburb": "Craigieburn",
+          "date": "2026-12-06",
+          "time": "21:35",
+          "bookingUrl": "https://www.unitedcinemas.com.au/order/showtimes/1004-105316/tickets",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Northland",
+          "suburb": "Preston",
+          "date": "2026-12-06",
+          "time": "21:40",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=NORTHL&sessionId=435475",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Highpoint",
+          "suburb": "Maribyrnong",
+          "date": "2026-12-06",
+          "time": "21:50",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=HIGPNT&sessionId=555216",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Chadstone",
+          "suburb": "Chadstone",
+          "date": "2026-12-06",
+          "time": "22:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CHDSTN&sessionId=360307",
+          "tags": []
+        },
         {
           "cinema": "Village Cinemas Coburg Drive-In",
           "suburb": "Coburg",
           "date": "2026-12-06",
           "time": "23:45",
           "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=004&sessionId=57276",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Dandenong",
+          "suburb": "Dandenong",
+          "date": "2026-12-07",
+          "time": "10:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119318/10650",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Epping",
+          "suburb": "Epping",
+          "date": "2026-12-07",
+          "time": "13:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193436/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Hoyts Eastland",
+          "suburb": "Ringwood",
+          "date": "2026-12-07",
+          "time": "15:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=EASTLN&sessionId=454810",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Chirnside Park",
+          "suburb": "Chirnside Park",
+          "date": "2026-12-07",
+          "time": "15:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/chirnside/sessions/119252/10650",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Millers Junction",
+          "suburb": "Altona North",
+          "date": "2026-12-07",
+          "time": "21:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/altona/sessions/74916/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Burwood",
+          "suburb": "Burwood",
+          "date": "2026-12-07",
+          "time": "21:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/Burwood/sessions/77997/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-07",
+          "time": "21:10",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427033",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Dandenong",
+          "suburb": "Dandenong",
+          "date": "2026-12-07",
+          "time": "21:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119198/10650",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Frankston",
+          "suburb": "Frankston",
+          "date": "2026-12-07",
+          "time": "21:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=FRANKS&sessionId=366984",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Epping",
+          "suburb": "Epping",
+          "date": "2026-12-07",
+          "time": "21:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193457/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Chirnside Park",
+          "suburb": "Chirnside Park",
+          "date": "2026-12-07",
+          "time": "21:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/chirnside/sessions/119253/10650",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Highpoint",
+          "suburb": "Maribyrnong",
+          "date": "2026-12-07",
+          "time": "21:50",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=HIGPNT&sessionId=555162",
           "tags": []
         },
         {
@@ -33059,11 +33263,123 @@
           "tags": []
         },
         {
+          "cinema": "Hoyts Chadstone",
+          "suburb": "Chadstone",
+          "date": "2026-12-07",
+          "time": "22:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CHDSTN&sessionId=360049",
+          "tags": []
+        },
+        {
           "cinema": "Village Cinemas Coburg Drive-In",
           "suburb": "Coburg",
           "date": "2026-12-07",
           "time": "23:45",
           "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=004&sessionId=57281",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Dandenong",
+          "suburb": "Dandenong",
+          "date": "2026-12-08",
+          "time": "10:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119260/10650",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Eastland",
+          "suburb": "Ringwood",
+          "date": "2026-12-08",
+          "time": "12:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=EASTLN&sessionId=454732",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Epping",
+          "suburb": "Epping",
+          "date": "2026-12-08",
+          "time": "13:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193473/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Millers Junction",
+          "suburb": "Altona North",
+          "date": "2026-12-08",
+          "time": "21:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/altona/sessions/74943/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Burwood",
+          "suburb": "Burwood",
+          "date": "2026-12-08",
+          "time": "21:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/Burwood/sessions/78022/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Hoyts Frankston",
+          "suburb": "Frankston",
+          "date": "2026-12-08",
+          "time": "21:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=FRANKS&sessionId=367064",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Greensborough",
+          "suburb": "Greensborough",
+          "date": "2026-12-08",
+          "time": "21:20",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=GRENSB&sessionId=304315",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Epping",
+          "suburb": "Epping",
+          "date": "2026-12-08",
+          "time": "21:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193492/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Chirnside Park",
+          "suburb": "Chirnside Park",
+          "date": "2026-12-08",
+          "time": "21:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/chirnside/sessions/119272/10650",
+          "tags": []
+        },
+        {
+          "cinema": "United Cinemas Craigieburn",
+          "suburb": "Craigieburn",
+          "date": "2026-12-08",
+          "time": "21:35",
+          "bookingUrl": "https://www.unitedcinemas.com.au/order/showtimes/1004-105383/tickets",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Northland",
+          "suburb": "Preston",
+          "date": "2026-12-08",
+          "time": "21:40",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=NORTHL&sessionId=435477",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Highpoint",
+          "suburb": "Maribyrnong",
+          "date": "2026-12-08",
+          "time": "21:50",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=HIGPNT&sessionId=555030",
           "tags": []
         },
         {
@@ -33075,11 +33391,139 @@
           "tags": []
         },
         {
+          "cinema": "Hoyts Chadstone",
+          "suburb": "Chadstone",
+          "date": "2026-12-08",
+          "time": "22:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CHDSTN&sessionId=360113",
+          "tags": []
+        },
+        {
           "cinema": "Village Cinemas Coburg Drive-In",
           "suburb": "Coburg",
           "date": "2026-12-08",
           "time": "23:45",
           "bookingUrl": "https://villagecinemas.com.au/order/tickets?cinemaId=004&sessionId=57286",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Dandenong",
+          "suburb": "Dandenong",
+          "date": "2026-12-09",
+          "time": "10:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119223/10650",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Epping",
+          "suburb": "Epping",
+          "date": "2026-12-09",
+          "time": "13:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193518/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Chirnside Park",
+          "suburb": "Chirnside Park",
+          "date": "2026-12-09",
+          "time": "15:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/chirnside/sessions/119307/10650",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Eastland",
+          "suburb": "Ringwood",
+          "date": "2026-12-09",
+          "time": "15:40",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=EASTLN&sessionId=454809",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Millers Junction",
+          "suburb": "Altona North",
+          "date": "2026-12-09",
+          "time": "21:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/altona/sessions/74970/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Burwood",
+          "suburb": "Burwood",
+          "date": "2026-12-09",
+          "time": "21:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/Burwood/sessions/77962/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-09",
+          "time": "21:10",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427033",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Dandenong",
+          "suburb": "Dandenong",
+          "date": "2026-12-09",
+          "time": "21:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119226/10650",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Frankston",
+          "suburb": "Frankston",
+          "date": "2026-12-09",
+          "time": "21:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=FRANKS&sessionId=367117",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Epping",
+          "suburb": "Epping",
+          "date": "2026-12-09",
+          "time": "21:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193537/10650",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Chirnside Park",
+          "suburb": "Chirnside Park",
+          "date": "2026-12-09",
+          "time": "21:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/chirnside/sessions/119306/10650",
+          "tags": []
+        },
+        {
+          "cinema": "United Cinemas Craigieburn",
+          "suburb": "Craigieburn",
+          "date": "2026-12-09",
+          "time": "21:35",
+          "bookingUrl": "https://www.unitedcinemas.com.au/order/showtimes/1004-105421/tickets",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Highpoint",
+          "suburb": "Maribyrnong",
+          "date": "2026-12-09",
+          "time": "21:50",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=HIGPNT&sessionId=555108",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Chadstone",
+          "suburb": "Chadstone",
+          "date": "2026-12-09",
+          "time": "21:50",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CHDSTN&sessionId=360160",
           "tags": []
         },
         {
@@ -33248,14 +33692,12 @@
         "AD",
         "Xtremescreen",
         "D-BOX",
-        "TitanLuxe",
-        "Drive-In"
+        "TitanLuxe"
       ],
       "cinemas": [
         "Cameo Cinemas",
         "Chinatown Cinema",
         "Classic Cinemas",
-        "Dromana Drive-In",
         "FOMO Cinemas",
         "Hoyts Broadmeadows",
         "Hoyts Chadstone",
@@ -34419,16 +34861,6 @@
           "time": "20:45",
           "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119158/10392",
           "tags": []
-        },
-        {
-          "cinema": "Dromana Drive-In",
-          "suburb": "Dromana",
-          "date": "2026-12-06",
-          "time": "20:45",
-          "bookingUrl": "https://dromanadrivein.com.au/checkout/showing/1015153/",
-          "tags": [
-            "Drive-In"
-          ]
         },
         {
           "cinema": "Hoyts Broadmeadows",
@@ -43190,13 +43622,11 @@
         "D-BOX",
         "AD",
         "Xtremescreen",
-        "TitanLuxe",
-        "Drive-In"
+        "TitanLuxe"
       ],
       "cinemas": [
         "Cameo Cinemas",
         "Classic Cinemas",
-        "Dromana Drive-In",
         "Hoyts Broadmeadows",
         "Hoyts Chadstone",
         "Hoyts Eastland",
@@ -43788,16 +44218,6 @@
           "bookingUrl": "https://readingcinemas.com.au/cinemas/altona/sessions/74888/10670",
           "tags": [
             "AD"
-          ]
-        },
-        {
-          "cinema": "Dromana Drive-In",
-          "suburb": "Dromana",
-          "date": "2026-12-06",
-          "time": "20:45",
-          "bookingUrl": "https://dromanadrivein.com.au/checkout/showing/1015161/",
-          "tags": [
-            "Drive-In"
           ]
         },
         {
@@ -49541,511 +49961,6 @@
           "tags": [
             "AD"
           ]
-        }
-      ]
-    },
-    {
-      "id": "buddy",
-      "title": "Buddy",
-      "year": 1997,
-      "director": "Caroline Thompson",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/2/5/4/5/42545-buddy-0-600-0-900-crop.jpg?v=0be3793a3a",
-      "genres": [
-        "Drama",
-        "Family",
-        "Adventure",
-        "Comedy"
-      ],
-      "tagline": "Welcome to a family that will make yours seem tame",
-      "synopsis": "In the 1930s, eccentric animal lover Trudy adopts a sickly baby gorilla named Buddy and raises him alongside chimpanzees as if they were her human children. As Buddy grows into an 800-pound adult, his immense strength and unpredictable behavior lead to trouble, culminating in a chaotic incident at an exhibition.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/WMvW_-N9FUM?rel=0&wmode=transparent",
-      "letterboxdRating": 2.53,
-      "letterboxdRatingsCount": 1845,
-      "letterboxdUrl": "https://letterboxd.com/film/buddy/",
-      "tags": [
-        "AD"
-      ],
-      "cinemas": [
-        "Cinema Nova",
-        "Hoyts Chadstone",
-        "Hoyts Eastland",
-        "Hoyts Frankston",
-        "Hoyts Greensborough",
-        "Hoyts Highpoint",
-        "Hoyts Northland",
-        "Reading Cinemas Burwood",
-        "Reading Cinemas Chirnside Park",
-        "Reading Cinemas Dandenong",
-        "Reading Cinemas Epping",
-        "Reading Cinemas Millers Junction",
-        "United Cinemas Craigieburn",
-        "Waverley Cinemas"
-      ],
-      "sessions": [
-        {
-          "cinema": "Reading Cinemas Dandenong",
-          "suburb": "Dandenong",
-          "date": "2026-12-06",
-          "time": "10:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119148/10650",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Epping",
-          "suburb": "Epping",
-          "date": "2026-12-06",
-          "time": "13:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193377/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Chirnside Park",
-          "suburb": "Chirnside Park",
-          "date": "2026-12-06",
-          "time": "13:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/chirnside/sessions/119208/10650",
-          "tags": []
-        },
-        {
-          "cinema": "Waverley Cinemas",
-          "suburb": "Mount Waverley",
-          "date": "2026-12-06",
-          "time": "20:30",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/11907?siteToken=rh731nbzy5pq2z06myngtnavg0",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Burwood",
-          "suburb": "Burwood",
-          "date": "2026-12-06",
-          "time": "20:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/Burwood/sessions/77910/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Millers Junction",
-          "suburb": "Altona North",
-          "date": "2026-12-06",
-          "time": "21:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/altona/sessions/74889/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Dandenong",
-          "suburb": "Dandenong",
-          "date": "2026-12-06",
-          "time": "21:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119171/10650",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Frankston",
-          "suburb": "Frankston",
-          "date": "2026-12-06",
-          "time": "21:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=FRANKS&sessionId=367349",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Greensborough",
-          "suburb": "Greensborough",
-          "date": "2026-12-06",
-          "time": "21:20",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=GRENSB&sessionId=304314",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Epping",
-          "suburb": "Epping",
-          "date": "2026-12-06",
-          "time": "21:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193400/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "United Cinemas Craigieburn",
-          "suburb": "Craigieburn",
-          "date": "2026-12-06",
-          "time": "21:35",
-          "bookingUrl": "https://www.unitedcinemas.com.au/order/showtimes/1004-105316/tickets",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Northland",
-          "suburb": "Preston",
-          "date": "2026-12-06",
-          "time": "21:40",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=NORTHL&sessionId=435475",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Highpoint",
-          "suburb": "Maribyrnong",
-          "date": "2026-12-06",
-          "time": "21:50",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=HIGPNT&sessionId=555216",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Chadstone",
-          "suburb": "Chadstone",
-          "date": "2026-12-06",
-          "time": "22:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CHDSTN&sessionId=360307",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Dandenong",
-          "suburb": "Dandenong",
-          "date": "2026-12-07",
-          "time": "10:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119318/10650",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Epping",
-          "suburb": "Epping",
-          "date": "2026-12-07",
-          "time": "13:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193436/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Hoyts Eastland",
-          "suburb": "Ringwood",
-          "date": "2026-12-07",
-          "time": "15:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=EASTLN&sessionId=454810",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Chirnside Park",
-          "suburb": "Chirnside Park",
-          "date": "2026-12-07",
-          "time": "15:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/chirnside/sessions/119252/10650",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Millers Junction",
-          "suburb": "Altona North",
-          "date": "2026-12-07",
-          "time": "21:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/altona/sessions/74916/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Burwood",
-          "suburb": "Burwood",
-          "date": "2026-12-07",
-          "time": "21:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/Burwood/sessions/77997/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-07",
-          "time": "21:10",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427033",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Dandenong",
-          "suburb": "Dandenong",
-          "date": "2026-12-07",
-          "time": "21:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119198/10650",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Frankston",
-          "suburb": "Frankston",
-          "date": "2026-12-07",
-          "time": "21:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=FRANKS&sessionId=366984",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Epping",
-          "suburb": "Epping",
-          "date": "2026-12-07",
-          "time": "21:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193457/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Chirnside Park",
-          "suburb": "Chirnside Park",
-          "date": "2026-12-07",
-          "time": "21:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/chirnside/sessions/119253/10650",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Highpoint",
-          "suburb": "Maribyrnong",
-          "date": "2026-12-07",
-          "time": "21:50",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=HIGPNT&sessionId=555162",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Chadstone",
-          "suburb": "Chadstone",
-          "date": "2026-12-07",
-          "time": "22:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CHDSTN&sessionId=360049",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Dandenong",
-          "suburb": "Dandenong",
-          "date": "2026-12-08",
-          "time": "10:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119260/10650",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Eastland",
-          "suburb": "Ringwood",
-          "date": "2026-12-08",
-          "time": "12:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=EASTLN&sessionId=454732",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Epping",
-          "suburb": "Epping",
-          "date": "2026-12-08",
-          "time": "13:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193473/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Millers Junction",
-          "suburb": "Altona North",
-          "date": "2026-12-08",
-          "time": "21:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/altona/sessions/74943/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Burwood",
-          "suburb": "Burwood",
-          "date": "2026-12-08",
-          "time": "21:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/Burwood/sessions/78022/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Hoyts Frankston",
-          "suburb": "Frankston",
-          "date": "2026-12-08",
-          "time": "21:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=FRANKS&sessionId=367064",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Greensborough",
-          "suburb": "Greensborough",
-          "date": "2026-12-08",
-          "time": "21:20",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=GRENSB&sessionId=304315",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Epping",
-          "suburb": "Epping",
-          "date": "2026-12-08",
-          "time": "21:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193492/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Chirnside Park",
-          "suburb": "Chirnside Park",
-          "date": "2026-12-08",
-          "time": "21:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/chirnside/sessions/119272/10650",
-          "tags": []
-        },
-        {
-          "cinema": "United Cinemas Craigieburn",
-          "suburb": "Craigieburn",
-          "date": "2026-12-08",
-          "time": "21:35",
-          "bookingUrl": "https://www.unitedcinemas.com.au/order/showtimes/1004-105383/tickets",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Northland",
-          "suburb": "Preston",
-          "date": "2026-12-08",
-          "time": "21:40",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=NORTHL&sessionId=435477",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Highpoint",
-          "suburb": "Maribyrnong",
-          "date": "2026-12-08",
-          "time": "21:50",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=HIGPNT&sessionId=555030",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Chadstone",
-          "suburb": "Chadstone",
-          "date": "2026-12-08",
-          "time": "22:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CHDSTN&sessionId=360113",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Dandenong",
-          "suburb": "Dandenong",
-          "date": "2026-12-09",
-          "time": "10:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119223/10650",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Epping",
-          "suburb": "Epping",
-          "date": "2026-12-09",
-          "time": "13:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193518/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Chirnside Park",
-          "suburb": "Chirnside Park",
-          "date": "2026-12-09",
-          "time": "15:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/chirnside/sessions/119307/10650",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Eastland",
-          "suburb": "Ringwood",
-          "date": "2026-12-09",
-          "time": "15:40",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=EASTLN&sessionId=454809",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Millers Junction",
-          "suburb": "Altona North",
-          "date": "2026-12-09",
-          "time": "21:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/altona/sessions/74970/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Burwood",
-          "suburb": "Burwood",
-          "date": "2026-12-09",
-          "time": "21:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/Burwood/sessions/77962/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-09",
-          "time": "21:10",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427033",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Dandenong",
-          "suburb": "Dandenong",
-          "date": "2026-12-09",
-          "time": "21:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/dandenong/sessions/119226/10650",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Frankston",
-          "suburb": "Frankston",
-          "date": "2026-12-09",
-          "time": "21:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=FRANKS&sessionId=367117",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Epping",
-          "suburb": "Epping",
-          "date": "2026-12-09",
-          "time": "21:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/epping/sessions/193537/10650",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Chirnside Park",
-          "suburb": "Chirnside Park",
-          "date": "2026-12-09",
-          "time": "21:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/chirnside/sessions/119306/10650",
-          "tags": []
-        },
-        {
-          "cinema": "United Cinemas Craigieburn",
-          "suburb": "Craigieburn",
-          "date": "2026-12-09",
-          "time": "21:35",
-          "bookingUrl": "https://www.unitedcinemas.com.au/order/showtimes/1004-105421/tickets",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Highpoint",
-          "suburb": "Maribyrnong",
-          "date": "2026-12-09",
-          "time": "21:50",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=HIGPNT&sessionId=555108",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Chadstone",
-          "suburb": "Chadstone",
-          "date": "2026-12-09",
-          "time": "21:50",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CHDSTN&sessionId=360160",
-          "tags": []
         }
       ]
     },
@@ -60207,7 +60122,7 @@
       ]
     },
     {
-      "id": "heated-rivalry::2026",
+      "id": "heated-rivalry",
       "title": "Heated Rivalry",
       "year": 2026,
       "director": null,
@@ -60221,9 +60136,9 @@
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": null,
       "tags": [
+        "Event",
         "Special Event",
-        "SPECIAL EVENT",
-        "Event"
+        "SPECIAL EVENT"
       ],
       "cinemas": [
         "Cinema Nova",
@@ -61092,6 +61007,35 @@
       ]
     },
     {
+      "id": "reel-rock-20::2026",
+      "title": "Reel Rock 20",
+      "year": 2026,
+      "director": null,
+      "runtime": 103,
+      "poster": "https://indy-systems.imgix.net/zt84qt089e1p1lupmr0qoa26p2gg?w=400&auto=format,compress",
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [],
+      "cinemas": [
+        "Thornbury Picture House"
+      ],
+      "sessions": [
+        {
+          "cinema": "Thornbury Picture House",
+          "suburb": "Thornbury",
+          "date": "2026-12-06",
+          "time": "17:00",
+          "bookingUrl": "https://www.thornburypicturehouse.com.au/checkout/showing/1003038",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "duckweed::2026",
       "title": "Duckweed",
       "year": 2026,
@@ -61127,12 +61071,12 @@
       ]
     },
     {
-      "id": "reel-rock-20::2026",
-      "title": "Reel Rock 20",
-      "year": 2026,
+      "id": "the-michelle-nicolle-quartet",
+      "title": "The Michelle Nicolle Quartet",
+      "year": null,
       "director": null,
-      "runtime": 103,
-      "poster": "https://indy-systems.imgix.net/zt84qt089e1p1lupmr0qoa26p2gg?w=400&auto=format,compress",
+      "runtime": null,
+      "poster": null,
       "genres": [],
       "tagline": null,
       "synopsis": null,
@@ -61140,18 +61084,22 @@
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": null,
-      "tags": [],
+      "tags": [
+        "Jazz"
+      ],
       "cinemas": [
-        "Thornbury Picture House"
+        "Lido Cinemas"
       ],
       "sessions": [
         {
-          "cinema": "Thornbury Picture House",
-          "suburb": "Thornbury",
-          "date": "2026-12-06",
-          "time": "17:00",
-          "bookingUrl": "https://www.thornburypicturehouse.com.au/checkout/showing/1003038",
-          "tags": []
+          "cinema": "Lido Cinemas",
+          "suburb": "Hawthorn",
+          "date": "2026-12-11",
+          "time": "20:00",
+          "bookingUrl": "https://www.lidocinemas.com.au/tickets?c=0000000003&s=112617",
+          "tags": [
+            "Jazz"
+          ]
         }
       ]
     },
@@ -61182,39 +61130,6 @@
           "date": "2026-12-12",
           "time": "20:00",
           "bookingUrl": "https://www.lidocinemas.com.au/tickets?c=0000000003&s=112618",
-          "tags": [
-            "Jazz"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "the-michelle-nicolle-quartet",
-      "title": "The Michelle Nicolle Quartet",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": null,
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "Jazz"
-      ],
-      "cinemas": [
-        "Lido Cinemas"
-      ],
-      "sessions": [
-        {
-          "cinema": "Lido Cinemas",
-          "suburb": "Hawthorn",
-          "date": "2026-12-11",
-          "time": "20:00",
-          "bookingUrl": "https://www.lidocinemas.com.au/tickets?c=0000000003&s=112617",
           "tags": [
             "Jazz"
           ]

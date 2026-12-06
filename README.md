@@ -8,12 +8,12 @@ Verified from the 6 December 2026 scrape. Sessions count distinct screenings wit
 
 | City | Cinemas | Indie | Chain | Films | Rated films | Sessions |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Melbourne | 55 | 36 | 19 | 211 | 165 | 6128 |
-| Sydney | 15 | 15 | 0 | 189 | 121 | 1586 |
-| Brisbane | 20 | 20 | 0 | 171 | 119 | 2812 |
-| Perth | 14 | 14 | 0 | 192 | 142 | 1120 |
-| Adelaide | 12 | 12 | 0 | 115 | 87 | 1148 |
-| Canberra | 5 | 5 | 0 | 133 | 102 | 1307 |
+| Melbourne | 55 | 36 | 19 | 208 | 162 | 6125 |
+| Sydney | 44 | 15 | 29 | 217 | 133 | 9553 |
+| Brisbane | 36 | 20 | 16 | 189 | 126 | 7213 |
+| Perth | 28 | 14 | 14 | 214 | 149 | 4714 |
+| Adelaide | 19 | 12 | 7 | 135 | 91 | 3059 |
+| Canberra | 7 | 5 | 2 | 136 | 103 | 1827 |
 | Hobart | 7 | 4 | 3 | 60 | 41 | 655 |
 | Darwin | 4 | 2 | 2 | 41 | 26 | 165 |
 

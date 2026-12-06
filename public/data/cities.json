@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T11:26:26.929Z",
-  "totalCinemas": 132,
-  "totalSessions": 14921,
+  "updatedAt": "2026-12-06T12:39:20.561Z",
+  "totalCinemas": 200,
+  "totalSessions": 33311,
   "cities": [
     {
       "id": "melbourne",
@@ -11,8 +11,8 @@
       "lat": -37.8136,
       "lon": 144.9631,
       "today": "2026-12-06",
-      "totalFilms": 211,
-      "totalSessions": 6128,
+      "totalFilms": 208,
+      "totalSessions": 6125,
       "cinemaCount": 55,
       "dataUrl": "/data/melbourne.json"
     },
@@ -24,9 +24,9 @@
       "lat": -33.8688,
       "lon": 151.2093,
       "today": "2026-12-06",
-      "totalFilms": 189,
-      "totalSessions": 1586,
-      "cinemaCount": 15,
+      "totalFilms": 217,
+      "totalSessions": 9553,
+      "cinemaCount": 44,
       "dataUrl": "/data/sydney.json"
     },
     {
@@ -37,9 +37,9 @@
       "lat": -27.4698,
       "lon": 153.0251,
       "today": "2026-12-06",
-      "totalFilms": 171,
-      "totalSessions": 2812,
-      "cinemaCount": 20,
+      "totalFilms": 189,
+      "totalSessions": 7213,
+      "cinemaCount": 36,
       "dataUrl": "/data/brisbane.json"
     },
     {
@@ -50,9 +50,9 @@
       "lat": -31.9505,
       "lon": 115.8605,
       "today": "2026-12-06",
-      "totalFilms": 192,
-      "totalSessions": 1120,
-      "cinemaCount": 14,
+      "totalFilms": 214,
+      "totalSessions": 4714,
+      "cinemaCount": 28,
       "dataUrl": "/data/perth.json"
     },
     {
@@ -63,9 +63,9 @@
       "lat": -34.9285,
       "lon": 138.6007,
       "today": "2026-12-06",
-      "totalFilms": 115,
-      "totalSessions": 1148,
-      "cinemaCount": 12,
+      "totalFilms": 135,
+      "totalSessions": 3059,
+      "cinemaCount": 19,
       "dataUrl": "/data/adelaide.json"
     },
     {
@@ -76,9 +76,9 @@
       "lat": -35.2809,
       "lon": 149.13,
       "today": "2026-12-06",
-      "totalFilms": 133,
-      "totalSessions": 1307,
-      "cinemaCount": 5,
+      "totalFilms": 136,
+      "totalSessions": 1827,
+      "cinemaCount": 7,
       "dataUrl": "/data/canberra.json"
     },
     {

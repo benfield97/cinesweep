@@ -16,6 +16,9 @@ import * as acmi from "./scrapers/acmi.mjs";
 // New Australia-wide & regional scrapers
 import * as palaceAu from "./scrapers/palace-au.mjs";
 import * as dendy from "./scrapers/dendy.mjs";
+import * as hoytsAu from "./scrapers/hoyts-au.mjs";
+import * as readingAu from "./scrapers/reading-au.mjs";
+import * as eventAu from "./scrapers/event-au.mjs";
 import * as melbourneExtras from "./scrapers/melbourne-extras.mjs";
 import * as sydneyIndies from "./scrapers/sydney-indies.mjs";
 import * as canberraIndies from "./scrapers/canberra-indies.mjs";
@@ -29,6 +32,11 @@ const SCRAPERS = [
   // Multi-city national chains (arthouse / boutique)
   { name: "Palace Cinemas AU", mod: palaceAu },
   { name: "Dendy Cinemas AU", mod: dendy },
+
+  // Multi-city national chains (major chains, tagged tier: "chain")
+  { name: "HOYTS Cinemas AU", mod: hoytsAu },
+  { name: "Reading Cinemas AU", mod: readingAu },
+  { name: "Event / BCC Cinemas AU", mod: eventAu },
 
   // Melbourne core + extras
   { name: "The Astor Theatre", mod: astor, defaultCity: "melbourne" },

@@ -7,7 +7,7 @@
     "lat": -42.8821,
     "lon": 147.3272
   },
-  "updatedAt": "2026-12-06T11:26:26.929Z",
+  "updatedAt": "2026-12-06T12:39:20.561Z",
   "today": "2026-12-06",
   "totalFilms": 60,
   "totalSessions": 655,
@@ -58,123 +58,144 @@
   ],
   "sources": [
     {
-      "name": "Eclipse Cinema",
+      "name": "HOYTS Cinemas AU",
       "ok": true,
-      "sessions": 118,
+      "sessions": 8202,
       "invalid": 0,
-      "ms": 241
+      "ms": 758
     },
     {
       "name": "The Astor Theatre",
       "ok": true,
       "sessions": 33,
       "invalid": 0,
-      "ms": 353
+      "ms": 1226
+    },
+    {
+      "name": "Eclipse Cinema",
+      "ok": true,
+      "sessions": 118,
+      "invalid": 0,
+      "ms": 1286
     },
     {
       "name": "Thornbury Picture House",
       "ok": true,
       "sessions": 34,
       "invalid": 0,
-      "ms": 618
+      "ms": 1499
     },
     {
       "name": "Canberra Indies",
       "ok": true,
       "sessions": 376,
       "invalid": 0,
-      "ms": 1366
+      "ms": 1888
     },
     {
-      "name": "Sun Theatre",
+      "name": "Event / BCC Cinemas AU",
       "ok": true,
-      "sessions": 160,
+      "sessions": 8452,
       "invalid": 0,
-      "ms": 1707
-    },
-    {
-      "name": "Hobart Cinemas",
-      "ok": true,
-      "sessions": 663,
-      "invalid": 0,
-      "ms": 1882
-    },
-    {
-      "name": "Lido / Classic / Cameo",
-      "ok": true,
-      "sessions": 388,
-      "invalid": 0,
-      "ms": 2465
+      "ms": 2088
     },
     {
       "name": "Darwin Cinemas",
       "ok": true,
       "sessions": 165,
       "invalid": 0,
-      "ms": 2470
+      "ms": 2247
     },
     {
-      "name": "Dendy Cinemas AU",
+      "name": "Sun Theatre",
       "ok": true,
-      "sessions": 2323,
+      "sessions": 160,
       "invalid": 0,
-      "ms": 4416
+      "ms": 2343
+    },
+    {
+      "name": "Hobart Cinemas",
+      "ok": true,
+      "sessions": 663,
+      "invalid": 0,
+      "ms": 2992
+    },
+    {
+      "name": "Lido / Classic / Cameo",
+      "ok": true,
+      "sessions": 388,
+      "invalid": 0,
+      "ms": 3298
+    },
+    {
+      "name": "Reading Cinemas AU",
+      "ok": true,
+      "sessions": 1757,
+      "invalid": 0,
+      "ms": 3656
     },
     {
       "name": "Sydney Indies",
       "ok": true,
-      "sessions": 810,
+      "sessions": 811,
       "invalid": 0,
-      "ms": 4447
+      "ms": 4727
     },
     {
-      "name": "ACMI",
+      "name": "Dendy Cinemas AU",
       "ok": true,
-      "sessions": 20,
+      "sessions": 2322,
       "invalid": 0,
-      "ms": 6225
+      "ms": 5193
     },
     {
       "name": "Brisbane Indies",
       "ok": true,
-      "sessions": 1986,
+      "sessions": 1982,
       "invalid": 0,
-      "ms": 6265
-    },
-    {
-      "name": "Palace Cinemas AU",
-      "ok": true,
-      "sessions": 2374,
-      "invalid": 0,
-      "ms": 8412
+      "ms": 6758
     },
     {
       "name": "Cinema Nova",
       "ok": true,
       "sessions": 1179,
       "invalid": 0,
-      "ms": 8454
+      "ms": 8890
+    },
+    {
+      "name": "Palace Cinemas AU",
+      "ok": true,
+      "sessions": 2367,
+      "invalid": 0,
+      "ms": 8962
+    },
+    {
+      "name": "ACMI",
+      "ok": true,
+      "sessions": 20,
+      "invalid": 0,
+      "ms": 9061
     },
     {
       "name": "Perth Indies",
       "ok": true,
-      "sessions": 854,
+      "sessions": 849,
       "invalid": 0,
-      "ms": 8980
+      "ms": 12062
     },
     {
       "name": "Melbourne Extras",
       "ok": true,
-      "sessions": 4005,
+      "sessions": 4002,
       "invalid": 0,
-      "ms": 40900
+      "ms": 42334
     },
     {
       "name": "Adelaide Indies",
       "ok": true,
       "sessions": 1148,
       "invalid": 0,
-      "ms": 86001
+      "ms": 66106
     }
   ],
   "films": [
