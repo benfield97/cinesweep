@@ -7,11 +7,11 @@
     "lat": -12.4634,
     "lon": 130.8456
   },
-  "updatedAt": "2026-12-06T12:39:20.561Z",
-  "today": "2026-12-06",
+  "updatedAt": "2026-12-06T22:55:18.112Z",
+  "today": "2026-12-07",
   "totalFilms": 41,
   "totalSessions": 165,
-  "ratedFilms": 26,
+  "ratedFilms": 17,
   "cinemas": [
     {
       "name": "BCC Cinemas Casuarina",
@@ -40,144 +40,144 @@
   ],
   "sources": [
     {
-      "name": "HOYTS Cinemas AU",
+      "name": "Sun Theatre",
       "ok": true,
-      "sessions": 8202,
+      "sessions": 158,
       "invalid": 0,
-      "ms": 758
-    },
-    {
-      "name": "The Astor Theatre",
-      "ok": true,
-      "sessions": 33,
-      "invalid": 0,
-      "ms": 1226
+      "ms": 276
     },
     {
       "name": "Eclipse Cinema",
       "ok": true,
-      "sessions": 118,
+      "sessions": 128,
       "invalid": 0,
-      "ms": 1286
+      "ms": 361
+    },
+    {
+      "name": "HOYTS Cinemas AU",
+      "ok": true,
+      "sessions": 8343,
+      "invalid": 0,
+      "ms": 934
     },
     {
       "name": "Thornbury Picture House",
       "ok": true,
-      "sessions": 34,
+      "sessions": 30,
       "invalid": 0,
-      "ms": 1499
+      "ms": 1659
     },
     {
       "name": "Canberra Indies",
       "ok": true,
       "sessions": 376,
       "invalid": 0,
-      "ms": 1888
+      "ms": 2131
     },
     {
-      "name": "Event / BCC Cinemas AU",
+      "name": "Lido / Classic / Cameo",
       "ok": true,
-      "sessions": 8452,
+      "sessions": 411,
       "invalid": 0,
-      "ms": 2088
+      "ms": 2828
+    },
+    {
+      "name": "The Astor Theatre",
+      "ok": true,
+      "sessions": 32,
+      "invalid": 0,
+      "ms": 3163
+    },
+    {
+      "name": "Reading Cinemas AU",
+      "ok": true,
+      "sessions": 1866,
+      "invalid": 0,
+      "ms": 3212
+    },
+    {
+      "name": "Hobart Cinemas",
+      "ok": true,
+      "sessions": 692,
+      "invalid": 0,
+      "ms": 3391
     },
     {
       "name": "Darwin Cinemas",
       "ok": true,
       "sessions": 165,
       "invalid": 0,
-      "ms": 2247
-    },
-    {
-      "name": "Sun Theatre",
-      "ok": true,
-      "sessions": 160,
-      "invalid": 0,
-      "ms": 2343
-    },
-    {
-      "name": "Hobart Cinemas",
-      "ok": true,
-      "sessions": 663,
-      "invalid": 0,
-      "ms": 2992
-    },
-    {
-      "name": "Lido / Classic / Cameo",
-      "ok": true,
-      "sessions": 388,
-      "invalid": 0,
-      "ms": 3298
-    },
-    {
-      "name": "Reading Cinemas AU",
-      "ok": true,
-      "sessions": 1757,
-      "invalid": 0,
-      "ms": 3656
+      "ms": 3453
     },
     {
       "name": "Sydney Indies",
       "ok": true,
       "sessions": 811,
       "invalid": 0,
-      "ms": 4727
+      "ms": 4584
     },
     {
       "name": "Dendy Cinemas AU",
       "ok": true,
-      "sessions": 2322,
+      "sessions": 2321,
       "invalid": 0,
-      "ms": 5193
+      "ms": 5132
+    },
+    {
+      "name": "Event / BCC Cinemas AU",
+      "ok": true,
+      "sessions": 9164,
+      "invalid": 0,
+      "ms": 5177
+    },
+    {
+      "name": "ACMI",
+      "ok": true,
+      "sessions": 22,
+      "invalid": 0,
+      "ms": 7707
+    },
+    {
+      "name": "Cinema Nova",
+      "ok": true,
+      "sessions": 956,
+      "invalid": 0,
+      "ms": 8488
+    },
+    {
+      "name": "Palace Cinemas AU",
+      "ok": true,
+      "sessions": 2462,
+      "invalid": 0,
+      "ms": 8634
+    },
+    {
+      "name": "Perth Indies",
+      "ok": true,
+      "sessions": 770,
+      "invalid": 0,
+      "ms": 11411
     },
     {
       "name": "Brisbane Indies",
       "ok": true,
       "sessions": 1982,
       "invalid": 0,
-      "ms": 6758
-    },
-    {
-      "name": "Cinema Nova",
-      "ok": true,
-      "sessions": 1179,
-      "invalid": 0,
-      "ms": 8890
-    },
-    {
-      "name": "Palace Cinemas AU",
-      "ok": true,
-      "sessions": 2367,
-      "invalid": 0,
-      "ms": 8962
-    },
-    {
-      "name": "ACMI",
-      "ok": true,
-      "sessions": 20,
-      "invalid": 0,
-      "ms": 9061
-    },
-    {
-      "name": "Perth Indies",
-      "ok": true,
-      "sessions": 849,
-      "invalid": 0,
-      "ms": 12062
-    },
-    {
-      "name": "Melbourne Extras",
-      "ok": true,
-      "sessions": 4002,
-      "invalid": 0,
-      "ms": 42334
+      "ms": 19428
     },
     {
       "name": "Adelaide Indies",
       "ok": true,
-      "sessions": 1148,
+      "sessions": 1147,
       "invalid": 0,
-      "ms": 66106
+      "ms": 94489
+    },
+    {
+      "name": "Melbourne Extras",
+      "ok": true,
+      "sessions": 3156,
+      "invalid": 0,
+      "ms": 155701
     }
   ],
   "films": [
@@ -186,16 +186,16 @@
       "title": "You Can See Everything",
       "year": 2026,
       "director": "Nathan Fielder, Lance Oppenheim",
-      "runtime": null,
+      "runtime": 175,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74",
       "genres": [
         "Documentary"
       ],
       "tagline": null,
-      "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/IEx8D1Wb__U?rel=0&wmode=transparent",
       "letterboxdRating": 4.61,
-      "letterboxdRatingsCount": 1365209,
+      "letterboxdRatingsCount": 1381273,
       "letterboxdUrl": "https://letterboxd.com/film/you-can-see-everything/",
       "tags": [
         "Original",
@@ -273,7 +273,7 @@
       "title": "La Bola Negra",
       "year": 2026,
       "director": "Javier Ambrossi, Javier Calvo",
-      "runtime": null,
+      "runtime": 159,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/0/3/0/1302030-la-bola-negra-0-600-0-900-crop.jpg?v=d8dd544a16",
       "genres": [
         "Drama",
@@ -283,7 +283,7 @@
       "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/lBVxKt0gKDY?rel=0&wmode=transparent",
       "letterboxdRating": 4.46,
-      "letterboxdRatingsCount": 431199,
+      "letterboxdRatingsCount": 438992,
       "letterboxdUrl": "https://letterboxd.com/film/la-bola-negra/",
       "tags": [
         "MAGNT"
@@ -309,7 +309,7 @@
       "title": "Wild Horse Nine",
       "year": 2026,
       "director": "Martin McDonagh",
-      "runtime": null,
+      "runtime": 117,
       "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c",
       "genres": [
         "Comedy",
@@ -320,7 +320,7 @@
       "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/kqxuamKxRTo?rel=0&wmode=transparent",
       "letterboxdRating": 4.14,
-      "letterboxdRatingsCount": 402330,
+      "letterboxdRatingsCount": 405097,
       "letterboxdUrl": "https://letterboxd.com/film/wild-horse-nine/",
       "tags": [
         "MAGNT"
@@ -366,7 +366,7 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": 2026,
       "director": "Francis Lawrence",
-      "runtime": null,
+      "runtime": 159,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76",
       "genres": [
         "Action",
@@ -374,10 +374,10 @@
         "Adventure"
       ],
       "tagline": "Welcome to the Second Quarter Quell.",
-      "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "synopsis": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Dr060OLTodE?rel=0&wmode=transparent",
       "letterboxdRating": 3.92,
-      "letterboxdRatingsCount": 1742929,
+      "letterboxdRatingsCount": 1767395,
       "letterboxdUrl": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "tags": [
         "Original",
@@ -635,7 +635,7 @@
       "title": "Elsinore",
       "year": 2026,
       "director": "Simon Stone",
-      "runtime": null,
+      "runtime": 111,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95",
       "genres": [
         "Drama"
@@ -643,8 +643,8 @@
       "tagline": "Live. Gloriously.",
       "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/SzopCeFAWF0?rel=0&wmode=transparent",
-      "letterboxdRating": 3.9,
-      "letterboxdRatingsCount": 27477,
+      "letterboxdRating": 3.91,
+      "letterboxdRatingsCount": 28362,
       "letterboxdUrl": "https://letterboxd.com/film/elsinore/",
       "tags": [
         "MAGNT"
@@ -686,439 +686,22 @@
       ]
     },
     {
-      "id": "spider-man-brand-new-brand-new-day",
-      "title": "Spider-Man: (Brand New) Brand New Day",
-      "year": 2002,
-      "director": "Sam Raimi",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/5/6/1/51561-spider-man-0-600-0-900-crop.jpg?v=a7394840f4",
-      "genres": [
-        "Action",
-        "Science Fiction"
-      ],
-      "tagline": "Go for the ultimate spin.",
-      "synopsis": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/t06RUxPbp_c?rel=0&wmode=transparent",
-      "letterboxdRating": 3.88,
-      "letterboxdRatingsCount": 3102466,
-      "letterboxdUrl": "https://letterboxd.com/film/spider-man/",
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "BCC Cinemas Casuarina",
-        "Event Cinemas Palmerston"
-      ],
-      "sessions": [
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "12:45",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790385&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "14:50",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794779&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "12:45",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790409&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "14:50",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794814&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fjord",
-      "title": "Fjord",
-      "year": 2026,
-      "director": "Cristian Mungiu",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/5/1/6/8/1285168-fjord-2026-0-600-0-900-crop.jpg?v=12a10d5226",
-      "genres": [
-        "Drama"
-      ],
-      "tagline": null,
-      "synopsis": "After the deaths of Mihai's parents, Mihai and Lisbeth Gheorghiu leave everything behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbeth's family. There, they grow close to their neighbors, the Halbergs, whose warmth offers the promise of a fresh start. But the fragile peace begins to unravel when the Gheorghius' young daughter, Elia, arrives at school covered in bruises.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/frg59VOungA?rel=0&wmode=transparent",
-      "letterboxdRating": 3.71,
-      "letterboxdRatingsCount": 165043,
-      "letterboxdUrl": "https://letterboxd.com/film/fjord-2026/",
-      "tags": [
-        "MAGNT"
-      ],
-      "cinemas": [
-        "Darwin Film Society at MAGNT"
-      ],
-      "sessions": [
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-06",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3738?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-14",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3745?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-27",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3746?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wicker",
-      "title": "Wicker",
-      "year": 2026,
-      "director": "Eleanor Wilson, Alex Huston Fischer",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/0/8/9/2/1080892-wicker-0-600-0-900-crop.jpg?v=7bc9498e8b",
-      "genres": [
-        "Fantasy",
-        "Comedy",
-        "Romance"
-      ],
-      "tagline": "Marriage material.",
-      "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/kA9NfV4pM_Q?rel=0&wmode=transparent",
-      "letterboxdRating": 3.65,
-      "letterboxdRatingsCount": 283949,
-      "letterboxdUrl": "https://letterboxd.com/film/wicker/",
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "BCC Cinemas Casuarina"
-      ],
-      "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "11:40",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794797&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "11:40",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794831&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "primavera",
-      "title": "Primavera",
-      "year": 2025,
-      "director": "Damiano Michieletto",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/5/3/4/7/6/1253476-primavera-2025-0-600-0-900-crop.jpg?v=f2a734a649",
-      "genres": [
-        "Music",
-        "History",
-        "Drama"
-      ],
-      "tagline": null,
-      "synopsis": "A talented violinist, Cecilia, confined in an orphanage, meets Vivaldi who becomes her teacher. Under his mentorship and through his music, she gains courage to break free from the life she was destined for and pursue her passion.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/J-fEjuVy5cQ?rel=0&wmode=transparent",
-      "letterboxdRating": 3.59,
-      "letterboxdRatingsCount": 11267,
-      "letterboxdUrl": "https://letterboxd.com/film/primavera-2025/",
-      "tags": [
-        "MAGNT"
-      ],
-      "cinemas": [
-        "Darwin Film Society at MAGNT"
-      ],
-      "sessions": [
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2026-12-20",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3719?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sweet-milk-lake",
-      "title": "Sweet Milk Lake",
-      "year": 2026,
-      "director": "Harvey Zielinski",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/2/1/8/5/8/1321858-sweet-milk-lake-0-600-0-900-crop.jpg?v=547aeff12d",
-      "genres": [
-        "Drama"
-      ],
-      "tagline": "How far would you go to belong?",
-      "synopsis": "After being mistaken for his twin brother by his estranged and dying dad, a soft-spoken trans man relishes the opportunity to be one of the boys, until the weight of the lie becomes heavier than his need for the truth.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/05IXuGzP8ZU?rel=0&wmode=transparent",
-      "letterboxdRating": 3.55,
-      "letterboxdRatingsCount": 529,
-      "letterboxdUrl": "https://letterboxd.com/film/sweet-milk-lake/",
-      "tags": [
-        "MAGNT"
-      ],
-      "cinemas": [
-        "Darwin Film Society at MAGNT"
-      ],
-      "sessions": [
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-03-06",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3750?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-03-07",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3753?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-03-14",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3756?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "the-great-arch",
-      "title": "The Great Arch",
-      "year": 2025,
-      "director": "Stéphane Demoustier",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/7/3/4/8/6/1173486-the-great-arch-2025-0-600-0-900-crop.jpg?v=b25e202783",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "tagline": null,
-      "synopsis": "France, 1983. The biggest architectural competition in history is launched by the new socialist president, François Mitterrand. Coveted by all the biggest international architectural firms, the open-call competition is surprisingly won by an unknown: Johan Otto von Spreckelsen, an architecture teacher from Copenhagen. Until then, the fifty-year-old Dane had built only four buildings: his home, and three small chapels.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/FhtqB5aq1t8?rel=0&wmode=transparent",
-      "letterboxdRating": 3.55,
-      "letterboxdRatingsCount": 32474,
-      "letterboxdUrl": "https://letterboxd.com/film/the-great-arch-2025/",
-      "tags": [
-        "MAGNT"
-      ],
-      "cinemas": [
-        "Darwin Film Society at MAGNT"
-      ],
-      "sessions": [
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-01-10",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3724?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-01-23",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3731?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "boss-cat",
-      "title": "Boss Cat",
-      "year": 2026,
-      "director": "Genevieve Clay-Smith",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/5/1/3/0/0/1551300-boss-cat-0-600-0-900-crop.jpg?v=4aba719586",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "tagline": "Step up and be a boss.",
-      "synopsis": "When her mother suddenly dies, Sonja is thrown into tumult. Dealing with early-twenties existential angst and a sense of responsibility for her teenage younger sister Emma, she has a lot on her plate. Suddenly under the care of her controlling grandma and—as a young woman living with Down syndrome—constantly faced with a society that judges what she’s capable of, Sonja is desperate to be herself and take charge of her own life. When a chance encounter with the charismatic Hakim leads her to a krump class, Sonja discovers a life-changing outlet for expression.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/lft4KUoTz7E?rel=0&wmode=transparent",
-      "letterboxdRating": 3.54,
-      "letterboxdRatingsCount": 213,
-      "letterboxdUrl": "https://letterboxd.com/film/boss-cat/",
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "BCC Cinemas Casuarina"
-      ],
-      "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "10:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794763&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "12:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794767&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794798&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "15:40",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794802&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "the-weight",
-      "title": "The Weight",
-      "year": 2012,
-      "director": "Jeon Kyu-hwan",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/3/0/5/9/103059-the-weight-0-600-0-900-crop.jpg?v=246b88365e",
-      "genres": [
-        "Drama"
-      ],
-      "tagline": null,
-      "synopsis": "Jung is a mortician at the morgue, who has to rely heavily on medicine for his severe tuberculosis and arthritis. Despite his illness, cleaning and dressing the dead is a noble and even beautiful work. His life over there is both a reality and a fantasy while the corpses are his models and friends for his paintings, his sole living pleasure. Why this morbid hobby? Jung was adopted by a horrible woman who used him as a slave for her dress shop. The natural son of the woman is younger than Jung and has a strange desire. He wants to transform his male body into a female one. Despite the love and hate relationship Jung has with his brother and burdened with the weight of life and the difficulties he has to deal with at his job, Jung endures the pain and prepares a last gift for his brother...",
-      "trailerEmbed": null,
-      "letterboxdRating": 3.43,
-      "letterboxdRatingsCount": 204,
-      "letterboxdUrl": "https://letterboxd.com/film/the-weight/",
-      "tags": [
-        "MAGNT"
-      ],
-      "cinemas": [
-        "Darwin Film Society at MAGNT"
-      ],
-      "sessions": [
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-07",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3740?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-13",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3743?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        }
-      ]
-    },
-    {
       "id": "the-fox",
       "title": "The Fox",
-      "year": 1967,
-      "director": "Mark Rydell",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/6/0/9/9/1/60991-the-fox-0-600-0-900-crop.jpg?v=da4461f7f6",
+      "year": 2026,
+      "director": "Dario Russo",
+      "runtime": 90,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/4/3/4/2/2/943422-the-fox-2025-0-600-0-900-crop.jpg?v=14656cbf40",
       "genres": [
-        "Drama"
+        "Fantasy",
+        "Comedy"
       ],
-      "tagline": "The Fox ... symbol of the male.",
-      "synopsis": "Jill Banford and Ellen March have built a good life together on a hardscrabble Canadian farm. Then handsome Paul Grenfell enters their isolated world, and sets friend against friend. But is Paul the real trouble between Jill and Ellen? Or has his presence merely awakened the unspoken, unexplored sexual tension that always existed between the women?",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/DYiU7hceyqw?rel=0&wmode=transparent",
-      "letterboxdRating": 3.28,
-      "letterboxdRatingsCount": 1141,
-      "letterboxdUrl": "https://letterboxd.com/film/the-fox/",
+      "tagline": null,
+      "synopsis": "An affable fox hunter encounters a shape-shifting fox who offers him an opportunity to transform his partner into the perfect woman and in doing so take control.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/_XEZHlWlZ_o?rel=0&wmode=transparent",
+      "letterboxdRating": 3.68,
+      "letterboxdRatingsCount": 6681,
+      "letterboxdUrl": "https://letterboxd.com/film/the-fox-2025/",
       "tags": [
         "Original"
       ],
@@ -1180,23 +763,68 @@
       ]
     },
     {
-      "id": "tony",
-      "title": "Tony",
-      "year": 2009,
-      "director": "Gerard Johnson",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/0/1/4/4/30144-tony-0-600-0-900-crop.jpg?v=bbedb03e9d",
+      "id": "wicker",
+      "title": "Wicker",
+      "year": 2026,
+      "director": "Alex Huston Fischer, Eleanor Wilson",
+      "runtime": 105,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/0/8/9/2/1080892-wicker-0-600-0-900-crop.jpg?v=7bc9498e8b",
       "genres": [
-        "Horror",
-        "Drama",
-        "Thriller"
+        "Fantasy",
+        "Comedy",
+        "Romance"
       ],
-      "tagline": "Keeping a neighbourhood watch.",
-      "synopsis": "Unemployed and unemployable, Tony is a sympathetic recluse with severe social problems, an addiction to VHS action films and a horrible moustache. Occasionally he snaps and murder is the result…",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Qa5LrbGOXws?rel=0&wmode=transparent",
-      "letterboxdRating": 3.26,
-      "letterboxdRatingsCount": 2412,
-      "letterboxdUrl": "https://letterboxd.com/film/tony/",
+      "tagline": "Marriage material.",
+      "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbors, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/kA9NfV4pM_Q?rel=0&wmode=transparent",
+      "letterboxdRating": 3.65,
+      "letterboxdRatingsCount": 285811,
+      "letterboxdUrl": "https://letterboxd.com/film/wicker/",
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "BCC Cinemas Casuarina"
+      ],
+      "sessions": [
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-07",
+          "time": "11:40",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794797&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "11:40",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794831&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweet-milk-lake",
+      "title": "Sweet Milk Lake",
+      "year": 2026,
+      "director": "Harvey Zielinski",
+      "runtime": 94,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/2/1/8/5/8/1321858-sweet-milk-lake-0-600-0-900-crop.jpg?v=547aeff12d",
+      "genres": [
+        "Drama"
+      ],
+      "tagline": "How far would you go to belong?",
+      "synopsis": "After being mistaken for his twin brother by his estranged and dying dad, a soft-spoken trans man relishes the opportunity to be one of the boys, until the weight of the lie becomes heavier than his need for the truth.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/05IXuGzP8ZU?rel=0&wmode=transparent",
+      "letterboxdRating": 3.55,
+      "letterboxdRatingsCount": 529,
+      "letterboxdUrl": "https://letterboxd.com/film/sweet-milk-lake/",
       "tags": [
         "MAGNT"
       ],
@@ -1207,19 +835,9 @@
         {
           "cinema": "Darwin Film Society at MAGNT",
           "suburb": "The Gardens",
-          "date": "2027-02-07",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3741?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-14",
+          "date": "2027-03-06",
           "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3744?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3750?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
           "tags": [
             "MAGNT"
           ]
@@ -1227,9 +845,19 @@
         {
           "cinema": "Darwin Film Society at MAGNT",
           "suburb": "The Gardens",
-          "date": "2027-02-28",
+          "date": "2027-03-07",
           "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3749?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3753?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-03-14",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3756?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
           "tags": [
             "MAGNT"
           ]
@@ -1237,46 +865,153 @@
       ]
     },
     {
-      "id": "sundays",
-      "title": "Sundays",
-      "year": 2015,
-      "director": "Mischa Rozema",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/2/5/9/9/3/6/259936-sundays-0-600-0-900-crop.jpg?v=aa8a3028cd",
+      "id": "boss-cat",
+      "title": "Boss Cat",
+      "year": 2026,
+      "director": "Genevieve Clay Smith",
+      "runtime": 99,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/5/1/3/0/0/1551300-boss-cat-0-600-0-900-crop.jpg?v=4aba719586",
       "genres": [
-        "Science Fiction"
+        "Drama",
+        "Comedy"
       ],
-      "tagline": null,
-      "synopsis": "Set in Mexico City sometime in the future and starring US actor Brian Petsos and Mexican actress Sofia Sisniega, SUNDAYS is an ambitious philosophical science-fiction proof-of-concept short. The end of the world seems like a nightmare to Ben. A memory of a past life that doesn’t belong to him. When Ben starts to remember Isabelle, the only love he’s ever known, he realises she’s missing in his life. An existential descent into confusion and the desperate need to find out the truth begins. This reality depicts a stunning, surprising and dark world. A world that is clearly not his.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/01bcXgt8EqM?rel=0&wmode=transparent",
-      "letterboxdRating": 3.21,
-      "letterboxdRatingsCount": 269,
-      "letterboxdUrl": "https://letterboxd.com/film/sundays/",
+      "tagline": "Step up and be a boss.",
+      "synopsis": "After her mother dies, a woman with Trisomy 21 (Down Syndrome) must campaign against the plans of her estranged grandmother to sell the family home and send her away.  To gain the support she needs, she must first channel an explosive temper into something more positive…Krump dance.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/lft4KUoTz7E?rel=0&wmode=transparent",
+      "letterboxdRating": 3.53,
+      "letterboxdRatingsCount": 215,
+      "letterboxdUrl": "https://letterboxd.com/film/boss-cat/",
       "tags": [
-        "MAGNT"
+        "Original"
       ],
       "cinemas": [
-        "Darwin Film Society at MAGNT"
+        "BCC Cinemas Casuarina"
       ],
       "sessions": [
         {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-03-07",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3752?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-07",
+          "time": "10:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794763&bookingSource=aiagent",
           "tags": [
-            "MAGNT"
+            "Original"
           ]
         },
         {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-03-13",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3755?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-07",
+          "time": "12:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794767&bookingSource=aiagent",
           "tags": [
-            "MAGNT"
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794798&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "15:40",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794802&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "behemoth",
+      "title": "Behemoth!",
+      "year": 2026,
+      "director": "Tony Gilroy",
+      "runtime": 127,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/2/9/5/3/4/1329534-behemoth-2026-0-600-0-900-crop.jpg?v=52065abd13",
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "tagline": "A life. In pieces.",
+      "synopsis": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road.\r\n\r\nMusic, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/I6tMFYT9s7E?rel=0&wmode=transparent",
+      "letterboxdRating": 3.5,
+      "letterboxdRatingsCount": 42289,
+      "letterboxdUrl": "https://letterboxd.com/film/behemoth-2026/",
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "BCC Cinemas Casuarina"
+      ],
+      "sessions": [
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-07",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794772&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-07",
+          "time": "15:20",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794780&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-07",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794774&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794807&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "15:20",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794815&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794809&bookingSource=aiagent",
+          "tags": [
+            "Original"
           ]
         }
       ]
@@ -1286,17 +1021,17 @@
       "title": "Ebenezer",
       "year": 2026,
       "director": "Ti West",
-      "runtime": null,
+      "runtime": 115,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/4/0/0/5/2/1440052-ebenezer-2026-0-600-0-900-crop.jpg?v=f9a47d0baf",
       "genres": [
         "Comedy",
         "Fantasy"
       ],
       "tagline": "Before he was Scrooge, he was…",
-      "synopsis": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "synopsis": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/D-n-lqKVr78?rel=0&wmode=transparent",
       "letterboxdRating": 3.2,
-      "letterboxdRatingsCount": 145576,
+      "letterboxdRatingsCount": 148039,
       "letterboxdUrl": "https://letterboxd.com/film/ebenezer-2026/",
       "tags": [
         "Original"
@@ -1322,7 +1057,7 @@
       "title": "Bitter Christmas",
       "year": 2026,
       "director": "Pedro Almodóvar",
-      "runtime": null,
+      "runtime": 111,
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/8/1/4/3/7/981437-bitter-christmas-0-600-0-900-crop.jpg?v=e53e0d2801",
       "genres": [
         "Drama",
@@ -1332,7 +1067,7 @@
       "synopsis": "In 2025 Spain, a celebrated film director struggles to write the screenplay for an autofictional film set in 2004 Spain about an unsuccessful movie director turned director of commercials who suffers a panic attack that forces her to take a break by visiting the Canary Islands, where she begins work on a new film.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/R-9dlnkY448?rel=0&wmode=transparent",
       "letterboxdRating": 3.14,
-      "letterboxdRatingsCount": 73104,
+      "letterboxdRatingsCount": 73203,
       "letterboxdUrl": "https://letterboxd.com/film/bitter-christmas/",
       "tags": [
         "MAGNT"
@@ -1374,21 +1109,68 @@
       ]
     },
     {
+      "id": "buddy",
+      "title": "Buddy",
+      "year": 2026,
+      "director": "Casper Kelly",
+      "runtime": 96,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/8/9/7/1/4/1389714-buddy-2026-0-600-0-900-crop.jpg?v=6a078eb95a",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "tagline": "It's Buddy!",
+      "synopsis": "Set inside a children’s television show gone horribly wrong.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/bj7LulOkqUM?rel=0&wmode=transparent",
+      "letterboxdRating": 3.07,
+      "letterboxdRatingsCount": 462679,
+      "letterboxdUrl": "https://letterboxd.com/film/buddy-2026/",
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "Event Cinemas Palmerston"
+      ],
+      "sessions": [
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-07",
+          "time": "21:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790397&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-08",
+          "time": "21:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790424&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
       "id": "focker-in-law",
       "title": "Focker-In-Law",
       "year": 2026,
       "director": "John Hamburg",
-      "runtime": null,
+      "runtime": 105,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/6/9/1/1283691-focker-in-law-0-600-0-900-crop.jpg?v=a6a9003b74",
       "genres": [
         "Comedy",
         "Romance"
       ],
       "tagline": "Every family has its traditions.",
-      "synopsis": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "synopsis": "This November, comedy icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Niro reunite, joined by Grammy winner and Oscar® nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet the Parents franchise.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/9CKu3WoMYCg?rel=0&wmode=transparent",
       "letterboxdRating": 3.04,
-      "letterboxdRatingsCount": 129550,
+      "letterboxdRatingsCount": 133993,
       "letterboxdUrl": "https://letterboxd.com/film/focker-in-law/",
       "tags": [
         "Original",
@@ -1602,21 +1384,88 @@
       ]
     },
     {
+      "id": "the-uprising",
+      "title": "The Uprising",
+      "year": 2026,
+      "director": "Paul Greengrass",
+      "runtime": 128,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/8/0/4/2/5/880425-the-uprising-2026-0-600-0-900-crop.jpg?v=71d42e25d2",
+      "genres": [
+        "Drama",
+        "Action",
+        "History"
+      ],
+      "tagline": "Rise or die.",
+      "synopsis": "Andrew Garfield stars as the legendary leader of a ferocious rebellion against the tyranny of King Richard II. As war burns across England, he forms an army of the people to face the King's might in a fight for justice and survival.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/ZVkrhHebz1Q?rel=0&wmode=transparent",
+      "letterboxdRating": 2.82,
+      "letterboxdRatingsCount": 81027,
+      "letterboxdUrl": "https://letterboxd.com/film/the-uprising-2026/",
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "Event Cinemas Palmerston"
+      ],
+      "sessions": [
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-07",
+          "time": "16:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790377&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-07",
+          "time": "20:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790392&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-08",
+          "time": "16:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790420&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-08",
+          "time": "20:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790415&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
       "id": "violent-night-2",
       "title": "Violent Night 2",
       "year": 2026,
       "director": "Tommy Wirkola",
-      "runtime": null,
+      "runtime": 110,
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/2/1/8/7/972187-violent-night-2-0-600-0-900-crop.jpg?v=0c9c48693c",
       "genres": [
         "Comedy",
         "Action"
       ],
       "tagline": "...and to all a good fight.",
-      "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "synopsis": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/FmM2giDwLAE?rel=0&wmode=transparent",
-      "letterboxdRating": 2.82,
-      "letterboxdRatingsCount": 12382,
+      "letterboxdRating": 2.81,
+      "letterboxdRatingsCount": 14310,
       "letterboxdUrl": "https://letterboxd.com/film/violent-night-2/",
       "tags": [
         "Original",
@@ -1750,145 +1599,21 @@
       ]
     },
     {
-      "id": "the-uprising",
-      "title": "The Uprising",
-      "year": 2026,
-      "director": "Paul Greengrass",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/8/0/4/2/5/880425-the-uprising-2026-0-600-0-900-crop.jpg?v=71d42e25d2",
-      "genres": [
-        "Drama",
-        "Action",
-        "History"
-      ],
-      "tagline": "Rise or die.",
-      "synopsis": "The leader of a ferocious rebellion against the tyranny of King Richard II forms an army of the people to face the King’s might in a fight for justice.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/ZVkrhHebz1Q?rel=0&wmode=transparent",
-      "letterboxdRating": 2.82,
-      "letterboxdRatingsCount": 80853,
-      "letterboxdUrl": "https://letterboxd.com/film/the-uprising-2026/",
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "Event Cinemas Palmerston"
-      ],
-      "sessions": [
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "16:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790377&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "20:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790392&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "16:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790420&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "20:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790415&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pickpockets",
-      "title": "Pickpockets",
-      "year": 2018,
-      "director": "Peter Webber",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/4/7/3/8/2/447382-pickpockets-0-600-0-900-crop.jpg?v=e356e2ba0b",
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Crime"
-      ],
-      "tagline": "Masters in stealing",
-      "synopsis": "An aspiring teen thieves learn what it takes to be successful pickpockets on the streets of Bogotá",
-      "trailerEmbed": null,
-      "letterboxdRating": 2.8,
-      "letterboxdRatingsCount": 1224,
-      "letterboxdUrl": "https://letterboxd.com/film/pickpockets/",
-      "tags": [
-        "MAGNT"
-      ],
-      "cinemas": [
-        "Darwin Film Society at MAGNT"
-      ],
-      "sessions": [
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-01-09",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3723?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-01-17",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3728?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-01-30",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3734?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        }
-      ]
-    },
-    {
       "id": "ghost-soldier",
       "title": "Ghost Soldier",
       "year": 2026,
       "director": "William Eubank",
-      "runtime": null,
+      "runtime": 90,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/3/5/6/0/0/1435600-ghost-soldier-0-600-0-900-crop.jpg?v=848ddc40ea",
       "genres": [
         "Action",
         "Thriller"
       ],
       "tagline": "Heaven sent. Hell to pay.",
-      "synopsis": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "synopsis": "In the action-thriller Ghost Soldier, Jim Caviezel stars as Henry \"Fitz\" Fitzgerald, a solitary man with a mysterious past, living a quiet life off the grid in his hometown. But when a powerful foreign corporation descends on his community determined to seize his and his neighbours' land for a massive payday, Fitz takes action—he's actually aformer Special Forces soldier and advanced weapons developer. Armed with weapons no one has ever seen, a lifetime of lethal military training, and an unwavering code of justice, Fitz becomes the one thing his enemies never anticipated: a one-man war they can't win.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/UKaWzMf9Ybc?rel=0&wmode=transparent",
       "letterboxdRating": 2.59,
-      "letterboxdRatingsCount": 6193,
+      "letterboxdRatingsCount": 6222,
       "letterboxdUrl": "https://letterboxd.com/film/ghost-soldier/",
       "tags": [
         "Original"
@@ -1930,185 +1655,15 @@
       ]
     },
     {
-      "id": "buddy",
-      "title": "Buddy",
-      "year": 1997,
-      "director": "Caroline Thompson",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/2/5/4/5/42545-buddy-0-600-0-900-crop.jpg?v=0be3793a3a",
-      "genres": [
-        "Drama",
-        "Family",
-        "Adventure",
-        "Comedy"
-      ],
-      "tagline": "Welcome to a family that will make yours seem tame",
-      "synopsis": "In the 1930s, eccentric animal lover Trudy adopts a sickly baby gorilla named Buddy and raises him alongside chimpanzees as if they were her human children. As Buddy grows into an 800-pound adult, his immense strength and unpredictable behavior lead to trouble, culminating in a chaotic incident at an exhibition.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/WMvW_-N9FUM?rel=0&wmode=transparent",
-      "letterboxdRating": 2.53,
-      "letterboxdRatingsCount": 1845,
-      "letterboxdUrl": "https://letterboxd.com/film/buddy/",
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "Event Cinemas Palmerston"
-      ],
-      "sessions": [
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "21:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790397&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "21:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790424&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "behemoth",
-      "title": "Behemoth!",
-      "year": 2011,
-      "director": "W.D. Hogan",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/7/1/10871-behemoth-0-600-0-900-crop.jpg?v=ed8cb8bbf3",
-      "genres": [
-        "Horror",
-        "Science Fiction"
-      ],
-      "tagline": "A mountain. A monster. A massacre",
-      "synopsis": "Scientists discover a giant creature under the Earth that is wrapped around the entire planet. When the creature wakes all grumpy, it causes worldwide destruction.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/V3dI5ZY5J5U?rel=0&wmode=transparent",
-      "letterboxdRating": 2.45,
-      "letterboxdRatingsCount": 691,
-      "letterboxdUrl": "https://letterboxd.com/film/behemoth/",
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "BCC Cinemas Casuarina"
-      ],
-      "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794772&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "15:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794780&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794774&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794807&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "15:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794815&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794809&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "train",
-      "title": "Train",
-      "year": 2008,
-      "director": "Gideon Raff",
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/8/1/2/7/38127-train-0-600-0-900-crop.jpg?v=4c2b1cb055",
-      "genres": [
-        "Thriller",
-        "Horror"
-      ],
-      "tagline": "You're in for a hell of a ride.",
-      "synopsis": "After a night of wild partying and missing their train, the group of students is invited to board another which happens to be heading their way. Once on board, members of the team begin to go missing, and their would-be saviors claim to have no idea what could have happened to them... When they discover the truth, it is too late to escape and they must fight for their lives against their captors to put an end to their ride to hell.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Ej8jaARbYkk?rel=0&wmode=transparent",
-      "letterboxdRating": 2.3,
-      "letterboxdRatingsCount": 3647,
-      "letterboxdUrl": "https://letterboxd.com/film/train/",
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "BCC Cinemas Casuarina"
-      ],
-      "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "20:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794788&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
       "id": "disney-s-hexed",
       "title": "Disney's Hexed",
       "year": null,
-      "director": null,
+      "director": "Jason Hand, Josie Trinidad",
       "runtime": null,
       "poster": "https://cdn.eventcinemas.com.au/cdn/resources/movies/20461/images/largeposter.jpg",
       "genres": [],
       "tagline": null,
-      "synopsis": null,
+      "synopsis": "An unconventional teenage girl discovers secret magical abilities which, once unleashed, hurtle her into a vast witch realm called Hexe. Teaming up with her mother, they uncover family mysteries that could change the world of witches forever.",
       "trailerEmbed": null,
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
@@ -2237,12 +1792,12 @@
       "id": "little-monsters-2",
       "title": "Little Monsters 2",
       "year": null,
-      "director": null,
+      "director": "Denis Chernov",
       "runtime": null,
       "poster": "https://cdn.eventcinemas.com.au/cdn/resources/movies/21679/images/largeposter.jpg",
       "genres": [],
       "tagline": null,
-      "synopsis": null,
+      "synopsis": "Finnick, a mischievous house spirit, accidentally activates an ancient magical staff and loses his power of invisibility, threatening the existence of his fellow spirits (Finns). Together with his human friend Christine, he embarks on an adventure to recover his powers, escape a monster hunter and save the Finns.",
       "trailerEmbed": null,
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
@@ -2298,11 +1853,75 @@
       ]
     },
     {
+      "id": "spider-man-brand-new-brand-new-day",
+      "title": "Spider-Man: (Brand New) Brand New Day",
+      "year": null,
+      "director": "Destin Daniel  Cretton",
+      "runtime": null,
+      "poster": "https://cdn.eventcinemas.com.au/cdn/resources/movies/21727/images/largeposter.jpg",
+      "genres": [],
+      "tagline": null,
+      "synopsis": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him -- and the pressure of seeing his old friends move on without him -- sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.\r\n\r\nThe world may have forgotten Peter Parker, but he hasn't forgotten them",
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "BCC Cinemas Casuarina",
+        "Event Cinemas Palmerston"
+      ],
+      "sessions": [
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-07",
+          "time": "12:45",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790385&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-07",
+          "time": "14:50",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794779&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-08",
+          "time": "12:45",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790409&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "14:50",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794814&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
       "id": "above-the-below",
       "title": "Above the Below",
       "year": 2026,
-      "director": "Martin Owen, Idris Elba",
-      "runtime": null,
+      "director": "Idris Elba, Martin Owen",
+      "runtime": 87,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/3/8/2/4/1083824-above-the-below-0-600-0-900-crop.jpg?v=0c3208054c",
       "genres": [
         "Science Fiction",
@@ -2310,7 +1929,7 @@
         "Thriller"
       ],
       "tagline": "Rise to survive.",
-      "synopsis": "Three astronauts survive a violently destructive re-entry, only to discover their landing capsule is sinking into the uncharted depths of the ocean. Completely cut off from the world, they must battle both the sea and their isolation to survive.",
+      "synopsis": "A trio of astronauts survive a destructive re-entry to Earth and find that they are cut off from the world.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/uO4wsV7HEUY?rel=0&wmode=transparent",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
@@ -2365,19 +1984,72 @@
       ]
     },
     {
+      "id": "pickpockets",
+      "title": "Pickpockets",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795491569637_Pickpockets.png",
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-01-09",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3723?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-01-17",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3728?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-01-30",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3734?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        }
+      ]
+    },
+    {
       "id": "holy-cannoli",
       "title": "Holy Cannoli",
-      "year": 2020,
-      "director": "Andrew Theodore Balasia, Roman Koval",
+      "year": null,
+      "director": null,
       "runtime": null,
       "poster": "https://cdn.vwassets.com/flixinthewet.com/1795491441436_HolyCannoli.png",
       "genres": [],
       "tagline": null,
-      "synopsis": "After a day of shoveling hay, a spiritual dilettante tries to project his beliefs onto an uninterested co-worker.",
+      "synopsis": null,
       "trailerEmbed": null,
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
-      "letterboxdUrl": "https://letterboxd.com/film/holy-cannoli/",
+      "letterboxdUrl": null,
       "tags": [
         "MAGNT"
       ],
@@ -2418,11 +2090,64 @@
       ]
     },
     {
+      "id": "fjord",
+      "title": "Fjord",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795491400581_Fjord.png",
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-06",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3738?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-14",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3745?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-27",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3746?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        }
+      ]
+    },
+    {
       "id": "agata-the-writer",
       "title": "Agata The Writer",
       "year": 2026,
       "director": "Kuba Dorabialski",
-      "runtime": null,
+      "runtime": 95,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/0/2/3/9/6/1602396-agata-the-writer-0-600-0-900-crop.jpg?v=d9b96c255e",
       "genres": [],
       "tagline": null,
@@ -2471,18 +2196,71 @@
       ]
     },
     {
+      "id": "tony",
+      "title": "Tony",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795749493509_Tony.png",
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-07",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3741?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-14",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3744?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-28",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3749?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        }
+      ]
+    },
+    {
       "id": "festive-fun-with-peppa",
       "title": "Festive Fun With Peppa",
       "year": 2026,
       "director": null,
-      "runtime": null,
+      "runtime": 60,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/4/0/8/8/7/1640887-festive-fun-with-peppa-0-600-0-900-crop.jpg?v=796f5ded80",
       "genres": [
         "Family",
         "Animation"
       ],
       "tagline": null,
-      "synopsis": "Join Peppa Pig and her family as they celebrate baby Evie’s first Christmas. This festive cinema experience brings together seven classic festive-themed Peppa Pig episodes, new interstitial content, and four brand-new songs with music videos. From snowy adventures and festive plays to decorating the Christmas tree, Peppa and her family share treasured Christmas memories in this special big-screen experience.",
+      "synopsis": "Join Peppa Pig and her family at the cinema for a festive big-screen experience as they celebrate Evie’s first Christmas!",
       "trailerEmbed": null,
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
@@ -2519,19 +2297,17 @@
     {
       "id": "zero-a-d-the-birth-of-christ",
       "title": "ZERO A.D.: The Birth of Christ",
-      "year": 2007,
-      "director": null,
+      "year": null,
+      "director": "Alejandro Monteverde",
       "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/2/3/5/7/0/3/235703-the-birth-of-christ-0-600-0-900-crop.jpg?v=a80eba0f09",
-      "genres": [
-        "Music"
-      ],
+      "poster": "https://cdn.eventcinemas.com.au/cdn/resources/movies/21708/images/largeposter.jpg",
+      "genres": [],
       "tagline": null,
-      "synopsis": "Acclaimed composer Andrew T. Miller brings his stunning musical retelling of the birth of Christ to the hallowed grounds of Dublin, Ireland's Christ Church Cathedral to create a once-in-a-lifetime presentation of ecumenical proportions. Narrated by actor Liam Neeson, this powerful production features a monumental collaboration between the Protestant Choirs of the Christ Church and St. Patrick's Cathedrals.",
+      "synopsis": "An empire in decay. A ruler consumed by fear. A star rising over Bethlehem. When Christ is born, Herod's terror erupts into the slaughter of the innocents, and Mary must protect the child promised to save the world. As violence spreads and hope flickers, the true battle begins—not for a throne, but for the soul of mankind.",
       "trailerEmbed": null,
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
-      "letterboxdUrl": "https://letterboxd.com/film/the-birth-of-christ/",
+      "letterboxdUrl": null,
       "tags": [
         "Original"
       ],
@@ -2565,8 +2341,8 @@
       "id": "mayan-chapter-1-beyond-the-shadows",
       "title": "Mayan Chapter 1 - Beyond the Shadows",
       "year": 2026,
-      "director": "Jithin K Jose",
-      "runtime": null,
+      "director": "Jithin K. Jose",
+      "runtime": 138,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/1/8/4/2/9/1518429-mayan-chapter-1-0-600-0-900-crop.jpg?v=f54291cfd6",
       "genres": [
         "Mystery",
@@ -2575,7 +2351,7 @@
         "Fantasy"
       ],
       "tagline": "Beyond the Shadows",
-      "synopsis": "Jeson, a struggling police officer investigates a mysterious case and must confront reverse worshippers who travel through society's dark paths.",
+      "synopsis": "Haunted by the locollidesis daughter, a dedicated police officer investigates chilling mysteries in a mist-covered rural landscape, uncovering a world where folklore horror and explosive action collide in a gripping supernatural thriller.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Y488C2KfdmQ?rel=0&wmode=transparent",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
@@ -2614,13 +2390,13 @@
       "title": "Eetha",
       "year": 2026,
       "director": "Laxman Utekar",
-      "runtime": null,
+      "runtime": 172,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/6/6/4/1/2/1366412-eetha-0-600-0-900-crop.jpg?v=9b88db618f",
       "genres": [
         "Drama"
       ],
       "tagline": null,
-      "synopsis": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
+      "synopsis": "The movie spans four decades and traces the extraordinary life, struggles, and triumphs of Vithabai Narayangaonkar, who rose from humble beginnings to become an icon of Maharashtra’s folk theatre. ",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/nCa4BGy3MJ8?rel=0&wmode=transparent",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
@@ -2659,7 +2435,7 @@
       "title": "Maatrubhumi: May War Rest in Peace",
       "year": 2026,
       "director": "Apoorva Lakhia",
-      "runtime": null,
+      "runtime": 152,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/5/2/8/1/6/1352816-maatrubhumi-0-600-0-900-crop.jpg?v=4d936867d4",
       "genres": [
         "Drama",
@@ -2667,7 +2443,7 @@
         "History"
       ],
       "tagline": null,
-      "synopsis": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on 15 June 2020 when 200 Indian soldiers bravely defended their territory against a force of 1200 Chinese Liberation Army soldiers",
+      "synopsis": "“The supreme art of war is to subdue the enemy without fighting.” Sun Tzu MAATRUBHUMI: MAY WAR REST IN PEACE is a story of extraordinary courage on the battlefield.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/fA8-gXDoAk8?rel=0&wmode=transparent",
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
@@ -2697,6 +2473,135 @@
           "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794821&bookingSource=aiagent",
           "tags": [
             "Original"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-great-arch",
+      "title": "The Great Arch",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795491478583_TheGreatArch.png",
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-01-10",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3724?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-01-23",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3731?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-weight",
+      "title": "The Weight",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795491288777_TheWeight.png",
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-07",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3740?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-13",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3743?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sundays",
+      "title": "Sundays",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795491252041_Sundays.png",
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-03-07",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3752?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-03-13",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3755?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
           ]
         }
       ]
@@ -2776,11 +2681,48 @@
       ]
     },
     {
+      "id": "train",
+      "title": "Train",
+      "year": 2026,
+      "director": "Mysskin",
+      "runtime": 147,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/9/7/4/8/5/1097485-train-3-0-600-0-900-crop.jpg?v=1101476bf7",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Action"
+      ],
+      "tagline": null,
+      "synopsis": "Follows a man who fights against armed personnel on a moving train in an attempt to rescue hostages.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/RpjvbsqyUUQ?rel=0&wmode=transparent",
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": "https://letterboxd.com/film/train-2026/",
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "BCC Cinemas Casuarina"
+      ],
+      "sessions": [
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-07",
+          "time": "20:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794788&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
       "id": "vrushakarma",
       "title": "Vrushakarma",
       "year": 2026,
       "director": "Karthik Varma Dandu",
-      "runtime": null,
+      "runtime": 174,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/7/9/7/7/2/1279772-vrushakarma-0-600-0-900-crop.jpg?v=be3bd9672c",
       "genres": [
         "Adventure",
@@ -2813,11 +2755,44 @@
       ]
     },
     {
+      "id": "primavera",
+      "title": "Primavera",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795492722052_PRIMAVERA.png",
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2026-12-20",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3719?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        }
+      ]
+    },
+    {
       "id": "kumarangk-sacred-women-s-business",
       "title": "KUMARANGK: Sacred Women's Business",
       "year": 2026,
       "director": "Tracey Rigney",
-      "runtime": null,
+      "runtime": 91,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/1/1/8/0/1/1611801-kumarangk-sacred-womens-business-0-600-0-900-crop.jpg?v=0d5dfb051e",
       "genres": [],
       "tagline": null,
