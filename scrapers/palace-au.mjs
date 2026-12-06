@@ -34,7 +34,7 @@ export async function scrape() {
         output.push(session({ city, cinema: physical?.cinema || cinema, suburb, rawTitle: m.title, ...dt,
           bookingUrl: `https://buy.palacecinemas.com.au/?cinema=${id}&session=${s.sessionId}`,
           poster: image ? (/^https?:/.test(image) ? image : `https://storage.googleapis.com/production-cms-storage-bucket/${encodeURIComponent(image)}`) : null,
-          year: Number(m.releaseDateUtc?.slice(0,4)) || null, runtime: Number(m.runTime) || null,
+          year: Number(m.releaseDateUtc?.slice(0,4)) || null, runtime: Number.parseInt(m.runTime, 10) || null,
           synopsis: m.synopsis?.trim() || null, trailerEmbed: video ? `https://www.youtube-nocookie.com/embed/${video[1]}` : null,
           tags: [s.isPlatinum && "Platinum", s.isSpecialEvent && "Special Event", s.displayAttributeText].filter(Boolean)
         }));

@@ -1,4 +1,6 @@
-import { HEADERS, melbToday } from "../lib/utils.mjs";
+import { HEADERS, melbToday, mapLimit } from "../lib/utils.mjs";
+
+import { page } from "../lib/cinema-listings.mjs";
 
 export async function scrape() {
   const res = await fetch("https://www.astortheatre.net.au/?feed=astor-calendar", {
@@ -52,11 +54,22 @@ export async function scrape() {
         rawTitle: title,
         date,
         time,
-        bookingUrl: "https://www.astortheatre.net.au/sessions",
+        bookingUrl: getField("URL") || "https://www.astortheatre.net.au/sessions",
         tags: isDouble ? ["Double Feature"] : [],
       });
     }
   }
 
-  return sessions;
+  const urls = [...new Set(sessions.map(s => s.bookingUrl))];
+  const listings = await mapLimit(urls, 3, async url => {
+    const $ = await page(url);
+    return new Map($(".film_meta").toArray().map(el => {
+      const info = $(el).find(".dark_film_data").text();
+      const year = Number(info.match(/\b(?:19|20)\d{2}\b/)?.[0]) || null;
+      const director = info.match(/\bdir\.\s*([^,)]+)/i)?.[1]?.trim() || null;
+      return [$(el).find(".movietitle").text().trim().toLowerCase(), { year, director }];
+    }));
+  });
+  const byUrl = new Map(urls.map((url, i) => [url, listings[i]]));
+  return sessions.map(s => ({ ...s, ...byUrl.get(s.bookingUrl).get(s.rawTitle.toLowerCase()) }));
 }

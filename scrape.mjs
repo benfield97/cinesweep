@@ -88,11 +88,21 @@ export function buildCityFilms(citySessions) {
   const filmMap = new Map();
   const seenSessions = new Set();
 
+  // Two feeds can advertise the same screening with different release dates.
+  // A venue's credited director and production year identify that particular show.
+  const creditedShows = new Map();
+  function showKey(row, title) {
+    return JSON.stringify([filmKey(title), row.cinema, row.date, row.time]);
+  }
+  for (const row of citySessions) {
+    if (row.director && row.year) creditedShows.set(showKey(row, cleanFilmTitle(row.rawTitle).title), row);
+  }
   for (const s of citySessions) {
     const cleaned = cleanFilmTitle(s.rawTitle);
     if (!cleaned.title) continue;
 
-    const year = s.year || cleaned.year || null;
+    const credit = creditedShows.get(showKey(s, cleaned.title));
+    const year = credit?.year || s.year || cleaned.year || null;
     const sessionTags = [...new Set([...cleaned.tags, ...(s.tags || [])])];
     const repertory = !year && isRepertoryScreening({ cinemas: [s.cinema], tags: sessionTags });
     const key = filmKey(cleaned.title, year) + (repertory ? "::rep" : "");

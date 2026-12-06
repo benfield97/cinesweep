@@ -74,8 +74,8 @@ test("alternate titles use the same year-aware selection", async () => {
   }
 });
 
-test("v4 keys distinguish years, repertory screenings and identifying context", () => {
-  assert.equal(CACHE_VERSION, 4);
+test("current keys distinguish years, repertory screenings and identifying context", () => {
+  assert.equal(CACHE_VERSION, 5);
   const key = changes => buildCacheKey({ ...listing, ...changes });
   assert.notEqual(key({ year: 1967 }), key({ year: 2026 }));
   assert.notEqual(key({}), key({ cinemas: ["ACMI"] }));
@@ -128,4 +128,19 @@ test("a first-run feature does not pick a same-title short on recency alone", as
   const short = { title: "Bad Apples", slug: "bad-apples-2026", year: 2026, runtime: 6 };
   assert.equal(await lookup({ title: feature.title }, [short, feature]), feature);
   assert.equal(await lookup({ title: short.title, year: 2026, runtime: 6 }, [short, feature]), short);
+});
+
+test("a current namesake cannot identify a title-only first-run listing", async () => {
+  const classic = { title: "Bound", slug: "bound", year: 1996 };
+  const modern = { title: "Bound", slug: "bound-2026", year: 2026 };
+  assert.equal(await lookup({ title: "Bound" }, [classic, modern]), null);
+  assert.equal(await lookup({ title: "Bound", year: 1996 }, [classic, modern]), classic);
+});
+
+test("two feeds for the same screening use the venue's credited production year", () => {
+  const session = { rawTitle: "Marie Antoinette", cinema: "Astor", date: "2026-12-07", time: "19:00" };
+  const films = buildCityFilms([{ ...session, year: 2026 }, { ...session, year: 2006, director: "Sofia Coppola" }]);
+  assert.equal(films.length, 1);
+  assert.equal(films[0].year, 2006);
+  assert.equal(films[0].sessions.length, 1);
 });
