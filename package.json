@@ -1,0 +1,24 @@
+{
+  "name": "cinesweep",
+  "version": "1.0.0",
+  "description": "Find independent and arthouse cinema screenings in Melbourne with Letterboxd ratings.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "scrape": "node scrape.mjs",
+    "start": "node server.mjs",
+    "deploy": "npx wrangler deploy",
+    "preview": "wrangler dev",
+    "stats": "node scripts/stats.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.0"
+  }
+}

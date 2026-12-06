@@ -1,0 +1,24 @@
+{
+  "name": "melbfilmscreenings",
+  "compatibility_date": "2026-12-06",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "routes": [
+    {
+      "pattern": "melbfilmscreenings.beninthefield.com",
+      "custom_domain": true
+    }
+  ],
+  "main": "worker.mjs",
+  "analytics_engine_datasets": [
+    {
+      "binding": "EVENTS",
+      "dataset": "cinesweep_events"
+    }
+  ]
+}

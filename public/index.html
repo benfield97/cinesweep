@@ -1,0 +1,1459 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CineSweep | Melbourne cinema screenings</title>
+  <meta name="description" content="Find independent and arthouse screenings in Melbourne. Compare Letterboxd ratings, choose a session and book with the cinema." />
+  <meta property="og:title" content="CineSweep | Melbourne cinema screenings" />
+  <meta property="og:description" content="Explore Melbourne's independent cinemas by film, date and Letterboxd rating." />
+  <meta property="og:url" content="https://melbfilmscreenings.beninthefield.com/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="CineSweep | Melbourne cinema screenings" />
+  <meta name="twitter:description" content="Explore Melbourne's independent cinemas by film, date and Letterboxd rating." />
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b5d9033f8f854c1d84e7696b24628427"}'></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --paper: #f5f5f2;
+      --ink: #0a0a0a;
+      --ink-2: #575752;
+      --ink-3: #8a8a84;
+      --rule: #0a0a0a;
+      --rule-soft: #e5e5e0;
+      --cobalt: #0033ff;
+      --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+      /* Matthew Blode ui-animation curves */
+      --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+      --ease-expo: cubic-bezier(0.19, 1, 0.22, 1);
+      --ease-press: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    * { box-sizing: border-box; }
+    button, a {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 14px;
+      line-height: 1.4;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.sheet-open {
+      position: fixed;
+      left: 0;
+      right: 0;
+      width: 100%;
+      overflow: hidden;
+      overscroll-behavior: none;
+    }
+
+    /* Masthead */
+    .masthead {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--bg);
+      border-bottom: 3px solid var(--rule);
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      padding: 20px 28px 14px;
+      border-bottom: 1px solid var(--rule-soft);
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+
+    .brand-meta {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-2);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Filter rail: clean vertical stack with breathing room */
+    .rail {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 18px 28px 20px;
+    }
+
+    .rail-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+    }
+
+    .sort-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sort-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-2);
+    }
+
+    .seg {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+    }
+
+    .seg button {
+      border: 0;
+      border-right: 1px solid var(--rule);
+      background: var(--bg);
+      color: var(--ink);
+      padding: 6px 11px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      transition: background-color 140ms var(--ease-enter), color 140ms var(--ease-enter), transform 120ms var(--ease-press);
+    }
+
+    .seg button:last-child { border-right: 0; }
+    .seg button:active { transform: scale(0.96); transition-duration: 0ms; }
+    .seg button.active {
+      background: var(--cobalt);
+      color: #fff;
+    }
+
+    .cinema-toggle {
+      border: 1px solid var(--rule);
+      background: var(--bg);
+      color: var(--ink);
+      padding: 6px 11px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      transition: background-color 140ms var(--ease-enter), color 140ms var(--ease-enter), transform 120ms var(--ease-press);
+    }
+
+    .cinema-toggle:active { transform: scale(0.96); transition-duration: 0ms; }
+    .cinema-toggle.has-filter {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    /* Architectural Date Jump Strip */
+    .date-strip {
+      display: flex;
+      overflow-x: auto;
+      border-top: 1px solid var(--rule-soft);
+      scrollbar-width: none;
+    }
+    .date-strip::-webkit-scrollbar { display: none; }
+
+    .date-btn {
+      flex: 0 0 auto;
+      border: 0;
+      border-right: 1px solid var(--rule-soft);
+      background: var(--bg);
+      color: var(--ink);
+      padding: 7px 13px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      transition: background-color 120ms var(--ease-enter), color 120ms var(--ease-enter), transform 110ms var(--ease-press);
+    }
+
+    .date-btn .d-num {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .date-btn .d-wk {
+      font-size: 10px;
+      color: var(--ink-3);
+    }
+
+    .date-btn:active { transform: scale(0.96); transition-duration: 0ms; }
+    .date-btn.active {
+      background: var(--ink);
+      color: #fff;
+    }
+    .date-btn.active .d-wk { color: #9eb2ff; }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid var(--rule);
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .search-box input {
+      width: 100%;
+      border: 0;
+      background: transparent;
+      padding: 7px 2px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink);
+      outline: none;
+    }
+
+    .search-box input::placeholder { color: var(--ink-3); }
+
+    /* Custom Cinema Multi-Select Drawer (smooth grid reveal, asymmetric open/close) */
+    .cinema-drawer {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      border-top: 0 solid var(--rule);
+      background: var(--paper);
+      transition: grid-template-rows 160ms var(--ease-enter), opacity 140ms var(--ease-enter);
+    }
+
+    .cinema-drawer.open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      border-top: 1px solid var(--rule);
+      transition: grid-template-rows 240ms var(--ease-enter), opacity 200ms var(--ease-enter);
+    }
+
+    .cinema-drawer-inner {
+      overflow: hidden;
+      padding: 0 24px;
+      transition: padding 220ms var(--ease-enter);
+    }
+
+    .cinema-drawer.open .cinema-drawer-inner {
+      padding: 14px 24px 16px;
+    }
+
+    .cinema-drawer-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      color: var(--ink-2);
+    }
+
+    .cinema-drawer-head button {
+      border: 0;
+      background: none;
+      font: inherit;
+      color: var(--cobalt);
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    .cinema-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .cin-btn {
+      border: 1px solid var(--rule);
+      background: var(--bg);
+      color: var(--ink);
+      padding: 5px 9px;
+      font-family: var(--font-body);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 120ms var(--ease-enter), color 120ms var(--ease-enter), border-color 120ms var(--ease-enter), transform 110ms var(--ease-press);
+    }
+
+    .cin-btn:active { transform: scale(0.96); transition-duration: 0ms; }
+
+    .cin-btn span {
+      color: var(--ink-3);
+      font-size: 11px;
+      margin-left: 4px;
+    }
+
+    .cin-btn.selected {
+      background: var(--cobalt);
+      border-color: var(--cobalt);
+      color: #fff;
+    }
+
+    .cin-btn.selected span { color: #c7d4ff; }
+
+    /* ============================================================
+       DIRECTION B: GIANT DAY-COLUMN WALL
+    ============================================================ */
+    .day-row {
+      display: grid;
+      grid-template-columns: 142px 1fr;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .day-col {
+      padding: 28px 22px;
+      border-right: 1px solid var(--rule);
+    }
+
+    .day-sticky {
+      position: sticky;
+      top: 148px;
+    }
+
+    .day-num {
+      font-family: var(--font-display);
+      font-size: 56px;
+      font-weight: 700;
+      line-height: 0.86;
+      letter-spacing: -0.05em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .day-label {
+      margin-top: 10px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--cobalt);
+    }
+
+    .day-count {
+      margin-top: 4px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-2);
+    }
+
+    .poster-grid {
+      padding: 28px 28px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(172px, 1fr));
+      gap: 34px 24px;
+      align-content: start;
+    }
+
+    .film-entry {
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      border: 0;
+      padding: 0;
+      background: none;
+      color: inherit;
+      font: inherit;
+      transition: transform 140ms var(--ease-enter);
+    }
+
+    .film-entry:active {
+      transform: scale(0.975);
+      transition-duration: 0ms;
+    }
+
+    .film-entry:focus-visible {
+      outline: 2px solid var(--cobalt);
+      outline-offset: 4px;
+    }
+
+    .poster-box {
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      background: var(--paper);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .poster-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 160ms var(--ease-expo);
+    }
+
+    /* Directional view swap animation (only triggered on user tab switch) */
+    @keyframes slideFromRight {
+      from { opacity: 0; transform: translateX(10px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes slideFromLeft {
+      from { opacity: 0; transform: translateX(-10px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    .wall-anim-right { animation: slideFromRight 200ms var(--ease-enter) both; }
+    .wall-anim-left { animation: slideFromLeft 200ms var(--ease-enter) both; }
+
+    .poster-fallback {
+      width: 100%;
+      height: 100%;
+      background: var(--paper);
+      border: 1px solid var(--rule-soft);
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .pf-year {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--cobalt);
+      font-weight: 600;
+    }
+
+    .pf-title {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+    }
+
+    .pf-cin {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-2);
+      text-transform: uppercase;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .entry-title {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: -0.015em;
+    }
+
+    .entry-year {
+      font-weight: 500;
+      color: var(--ink-3);
+      font-size: 12px;
+      margin-left: 3px;
+    }
+
+    .entry-score {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--cobalt);
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .lb-dots {
+      display: inline-block;
+      width: 15px;
+      height: 5px;
+      flex-shrink: 0;
+      opacity: 0.9;
+    }
+
+    .entry-score.none { color: var(--ink-3); font-weight: 400; }
+
+    .entry-sub {
+      margin-top: 4px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-2);
+      line-height: 1.35;
+    }
+
+    .entry-tags {
+      margin-top: 5px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .entry-tag {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+      border: 1px solid var(--rule);
+      padding: 1px 4px;
+      line-height: 1.3;
+    }
+
+    .empty-state {
+      padding: 64px 24px;
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: 16px;
+      color: var(--ink-2);
+    }
+
+    .empty-state button {
+      margin-top: 12px;
+      border: 1px solid var(--rule);
+      background: var(--bg);
+      padding: 7px 14px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    /* ============================================================
+       FILM DETAIL SHEET (Paired backdrop + iOS-like drawer curve, asymmetric open/close)
+    ============================================================ */
+    .sheet-backdrop {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      z-index: 40;
+      background: rgba(10, 10, 10, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      overscroll-behavior: contain;
+      touch-action: none;
+      transition: opacity 190ms var(--ease-drawer);
+    }
+
+    .sheet-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+      transition: opacity 300ms var(--ease-drawer);
+    }
+
+    .sheet {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: min(520px, 100vw);
+      height: 100vh;
+      height: 100dvh;
+      background: var(--bg);
+      border-right: 2px solid var(--rule);
+      z-index: 50;
+      transform: translateX(-100%);
+      transition: transform 190ms var(--ease-drawer);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+
+    .sheet.open {
+      transform: translateX(0);
+      transition: transform 300ms var(--ease-drawer);
+    }
+
+    .sheet-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: calc(14px + env(safe-area-inset-top, 0px)) 20px 14px;
+      border-bottom: 1px solid var(--rule);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+
+    .sheet-close {
+      border: 1px solid var(--rule);
+      background: var(--bg);
+      color: var(--ink);
+      padding: 4px 10px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .sheet-close:hover { background: var(--ink); color: #fff; }
+
+    .sheet-body {
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+      padding: 20px 20px calc(28px + env(safe-area-inset-bottom, 0px));
+      flex: 1;
+      min-height: 0;
+    }
+
+    .sheet-hero {
+      display: grid;
+      grid-template-columns: 116px 1fr;
+      gap: 18px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .sheet-hero img {
+      width: 116px;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      display: block;
+      background: var(--paper);
+    }
+
+    .sheet-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+    }
+
+    .sheet-meta {
+      margin-top: 6px;
+      font-size: 13px;
+      color: var(--ink-2);
+    }
+
+    .sheet-lb {
+      margin-top: 12px;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--cobalt);
+    }
+
+    .sheet-lb strong {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sheet-lb span {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-decoration: underline;
+    }
+
+    .sheet-about {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .sheet-tagline {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .sheet-synopsis {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--ink-2);
+    }
+
+    .trailer-frame {
+      margin-top: 14px;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 1px solid var(--rule);
+      background: #000;
+      display: block;
+    }
+
+    .sheet-sessions {
+      margin-top: 16px;
+    }
+
+    .sheet-day {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--rule-soft);
+    }
+
+    .sheet-day:last-child { border-bottom: 0; }
+
+    .sheet-day-title {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--cobalt);
+      margin-bottom: 8px;
+    }
+
+    .sheet-cin-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      padding: 5px 0;
+    }
+
+    .sheet-cin-name {
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    .sheet-cin-name small {
+      font-weight: 400;
+      color: var(--ink-3);
+      margin-left: 4px;
+    }
+
+    .sheet-times {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .time-btn {
+      display: inline-block;
+      border: 1px solid var(--rule);
+      padding: 3px 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      transition: background-color 120ms var(--ease-enter), color 120ms var(--ease-enter), border-color 120ms var(--ease-enter), transform 110ms var(--ease-press);
+    }
+
+    .time-btn:active { transform: scale(0.95); transition-duration: 0ms; }
+
+    /* Gate hover states to real pointer devices (no sticky hover on phone taps) */
+    @media (hover: hover) and (pointer: fine) {
+      .seg button:not(.active):hover { background: var(--paper); }
+      .cinema-toggle:not(.has-filter):hover { background: var(--paper); }
+      .date-btn:not(.active):hover { background: var(--paper); }
+      .film-entry:hover .poster-box img { transform: scale(1.028); }
+      .sheet-close:hover { background: var(--ink); color: #fff; }
+      .time-btn:hover { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
+    }
+
+    @media (max-width: 720px) {
+      .masthead { position: static; }
+      .masthead-top { padding: 18px 16px 14px; }
+      .brand h1 { font-size: 19px; }
+      .rail { padding: 16px 16px 18px; gap: 16px; }
+      .rail-row { gap: 12px; }
+      #eraSeg { width: 100%; display: grid; grid-template-columns: repeat(4, 1fr); }
+      #eraSeg button { padding: 8px 4px; font-size: 11px; text-align: center; }
+      .search-box { max-width: none; }
+      /* On mobile: full-width posters + thin sticky top day bar that swaps organically on scroll */
+      .day-row {
+        grid-template-columns: 1fr;
+        border-bottom: 0;
+      }
+      .day-col {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: var(--bg);
+        border-right: 0;
+        border-bottom: 1px solid var(--rule);
+        padding: 10px 16px;
+      }
+      .day-sticky {
+        position: static;
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .day-sticky-left {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 8px;
+      }
+      .day-num { font-size: 20px; line-height: 1; }
+      .day-label { font-size: 11px; margin-top: 0; }
+      .day-count { font-size: 11px; margin-top: 0; }
+      .poster-grid {
+        padding: 18px 16px 36px;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 26px 16px;
+      }
+      .cinema-drawer-inner { padding: 0 14px; }
+      .cinema-drawer.open .cinema-drawer-inner { padding: 12px 14px; }
+      .sheet {
+        width: 100vw;
+        height: 100dvh;
+        border-right: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sheet, .film-entry, .poster-box img, .wall-anim-left, .wall-anim-right {
+        transition-property: opacity, color, background-color, border-color;
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-top">
+      <div class="brand">
+        <h1>CineSweep</h1>
+        <span class="brand-meta">Melbourne screenings</span>
+        <span class="brand-meta" id="brandMeta">Loading...</span>
+      </div>
+    </div>
+
+    <div class="rail">
+      <div class="rail-row">
+        <div class="seg" id="eraSeg" role="group" aria-label="Era">
+          <button data-era="all" class="active">All</button>
+          <button data-era="classic">Older &lt; 2020</button>
+          <button data-era="pre2000">Pre-2000</button>
+          <button data-era="new">New 2025+</button>
+        </div>
+
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="Search title, director, genre..." />
+        </div>
+      </div>
+
+      <div class="rail-row">
+        <div class="sort-group">
+          <span class="sort-label">Sort by</span>
+          <div class="seg" id="sortSeg" role="group" aria-label="Sort by">
+            <button data-sort="rating" class="active">Rating</button>
+            <button data-sort="time">Time</button>
+          </div>
+        </div>
+
+        <button class="cinema-toggle" id="cinemaToggle">Cinemas (All 17)</button>
+      </div>
+    </div>
+
+    <div class="date-strip" id="dateStrip" role="group" aria-label="Filter by date"></div>
+
+    <div class="cinema-drawer" id="cinemaDrawer">
+      <div class="cinema-drawer-inner">
+        <div class="cinema-drawer-head">
+          <span>Select cinemas to include</span>
+          <button id="clearCinemas">Show all</button>
+        </div>
+        <div class="cinema-grid" id="cinemaGrid"></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="wall"></main>
+
+  <div class="sheet-backdrop" id="sheetBackdrop"></div>
+  <aside class="sheet" id="sheet" aria-hidden="true">
+    <div class="sheet-bar">
+      <span id="sheetKicker">Film details</span>
+      <button class="sheet-close" id="sheetClose">Close</button>
+    </div>
+    <div class="sheet-body" id="sheetBody"></div>
+  </aside>
+
+  <script>
+    const state = {
+      data: null,
+      era: "all",
+      sort: "rating",
+      date: "all",
+      cinemas: new Set(),
+      search: "",
+    };
+
+    function trackEvent(event, props = {}) {
+      try {
+        const body = JSON.stringify({ event, ...props });
+        try {
+          if (navigator.sendBeacon?.("/api/event", body)) return;
+        } catch {
+          // A browser may block beacons but allow ordinary requests.
+        }
+        fetch("/api/event", { method: "POST", body, keepalive: true }).catch(() => {});
+      } catch {
+        // Tracking is optional.
+      }
+    }
+
+    function trackFilter(filterType, filterValue) {
+      trackEvent("filter_change", { filterType, filterValue });
+    }
+
+    function trackPageView() {
+      let referrer = "";
+      try {
+        const url = new URL(document.referrer);
+        referrer = url.origin + url.pathname;
+      } catch {
+        // Direct visit.
+      }
+      const extra = innerWidth < 720 ? "narrow" : innerWidth < 1200 ? "medium" : "wide";
+      trackEvent("page_view", { referrer, extra });
+    }
+
+    function melbCutoff() {
+      const parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Australia/Melbourne",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+      }).formatToParts(new Date(Date.now() - 15 * 60000));
+      const get = (t) => parts.find((p) => p.type === t)?.value || "";
+      const h = get("hour") === "24" ? "00" : get("hour");
+      return {
+        date: `${get("year")}-${get("month")}-${get("day")}`,
+        time: `${h}:${get("minute")}`,
+      };
+    }
+
+    function isUpcomingSession(s, cutoff) {
+      if (s.date > cutoff.date) return true;
+      if (s.date < cutoff.date) return false;
+      return s.time >= cutoff.time;
+    }
+
+    const $ = (id) => document.getElementById(id);
+
+    function esc(s) {
+      return String(s ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function fmtTime(hhmm) {
+      const [h, m] = hhmm.split(":").map(Number);
+      const s = h >= 12 ? "pm" : "am";
+      return `${h % 12 || 12}:${String(m).padStart(2, "0")}${s}`;
+    }
+
+    function fmtCount(n) {
+      if (!n) return "";
+      if (n >= 1000000) return `${(n / 1000000).toFixed(1)}m`;
+      if (n >= 1000) return `${Math.round(n / 1000)}k`;
+      return String(n);
+    }
+
+    function dayParts(iso, today) {
+      const [y, m, d] = iso.split("-").map(Number);
+      const dt = new Date(Date.UTC(y, m - 1, d));
+      const [ty, tm, td] = today.split("-").map(Number);
+      const diff = Math.round((dt - new Date(Date.UTC(ty, tm - 1, td))) / 86400000);
+      const wk = dt.toLocaleDateString("en-AU", { weekday: "short", timeZone: "UTC" });
+      const mon = dt.toLocaleDateString("en-AU", { month: "short", timeZone: "UTC" });
+      return {
+        num: String(d).padStart(2, "0"),
+        label: diff === 0 ? `Today / ${wk}` : diff === 1 ? `Tmrw / ${wk}` : `${wk} ${mon}`,
+        full: diff === 0 ? `Today, ${wk} ${d} ${mon}` : diff === 1 ? `Tomorrow, ${wk} ${d} ${mon}` : `${wk} ${d} ${mon}`,
+      };
+    }
+
+    function filterFilms() {
+      const { data, era, date, cinemas, search } = state;
+      const cutoff = melbCutoff();
+      const q = search.trim().toLowerCase();
+      const out = [];
+
+      for (const f of data.films) {
+        if (era === "classic" && (!f.year || f.year >= 2020)) continue;
+        if (era === "pre2000" && (!f.year || f.year >= 2000)) continue;
+        if (era === "new" && (!f.year || f.year < 2025)) continue;
+
+        const sess = f.sessions.filter((s) => {
+          if (!isUpcomingSession(s, cutoff)) return false;
+          if (date !== "all" && s.date !== date) return false;
+          if (cinemas.size && !cinemas.has(s.cinema)) return false;
+          return true;
+        });
+        if (!sess.length) continue;
+
+        if (q) {
+          const hay = [
+            f.title,
+            f.director || "",
+            f.year || "",
+            ...(f.genres || []),
+            f.tagline || "",
+            f.synopsis || "",
+            ...f.tags,
+            ...sess.map((s) => `${s.cinema} ${s.suburb}`),
+          ]
+            .join(" ")
+            .toLowerCase();
+          const words = q.split(/\s+/).filter(Boolean);
+          if (!words.every((w) => hay.includes(w))) continue;
+        }
+
+        out.push({ film: f, sessions: sess });
+      }
+      return out;
+    }
+
+    function renderCard(f, daySessions) {
+      const primary = daySessions[0];
+      const uniqueCins = [...new Set(daySessions.map((s) => s.cinema))];
+      const timesText = daySessions
+        .slice(0, 2)
+        .map((s) => fmtTime(s.time))
+        .join(", ") + (daySessions.length > 2 ? ` +${daySessions.length - 2}` : "");
+      const cinLine =
+        state.sort === "time"
+          ? `${timesText} · ${primary.cinema}${uniqueCins.length > 1 ? ` +${uniqueCins.length - 1}` : ""}`
+          : uniqueCins.length === 1
+          ? `${primary.cinema} · ${timesText}`
+          : `${primary.cinema} +${uniqueCins.length - 1} · ${fmtTime(primary.time)}`;
+
+      const fallbackHtml = `<div class="poster-fallback">
+             <span class="pf-year">${f.year || "MELB"}</span>
+             <span class="pf-title">${esc(f.title)}</span>
+             <span class="pf-cin">${esc(primary.cinema)}</span>
+           </div>`;
+
+      const posterHtml =
+        f.poster && f.poster.startsWith("http")
+          ? `<img src="${esc(f.poster)}" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" /><div class="poster-fallback" style="display:none"><span class="pf-year">${f.year || "MELB"}</span><span class="pf-title">${esc(f.title)}</span><span class="pf-cin">${esc(primary.cinema)}</span></div>`
+          : fallbackHtml;
+
+      const lbDotsSvg = `<svg class="lb-dots" viewBox="0 0 18 6" aria-hidden="true"><circle cx="3" cy="3" r="2.6" fill="#ff8000"/><circle cx="9" cy="3" r="2.6" fill="#00e054"/><circle cx="15" cy="3" r="2.6" fill="#40bcf4"/></svg>`;
+
+      const scoreHtml =
+        f.letterboxdRating !== null
+          ? `<span class="entry-score" title="Letterboxd rating">${lbDotsSvg}${f.letterboxdRating.toFixed(2)}</span>`
+          : `<span class="entry-score none">-</span>`;
+
+      const interestingTags = f.tags.filter((t) =>
+        ["35mm", "70mm", "16mm", "4K", "Double Feature", "Sun Classics", "Q&A", "Live Score", "Restoration"].includes(t)
+      );
+      const tagsHtml = interestingTags.length
+        ? `<div class="entry-tags">${interestingTags.slice(0, 2).map((t) => `<span class="entry-tag">${esc(t)}</span>`).join("")}</div>`
+        : "";
+
+      return `
+        <button class="film-entry" data-film-id="${esc(f.id)}">
+          <div class="poster-box">${posterHtml}</div>
+          <div class="entry-head">
+            <div class="entry-title">${esc(f.title)}${f.year ? `<span class="entry-year">${f.year}</span>` : ""}</div>
+            ${scoreHtml}
+          </div>
+          <div class="entry-sub">${esc(cinLine)}</div>
+          ${tagsHtml}
+        </button>
+      `;
+    }
+
+    function render() {
+      if (!state.data) return;
+      const items = filterFilms();
+      const wall = $("wall");
+
+      // Update cinema toggle button label
+      const cBtn = $("cinemaToggle");
+      if (state.cinemas.size === 0) {
+        cBtn.textContent = `Cinemas (All ${state.data.cinemas.length})`;
+        cBtn.classList.remove("has-filter");
+      } else if (state.cinemas.size === 1) {
+        cBtn.textContent = [...state.cinemas][0];
+        cBtn.classList.add("has-filter");
+      } else {
+        cBtn.textContent = `Cinemas (${state.cinemas.size})`;
+        cBtn.classList.add("has-filter");
+      }
+
+      if (!items.length) {
+        wall.innerHTML = `<div class="empty-state">No screenings match those filters.<br><button id="resetBtn">Reset filters</button></div>`;
+        $("resetBtn").addEventListener("click", () => {
+          state.era = "all";
+          state.date = "all";
+          state.sort = "rating";
+          state.cinemas.clear();
+          clearTimeout(searchTimer);
+          trackFilter("reset", "all");
+          state.search = "";
+          $("searchInput").value = "";
+          syncControls();
+          render();
+        });
+        return;
+      }
+
+      const sortList = (list) => {
+        return [...list].sort((a, b) => {
+          if (state.sort === "time") {
+            const ta = a.sessions[0].time;
+            const tb = b.sessions[0].time;
+            if (ta !== tb) return ta.localeCompare(tb);
+            return (b.film.letterboxdRating ?? -1) - (a.film.letterboxdRating ?? -1);
+          }
+          const ra = a.film.letterboxdRating ?? -1;
+          const rb = b.film.letterboxdRating ?? -1;
+          if (rb !== ra) return rb - ra;
+          return (b.film.letterboxdRatingsCount || 0) - (a.film.letterboxdRatingsCount || 0);
+        });
+      };
+
+      // Direction B: Giant Day-Column Wall
+      const byDate = new Map();
+      for (const { film, sessions } of items) {
+        const filmByDay = new Map();
+        for (const s of sessions) {
+          if (!filmByDay.has(s.date)) filmByDay.set(s.date, []);
+          filmByDay.get(s.date).push(s);
+        }
+        for (const [d, ds] of filmByDay.entries()) {
+          if (!byDate.has(d)) byDate.set(d, []);
+          byDate.get(d).push({ film, sessions: ds });
+        }
+      }
+
+      const sortedDates = [...byDate.keys()].sort();
+      wall.innerHTML = sortedDates
+        .map((d) => {
+          const list = sortList(byDate.get(d), d);
+          const p = dayParts(d, state.data.today);
+          return `
+            <section class="day-row">
+              <div class="day-col">
+                <div class="day-sticky">
+                  <div class="day-sticky-left">
+                    <div class="day-num">${p.num}</div>
+                    <div class="day-label">${p.label}</div>
+                  </div>
+                  <div class="day-count">${list.length} film${list.length === 1 ? "" : "s"}</div>
+                </div>
+              </div>
+              <div class="poster-grid">
+                ${list.map(({ film, sessions }) => renderCard(film, sessions)).join("")}
+              </div>
+            </section>
+          `;
+        })
+        .join("");
+    }
+
+    let savedScrollY = 0;
+
+    function lockBodyScroll() {
+      if (document.body.classList.contains("sheet-open")) return;
+      savedScrollY = window.scrollY || window.pageYOffset || 0;
+      document.body.style.top = `-${savedScrollY}px`;
+      document.body.classList.add("sheet-open");
+    }
+
+    function unlockBodyScroll() {
+      if (!document.body.classList.contains("sheet-open")) return;
+      document.body.classList.remove("sheet-open");
+      document.body.style.top = "";
+      window.scrollTo(0, savedScrollY);
+    }
+
+    function openSheet(filmId) {
+      const f = state.data.films.find((x) => x.id === filmId);
+      if (!f) return;
+
+      const cutoff = melbCutoff();
+      const sess = f.sessions.filter((s) => {
+        if (!isUpcomingSession(s, cutoff)) return false;
+        if (state.cinemas.size && !state.cinemas.has(s.cinema)) return false;
+        return true;
+      });
+
+      // Group sessions by date -> cinema
+      const byDay = new Map();
+      for (const s of sess) {
+        if (!byDay.has(s.date)) byDay.set(s.date, new Map());
+        const cmap = byDay.get(s.date);
+        if (!cmap.has(s.cinema)) cmap.set(s.cinema, { suburb: s.suburb, list: [] });
+        cmap.get(s.cinema).list.push(s);
+      }
+
+      const metaParts = [];
+      if (f.year) metaParts.push(f.year);
+      if (f.director) metaParts.push(f.director);
+      if (f.runtime) metaParts.push(`${f.runtime} min`);
+
+      const posterHtml = f.poster
+        ? `<img src="${esc(f.poster)}" alt="" />`
+        : `<div class="poster-fallback" style="width:116px;aspect-ratio:2/3"><span class="pf-year">${f.year || ""}</span><span class="pf-title" style="font-size:14px">${esc(f.title)}</span><span></span></div>`;
+
+      const lbHtml =
+        f.letterboxdRating !== null
+          ? `<a class="sheet-lb" href="${esc(f.letterboxdUrl)}" target="_blank" rel="noopener">
+               <strong>${f.letterboxdRating.toFixed(2)}</strong>
+               <span>Letterboxd${f.letterboxdRatingsCount ? ` (${fmtCount(f.letterboxdRatingsCount)})` : ""}</span>
+             </a>`
+          : f.letterboxdUrl
+          ? `<a class="sheet-lb" href="${esc(f.letterboxdUrl)}" target="_blank" rel="noopener"><span>View on Letterboxd</span></a>`
+          : "";
+
+      const sessionsHtml = [...byDay.entries()]
+        .sort(([a], [b]) => a.localeCompare(b))
+        .map(([d, cmap]) => {
+          const p = dayParts(d, state.data.today);
+          const rows = [...cmap.entries()]
+            .map(
+              ([cin, { suburb, list }]) => `
+              <div class="sheet-cin-row">
+                <div class="sheet-cin-name">${esc(cin)}<small>${esc(suburb)}</small></div>
+                <div class="sheet-times">
+                  ${list.map((s) => `<a class="time-btn" data-cinema="${esc(cin)}" data-date="${esc(d)}" data-time="${esc(s.time)}" href="${esc(s.bookingUrl)}" target="_blank" rel="noopener">${fmtTime(s.time)}</a>`).join("")}
+                </div>
+              </div>`
+            )
+            .join("");
+          return `<div class="sheet-day"><div class="sheet-day-title">${p.full}</div>${rows}</div>`;
+        })
+        .join("");
+
+      const aboutHtml =
+        f.tagline || f.synopsis || f.trailerEmbed
+          ? `<div class="sheet-about">
+               ${f.tagline ? `<div class="sheet-tagline">${esc(f.tagline)}</div>` : ""}
+               ${f.synopsis ? `<p class="sheet-synopsis">${esc(f.synopsis)}</p>` : ""}
+               ${f.trailerEmbed ? `<div id="trailerSlot"><iframe class="trailer-frame" src="${esc(f.trailerEmbed)}" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>` : ""}
+             </div>`
+          : "";
+
+      $("sheetKicker").textContent = `${sess.length} screening${sess.length === 1 ? "" : "s"} in Melbourne`;
+      $("sheetBody").innerHTML = `
+        <div class="sheet-hero">
+          ${posterHtml}
+          <div>
+            <h2 class="sheet-title">${esc(f.title)}</h2>
+            <div class="sheet-meta">${esc(metaParts.join(" · "))}</div>
+            ${f.genres?.length ? `<div class="sheet-meta">${esc(f.genres.slice(0, 4).join(", "))}</div>` : ""}
+            ${lbHtml}
+          </div>
+        </div>
+        ${aboutHtml}
+        <div class="sheet-sessions">${sessionsHtml}</div>
+      `;
+
+      const filmProps = { film: f.title, rating: f.letterboxdRating };
+      trackEvent("film_open", filmProps);
+      function trackLink(e) {
+        if (e.type === "auxclick" && e.button !== 1) return;
+        const link = e.target.closest("a");
+        if (link?.matches(".sheet-lb")) trackEvent("letterboxd_click", filmProps);
+        if (link?.matches(".time-btn")) trackEvent("booking_click", { film: f.title, ...link.dataset });
+      }
+      $("sheetBody").onclick = trackLink;
+      $("sheetBody").onauxclick = trackLink;
+      $("sheetBody").scrollTop = 0;
+      lockBodyScroll();
+      $("sheetBackdrop").classList.add("open");
+      $("sheet").classList.add("open");
+      $("sheet").setAttribute("aria-hidden", "false");
+    }
+
+    function closeSheet() {
+      $("sheetBackdrop").classList.remove("open");
+      $("sheet").classList.remove("open");
+      $("sheet").setAttribute("aria-hidden", "true");
+      unlockBodyScroll();
+      // Stop trailer playback after sheet finishes closing
+      setTimeout(() => {
+        if (!$("sheet").classList.contains("open")) {
+          const slot = $("trailerSlot");
+          if (slot) slot.innerHTML = "";
+        }
+      }, 210);
+    }
+
+    function syncControls() {
+      for (const b of $("eraSeg").querySelectorAll("button")) {
+        b.classList.toggle("active", b.dataset.era === state.era);
+      }
+      for (const b of $("sortSeg").querySelectorAll("button")) {
+        b.classList.toggle("active", b.dataset.sort === state.sort);
+      }
+      for (const b of $("dateStrip").querySelectorAll("button")) {
+        b.classList.toggle("active", b.dataset.date === state.date);
+      }
+      for (const b of $("cinemaGrid").querySelectorAll("button")) {
+        b.classList.toggle("selected", state.cinemas.has(b.dataset.cinema));
+      }
+    }
+
+    // Event wiring
+    $("eraSeg").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-era]");
+      if (!btn) return;
+      if (state.era === btn.dataset.era) return;
+      state.era = btn.dataset.era;
+      trackFilter("era", state.era);
+      syncControls();
+      render();
+    });
+
+    $("sortSeg").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-sort]");
+      if (!btn) return;
+      if (state.sort === btn.dataset.sort) return;
+      state.sort = btn.dataset.sort;
+      trackFilter("sort", state.sort);
+      syncControls();
+      render();
+    });
+
+    $("dateStrip").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-date]");
+      if (!btn) return;
+      if (state.date === btn.dataset.date) return;
+      state.date = btn.dataset.date;
+      trackFilter("date", state.date);
+      syncControls();
+      render();
+    });
+
+    $("cinemaToggle").addEventListener("click", () => {
+      $("cinemaDrawer").classList.toggle("open");
+    });
+
+    $("clearCinemas").addEventListener("click", () => {
+      if (!state.cinemas.size) return;
+      state.cinemas.clear();
+      trackFilter("cinema", "all");
+      syncControls();
+      render();
+    });
+
+    $("cinemaGrid").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-cinema]");
+      if (!btn) return;
+      const name = btn.dataset.cinema;
+      if (state.cinemas.has(name)) state.cinemas.delete(name);
+      else state.cinemas.add(name);
+      trackFilter("cinema", [...state.cinemas].sort().join(", ") || "all");
+      syncControls();
+      render();
+    });
+
+    // Melbourne is the only listing city. City selectors can use name="city".
+    document.addEventListener("change", (e) => {
+      if (e.target.matches('select[name="city"]')) trackFilter("city", e.target.value);
+    });
+
+    let searchTimer;
+    $("searchInput").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => trackFilter("search", state.search.trim() ? "applied" : "cleared"), 400);
+      render();
+    });
+
+    $("wall").addEventListener("click", (e) => {
+      const card = e.target.closest("[data-film-id]");
+      if (!card) return;
+      openSheet(card.dataset.filmId);
+    });
+
+    $("sheetClose").addEventListener("click", closeSheet);
+    $("sheetBackdrop").addEventListener("click", closeSheet);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeSheet();
+    });
+
+    // Boot
+    trackPageView();
+    fetch("/data.json")
+      .then((r) => r.json())
+      .then((data) => {
+        state.data = data;
+        const cutoff = melbCutoff();
+        const upcomingSessions = data.films.flatMap((f) =>
+          f.sessions.filter((s) => isUpcomingSession(s, cutoff))
+        );
+        const upcomingFilmsCount = data.films.filter((f) =>
+          f.sessions.some((s) => isUpcomingSession(s, cutoff))
+        ).length;
+        $("brandMeta").textContent = `${upcomingFilmsCount} films · ${data.cinemas.length} cinemas · ${upcomingSessions.length.toLocaleString()} upcoming sessions`;
+        $("cinemaGrid").innerHTML = data.cinemas
+          .map(
+            (c) =>
+              `<button class="cin-btn" data-cinema="${esc(c.name)}">${esc(c.name)}<span>${esc(c.suburb)}</span></button>`
+          )
+          .join("");
+        const allDates = [...new Set(upcomingSessions.map((s) => s.date))].sort();
+        $("dateStrip").innerHTML =
+          `<button class="date-btn active" data-date="all">All Days</button>` +
+          allDates
+            .map((d) => {
+              const p = dayParts(d, data.today);
+              return `<button class="date-btn" data-date="${d}"><span class="d-num">${p.num}</span><span class="d-wk">${p.label}</span></button>`;
+            })
+            .join("");
+        render();
+      })
+      .catch(() => {
+        $("brandMeta").textContent = "Failed to load data.json";
+      });
+  </script>
+</body>
+</html>
