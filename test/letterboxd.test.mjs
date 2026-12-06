@@ -126,7 +126,8 @@ test("city sessions keep an unmatched first-run listing separate from a verified
 test("a first-run feature does not pick a same-title short on recency alone", async () => {
   const feature = { title: "Bad Apples", slug: "bad-apples-2025", year: 2025, runtime: 100 };
   const short = { title: "Bad Apples", slug: "bad-apples-2026", year: 2026, runtime: 6 };
-  assert.equal(await lookup({ title: feature.title }, [short, feature]), feature);
+  assert.equal(await lookup({ title: feature.title }, [short, feature]), null);
+  assert.equal(await lookup({ title: feature.title, runtime: 100 }, [short, feature]), feature);
   assert.equal(await lookup({ title: short.title, year: 2026, runtime: 6 }, [short, feature]), short);
 });
 
@@ -166,4 +167,12 @@ test("a credited director verifies a translated title with the matching canonica
   const hit = { title: "A Midsummer's Night Dream", slug: "a-midsummer-nights-dream-1959", year: 1959, director: "Jiří Trnka" };
   assert.ok(scoreCandidate(film, hit).accepted);
   assert.equal(scoreCandidate({ ...film, director: "Rudolph Cartier" }, hit).accepted, false);
+});
+
+
+test("rejecting namesake shorts cannot verify an unrelated feature", async () => {
+  const title = "The Fence";
+  const short = { title, slug: "the-fence", year: 2005, runtime: 12 };
+  const feature = { title, slug: "the-fence-2025", year: 2025, runtime: 81 };
+  assert.equal(await lookup({ title }, [short, feature]), null);
 });
