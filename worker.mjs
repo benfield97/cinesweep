@@ -54,7 +54,11 @@ async function record(request, env) {
 
 export default {
   async fetch(request, env) {
-    const { pathname } = new URL(request.url);
+    const url = new URL(request.url);
+    if (url.hostname === "melbfilmscreenings.beninthefield.com") {
+      return Response.redirect(`https://cinesweep.beninthefield.com${url.pathname}${url.search}`, 301);
+    }
+    const { pathname } = url;
     if (request.method === "GET" && pathname === "/api/geo") {
       const cf = request.cf || {};
       return Response.json({

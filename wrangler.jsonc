@@ -4,11 +4,13 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
-    "run_worker_first": [
-      "/api/*"
-    ]
+    "run_worker_first": true
   },
   "routes": [
+    {
+      "pattern": "cinesweep.beninthefield.com",
+      "custom_domain": true
+    },
     {
       "pattern": "melbfilmscreenings.beninthefield.com",
       "custom_domain": true

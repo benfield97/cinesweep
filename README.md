@@ -1,6 +1,6 @@
 # CineSweep
 
-Find independent and arthouse screenings in Australia. CineSweep currently covers Melbourne. Browse by date or cinema, compare Letterboxd ratings, and book directly with the venue. [Browse Melbourne screenings](https://melbfilmscreenings.beninthefield.com).
+Find independent and arthouse screenings in Australia. CineSweep currently covers Melbourne. Browse by date or cinema, compare Letterboxd ratings, and book directly with the venue. [Browse Melbourne screenings](https://cinesweep.beninthefield.com).
 
 ## Melbourne cinemas
 
