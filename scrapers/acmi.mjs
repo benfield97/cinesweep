@@ -51,6 +51,7 @@ export async function scrape() {
       if (!rawTitle) return;
       const credits = $$("h1").first().next("div").text().split("|").map(part => part.trim());
       const year = Number(credits.find(part => /^(?:19|20)\d{2}$/.test(part))) || null;
+      const director = year && Number(credits[2]) === year ? credits[0] || null : null;
       const synopsis = $$("meta[name='description']").attr("content") || null;
       const poster = $$("meta[property='og:image']").attr("content") || null;
 
@@ -66,7 +67,7 @@ export async function scrape() {
           cinema: "ACMI",
           suburb: "CBD",
           rawTitle,
-          year, synopsis,
+          year, director, synopsis,
           date,
           time,
           bookingUrl,
