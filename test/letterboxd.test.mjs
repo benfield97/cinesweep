@@ -144,3 +144,19 @@ test("two feeds for the same screening use the venue's credited production year"
   assert.equal(films[0].year, 2006);
   assert.equal(films[0].sessions.length, 1);
 });
+
+test("format tags from IMAX cannot classify a separate Nova listing as repertory", () => {
+  const base = { rawTitle: "The Odyssey", date: "2026-12-08", time: "19:00" };
+  const [film] = buildCityFilms([
+    { ...base, cinema: "Cinema Nova" }, { ...base, cinema: "IMAX Melbourne", tags: ["IMAX 70mm"] },
+  ]);
+  assert.equal(isRepertoryScreening(film), false);
+});
+
+test("a nearby year alone does not resolve two different adaptations", async () => {
+  const title = "A Midsummer Night's Dream";
+  const slug = "a-midsummer-nights-dream";
+  const first = { title, slug, year: 1935 };
+  const second = { title, slug: slug + "-1958", year: 1958 };
+  assert.equal(await lookup({ title, year: 1959 }, [first, second]), null);
+});

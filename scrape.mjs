@@ -110,6 +110,7 @@ export function buildCityFilms(citySessions) {
     if (!filmMap.has(key)) {
       filmMap.set(key, {
         id: key,
+        repertory: year ? undefined : repertory,
         title: cleaned.title,
         year,
         director: s.director || null,

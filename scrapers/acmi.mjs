@@ -49,6 +49,9 @@ export async function scrape() {
 
       const rawTitle = $$("h1").first().text().trim();
       if (!rawTitle) return;
+      const credits = $$("h1").first().next("div").text().split("|").map(part => part.trim());
+      const year = Number(credits.find(part => /^(?:19|20)\d{2}$/.test(part))) || null;
+      const synopsis = $$("meta[name='description']").attr("content") || null;
       const poster = $$("meta[property='og:image']").attr("content") || null;
 
       $$(".event__occurrences li").each((_, li) => {
@@ -63,6 +66,7 @@ export async function scrape() {
           cinema: "ACMI",
           suburb: "CBD",
           rawTitle,
+          year, synopsis,
           date,
           time,
           bookingUrl,
