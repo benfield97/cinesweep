@@ -1,6 +1,6 @@
 # CineSweep design
 
-The Melbourne listings pair a poster grid with a sticky date column and cobalt controls.
+Listings across all eight Australian capitals pair a poster grid with a sticky date column and cobalt controls.
 
 ## 1. Tokens
 
@@ -48,7 +48,7 @@ radii:
 
 ## 3. Core Components
 
-1. **Masthead & Filter Rail:** Sticky white bar with `3px` bottom rule. Single Day-Column view only (no mode switch). Era buttons (`ALL`, `OLDER < 2020`, `PRE-2000`, `NEW 2025+`), explicit `Sort by: Rating | Time` toggle, custom Cinema filter drawer (all 17 venues), search input, and architectural Date Jump Strip underneath.
+1. **Masthead & Filter Rail:** Sticky white bar with `3px` bottom rule. Single Day-Column view only (no mode switch). Era buttons (`ALL`, `OLDER < 2020`, `PRE-2000`, `NEW 2025+`), explicit `Sort by: Rating | Time` toggle, city switcher, custom Cinema filter drawer and optional chain cinemas, search input, and architectural Date Jump Strip underneath.
 2. **Day-Column Row (Direction B):** On desktop, a two-column architectural split (`142px` sticky date column on left, poster gallery on right). On mobile (`<= 720px`), posters get full width and each day header becomes a thin sticky top bar (`06 TODAY / SUN` on left, film count on right) that swaps organically as you scroll.
 3. **Poster Entry:** Full-bleed `2:3` poster, title + year, inline 3-dot Letterboxd mark + tabular cobalt score, and compact monospace cinema + time line. Entire entry is clickable.
 4. **Film Detail Sheet:** Flat slide-over from the left (full screen on mobile, `520px` on desktop, paired asymmetric iOS drawer curve `300ms` open / `190ms` close) showing poster, director, runtime, Letterboxd score + link, tagline, synopsis, click-to-play embedded YouTube trailer, and all sessions grouped by date and cinema with direct ticket links.

@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>CineSweep | Melbourne cinema screenings</title>
-  <meta name="description" content="Find independent and arthouse screenings in Melbourne. Compare Letterboxd ratings, choose a session and book with the cinema." />
-  <meta property="og:title" content="CineSweep | Melbourne cinema screenings" />
-  <meta property="og:description" content="Explore Melbourne's independent cinemas by film, date and Letterboxd rating." />
+  <title>CineSweep | Australian cinema screenings</title>
+  <meta name="description" content="Find independent and arthouse screenings across all eight Australian capitals. Compare Letterboxd ratings, choose a session and book with the cinema." />
+  <meta property="og:title" content="CineSweep | Australian cinema screenings" />
+  <meta property="og:description" content="Explore independent cinemas across Australia's eight capitals by film, date and Letterboxd rating." />
   <link rel="canonical" href="https://cinesweep.beninthefield.com/" />
   <meta property="og:url" content="https://cinesweep.beninthefield.com/" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="CineSweep | Melbourne cinema screenings" />
-  <meta name="twitter:description" content="Explore Melbourne's independent cinemas by film, date and Letterboxd rating." />
+  <meta name="twitter:title" content="CineSweep | Australian cinema screenings" />
+  <meta name="twitter:description" content="Explore independent cinemas across Australia's eight capitals by film, date and Letterboxd rating." />
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b5d9033f8f854c1d84e7696b24628427"}'></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -102,6 +102,19 @@
       color: var(--ink-2);
       font-variant-numeric: tabular-nums;
     }
+
+    button, input { border-radius: 0; }
+    .city-strip {
+      display: flex;
+      max-width: 100%;
+      overflow-x: auto;
+      border-bottom: 1px solid var(--rule);
+    }
+    .city-strip .date-btn.active, .cinema-toggle[aria-pressed="true"] {
+      background: var(--cobalt);
+      color: white;
+    }
+    .venue-controls { display: flex; flex-wrap: wrap; gap: 6px; }
 
     /* Filter rail: clean vertical stack with breathing room */
     .rail {
@@ -290,7 +303,7 @@
       border: 0;
       background: none;
       font: inherit;
-      color: var(--cobalt);
+      color: var(--ink);
       cursor: pointer;
       text-decoration: underline;
     }
@@ -345,7 +358,7 @@
 
     .day-sticky {
       position: sticky;
-      top: 148px;
+      top: var(--masthead-height, 230px);
     }
 
     .day-num {
@@ -383,6 +396,8 @@
     }
 
     .film-entry {
+      min-width: 0;
+      overflow-wrap: anywhere;
       cursor: pointer;
       display: flex;
       flex-direction: column;
@@ -401,7 +416,7 @@
     }
 
     .film-entry:focus-visible {
-      outline: 2px solid var(--cobalt);
+      outline: 2px solid var(--ink);
       outline-offset: 4px;
     }
 
@@ -447,7 +462,7 @@
     .pf-year {
       font-family: var(--font-mono);
       font-size: 11px;
-      color: var(--cobalt);
+      color: var(--ink);
       font-weight: 600;
     }
 
@@ -675,10 +690,11 @@
       align-items: baseline;
       gap: 8px;
       text-decoration: none;
-      color: var(--cobalt);
+      color: var(--ink);
     }
 
     .sheet-lb strong {
+      color: var(--cobalt);
       font-family: var(--font-display);
       font-size: 28px;
       font-weight: 700;
@@ -787,7 +803,7 @@
     /* Gate hover states to real pointer devices (no sticky hover on phone taps) */
     @media (hover: hover) and (pointer: fine) {
       .seg button:not(.active):hover { background: var(--paper); }
-      .cinema-toggle:not(.has-filter):hover { background: var(--paper); }
+      .cinema-toggle:not(.has-filter):not([aria-pressed="true"]):hover { background: var(--paper); }
       .date-btn:not(.active):hover { background: var(--paper); }
       .film-entry:hover .poster-box img { transform: scale(1.028); }
       .sheet-close:hover { background: var(--ink); color: #fff; }
@@ -834,7 +850,7 @@
       .day-count { font-size: 11px; margin-top: 0; }
       .poster-grid {
         padding: 18px 16px 36px;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 26px 16px;
       }
       .cinema-drawer-inner { padding: 0 14px; }
@@ -859,10 +875,12 @@
     <div class="masthead-top">
       <div class="brand">
         <h1>CineSweep</h1>
-        <span class="brand-meta">Melbourne screenings</span>
-        <span class="brand-meta" id="brandMeta">Loading...</span>
+        <span class="brand-meta" id="citySubtitle">Australian screenings</span>
+        <span class="brand-meta" id="brandMeta" role="status">Loading...</span>
       </div>
     </div>
+
+    <div class="city-strip" id="cityStrip" role="group" aria-label="Choose city"></div>
 
     <div class="rail">
       <div class="rail-row">
@@ -887,13 +905,16 @@
           </div>
         </div>
 
-        <button class="cinema-toggle" id="cinemaToggle">Cinemas (All 17)</button>
+        <div class="venue-controls">
+          <button class="cinema-toggle" id="cinemaToggle" aria-controls="cinemaDrawer" aria-expanded="false">Cinemas</button>
+          <button class="cinema-toggle" id="chainsToggle" aria-pressed="false" hidden>Include chains</button>
+        </div>
       </div>
     </div>
 
     <div class="date-strip" id="dateStrip" role="group" aria-label="Filter by date"></div>
 
-    <div class="cinema-drawer" id="cinemaDrawer">
+    <div class="cinema-drawer" id="cinemaDrawer" inert>
       <div class="cinema-drawer-inner">
         <div class="cinema-drawer-head">
           <span>Select cinemas to include</span>
@@ -916,7 +937,23 @@
   </aside>
 
   <script>
+    const cities = {
+      melbourne: { name: "Melbourne", state: "VIC", timeZone: "Australia/Melbourne" },
+      sydney: { name: "Sydney", state: "NSW", timeZone: "Australia/Sydney" },
+      brisbane: { name: "Brisbane", state: "QLD", timeZone: "Australia/Brisbane" },
+      perth: { name: "Perth", state: "WA", timeZone: "Australia/Perth" },
+      adelaide: { name: "Adelaide", state: "SA", timeZone: "Australia/Adelaide" },
+      canberra: { name: "Canberra", state: "ACT", timeZone: "Australia/Sydney" },
+      hobart: { name: "Hobart", state: "TAS", timeZone: "Australia/Hobart" },
+      darwin: { name: "Darwin", state: "NT", timeZone: "Australia/Darwin" },
+    };
+    const cityCache = new Map();
+    let cityRequest = 0;
+    let pageViewed = false;
     const state = {
+      city: null,
+      includeChains: false,
+      chainNames: new Set(),
       data: null,
       era: "all",
       sort: "rating",
@@ -927,7 +964,8 @@
 
     function trackEvent(event, props = {}) {
       try {
-        const body = JSON.stringify({ event, ...props });
+        if (!state.city) return;
+        const body = JSON.stringify({ event, ...props, city: state.city });
         try {
           if (navigator.sendBeacon?.("/api/event", body)) return;
         } catch {
@@ -955,15 +993,29 @@
       trackEvent("page_view", { referrer, extra });
     }
 
-    function melbCutoff() {
+    function cityMeta() {
+      return { ...cities[state.city], ...state.data.city };
+    }
+
+    function cityToday(timeZone) {
+      try {
+        return new Intl.DateTimeFormat("en-CA", {
+          timeZone, year: "numeric", month: "2-digit", day: "2-digit",
+        }).format(new Date());
+      } catch {
+        return state.data.today;
+      }
+    }
+
+    function cityCutoff(timeZone) {
       const parts = new Intl.DateTimeFormat("en-CA", {
-        timeZone: "Australia/Melbourne",
+        timeZone,
         year: "numeric",
         month: "2-digit",
         day: "2-digit",
         hour: "2-digit",
         minute: "2-digit",
-        hour12: false,
+        hourCycle: "h23",
       }).formatToParts(new Date(Date.now() - 15 * 60000));
       const get = (t) => parts.find((p) => p.type === t)?.value || "";
       const h = get("hour") === "24" ? "00" : get("hour");
@@ -977,6 +1029,14 @@
       if (s.date > cutoff.date) return true;
       if (s.date < cutoff.date) return false;
       return s.time >= cutoff.time;
+    }
+
+    function visibleSession(s, cutoff) {
+      return (state.includeChains || !state.chainNames.has(s.cinema)) && isUpcomingSession(s, cutoff);
+    }
+
+    function visibleCinemas() {
+      return state.data.cinemas.filter((c) => state.includeChains || c.tier !== "chain");
     }
 
     const $ = (id) => document.getElementById(id);
@@ -1018,7 +1078,7 @@
 
     function filterFilms() {
       const { data, era, date, cinemas, search } = state;
-      const cutoff = melbCutoff();
+      const cutoff = cityCutoff(cityMeta().timeZone);
       const q = search.trim().toLowerCase();
       const out = [];
 
@@ -1028,7 +1088,7 @@
         if (era === "new" && (!f.year || f.year < 2025)) continue;
 
         const sess = f.sessions.filter((s) => {
-          if (!isUpcomingSession(s, cutoff)) return false;
+          if (!visibleSession(s, cutoff)) return false;
           if (date !== "all" && s.date !== date) return false;
           if (cinemas.size && !cinemas.has(s.cinema)) return false;
           return true;
@@ -1072,14 +1132,14 @@
           : `${primary.cinema} +${uniqueCins.length - 1} · ${fmtTime(primary.time)}`;
 
       const fallbackHtml = `<div class="poster-fallback">
-             <span class="pf-year">${f.year || "MELB"}</span>
+             <span class="pf-year">${esc(f.year || cityMeta().state)}</span>
              <span class="pf-title">${esc(f.title)}</span>
              <span class="pf-cin">${esc(primary.cinema)}</span>
            </div>`;
 
       const posterHtml =
         f.poster && f.poster.startsWith("http")
-          ? `<img src="${esc(f.poster)}" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" /><div class="poster-fallback" style="display:none"><span class="pf-year">${f.year || "MELB"}</span><span class="pf-title">${esc(f.title)}</span><span class="pf-cin">${esc(primary.cinema)}</span></div>`
+          ? `<img src="${esc(f.poster)}" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" /><div class="poster-fallback" style="display:none"><span class="pf-year">${esc(f.year || cityMeta().state)}</span><span class="pf-title">${esc(f.title)}</span><span class="pf-cin">${esc(primary.cinema)}</span></div>`
           : fallbackHtml;
 
       const lbDotsSvg = `<svg class="lb-dots" viewBox="0 0 18 6" aria-hidden="true"><circle cx="3" cy="3" r="2.6" fill="#ff8000"/><circle cx="9" cy="3" r="2.6" fill="#00e054"/><circle cx="15" cy="3" r="2.6" fill="#40bcf4"/></svg>`;
@@ -1117,7 +1177,7 @@
       // Update cinema toggle button label
       const cBtn = $("cinemaToggle");
       if (state.cinemas.size === 0) {
-        cBtn.textContent = `Cinemas (All ${state.data.cinemas.length})`;
+        cBtn.textContent = `Cinemas (All ${visibleCinemas().length})`;
         cBtn.classList.remove("has-filter");
       } else if (state.cinemas.size === 1) {
         cBtn.textContent = [...state.cinemas][0];
@@ -1173,11 +1233,12 @@
         }
       }
 
+      const today = cityToday(cityMeta().timeZone);
       const sortedDates = [...byDate.keys()].sort();
       wall.innerHTML = sortedDates
         .map((d) => {
           const list = sortList(byDate.get(d), d);
-          const p = dayParts(d, state.data.today);
+          const p = dayParts(d, today);
           return `
             <section class="day-row">
               <div class="day-col">
@@ -1218,9 +1279,9 @@
       const f = state.data.films.find((x) => x.id === filmId);
       if (!f) return;
 
-      const cutoff = melbCutoff();
+      const cutoff = cityCutoff(cityMeta().timeZone);
       const sess = f.sessions.filter((s) => {
-        if (!isUpcomingSession(s, cutoff)) return false;
+        if (!visibleSession(s, cutoff)) return false;
         if (state.cinemas.size && !state.cinemas.has(s.cinema)) return false;
         return true;
       });
@@ -1241,7 +1302,7 @@
 
       const posterHtml = f.poster
         ? `<img src="${esc(f.poster)}" alt="" />`
-        : `<div class="poster-fallback" style="width:116px;aspect-ratio:2/3"><span class="pf-year">${f.year || ""}</span><span class="pf-title" style="font-size:14px">${esc(f.title)}</span><span></span></div>`;
+        : `<div class="poster-fallback" style="width:116px;aspect-ratio:2/3"><span class="pf-year">${esc(f.year || cityMeta().state)}</span><span class="pf-title" style="font-size:14px">${esc(f.title)}</span><span></span></div>`;
 
       const lbHtml =
         f.letterboxdRating !== null
@@ -1253,10 +1314,11 @@
           ? `<a class="sheet-lb" href="${esc(f.letterboxdUrl)}" target="_blank" rel="noopener"><span>View on Letterboxd</span></a>`
           : "";
 
+      const today = cityToday(cityMeta().timeZone);
       const sessionsHtml = [...byDay.entries()]
         .sort(([a], [b]) => a.localeCompare(b))
         .map(([d, cmap]) => {
-          const p = dayParts(d, state.data.today);
+          const p = dayParts(d, today);
           const rows = [...cmap.entries()]
             .map(
               ([cin, { suburb, list }]) => `
@@ -1281,7 +1343,7 @@
              </div>`
           : "";
 
-      $("sheetKicker").textContent = `${sess.length} screening${sess.length === 1 ? "" : "s"} in Melbourne`;
+      $("sheetKicker").textContent = `${sess.length} screening${sess.length === 1 ? "" : "s"} in ${cityMeta().name}`;
       $("sheetBody").innerHTML = `
         <div class="sheet-hero">
           ${posterHtml}
@@ -1374,7 +1436,9 @@
     });
 
     $("cinemaToggle").addEventListener("click", () => {
-      $("cinemaDrawer").classList.toggle("open");
+      const open = $("cinemaDrawer").classList.toggle("open");
+      $("cinemaDrawer").inert = !open;
+      $("cinemaToggle").setAttribute("aria-expanded", String(open));
     });
 
     $("clearCinemas").addEventListener("click", () => {
@@ -1396,9 +1460,13 @@
       render();
     });
 
-    // Melbourne is the only listing city. City selectors can use name="city".
-    document.addEventListener("change", (e) => {
-      if (e.target.matches('select[name="city"]')) trackFilter("city", e.target.value);
+    $("chainsToggle").addEventListener("click", () => {
+      state.includeChains = !state.includeChains;
+      if (!state.includeChains) {
+        for (const name of state.chainNames) state.cinemas.delete(name);
+      }
+      trackFilter("chains", state.includeChains ? "included" : "indie_only");
+      refreshListings();
     });
 
     let searchTimer;
@@ -1421,40 +1489,116 @@
       if (e.key === "Escape") closeSheet();
     });
 
-    // Boot
-    trackPageView();
-    fetch("/data.json")
-      .then((r) => r.json())
-      .then((data) => {
+    function refreshListings() {
+      const data = state.data;
+      const { name, timeZone } = cityMeta();
+      const cutoff = cityCutoff(timeZone);
+      const today = cityToday(timeZone);
+      const dates = new Set();
+      let filmCount = 0;
+      let sessionCount = 0;
+      for (const film of data.films) {
+        const sessions = film.sessions.filter((s) => visibleSession(s, cutoff));
+        if (sessions.length) filmCount++;
+        sessionCount += sessions.length;
+        for (const session of sessions) dates.add(session.date);
+      }
+      const cinemas = visibleCinemas();
+      $("brandMeta").textContent = `${filmCount} films · ${cinemas.length} cinemas · ${sessionCount.toLocaleString()} upcoming sessions`;
+      $("citySubtitle").textContent = `${name} screenings`;
+      $("chainsToggle").hidden = !state.chainNames.size;
+      $("chainsToggle").textContent = `Include chains (${state.chainNames.size})`;
+      $("chainsToggle").setAttribute("aria-pressed", String(state.includeChains));
+      $("cinemaGrid").innerHTML = cinemas.map((c) =>
+        `<button class="cin-btn" data-cinema="${esc(c.name)}">${esc(c.name)}<span>${esc(c.suburb)}</span></button>`
+      ).join("");
+      if (!dates.has(state.date)) state.date = "all";
+      $("dateStrip").innerHTML = '<button class="date-btn" data-date="all">All Days</button>' +
+        [...dates].sort().map((d) => {
+          const p = dayParts(d, today);
+          return `<button class="date-btn" data-date="${esc(d)}"><span class="d-num">${p.num}</span><span class="d-wk">${p.label}</span></button>`;
+        }).join("");
+      syncControls();
+      render();
+    }
+
+    async function initialCity() {
+      const param = new URL(location.href).searchParams.get("city");
+      if (Object.hasOwn(cities, param)) return param;
+      try {
+        const saved = localStorage.getItem("cinesweep_city");
+        if (Object.hasOwn(cities, saved)) return saved;
+      } catch { /* Storage may be unavailable. */ }
+      try {
+        const response = await fetch("/api/geo", { signal: AbortSignal.timeout(1500) });
+        if (response.ok) {
+          const { nearestCity } = await response.json();
+          if (Object.hasOwn(cities, nearestCity)) return nearestCity;
+        }
+      } catch { /* Static hosts can serve listings without a geo endpoint. */ }
+      return "melbourne";
+    }
+
+    async function loadCity(slug, userSelected) {
+      const request = ++cityRequest;
+      $("brandMeta").textContent = `Loading ${cities[slug].name} screenings...`;
+      try {
+        let data = cityCache.get(slug);
+        if (!data) {
+          const response = await fetch(`/data/${slug}.json`);
+          if (!response.ok) throw new Error("Listings unavailable");
+          data = await response.json();
+          cityCache.set(slug, data);
+        }
+        if (request !== cityRequest) return;
+        if ($("sheet").classList.contains("open")) closeSheet();
+        clearTimeout(searchTimer);
+        state.city = slug;
         state.data = data;
-        const cutoff = melbCutoff();
-        const upcomingSessions = data.films.flatMap((f) =>
-          f.sessions.filter((s) => isUpcomingSession(s, cutoff))
-        );
-        const upcomingFilmsCount = data.films.filter((f) =>
-          f.sessions.some((s) => isUpcomingSession(s, cutoff))
-        ).length;
-        $("brandMeta").textContent = `${upcomingFilmsCount} films · ${data.cinemas.length} cinemas · ${upcomingSessions.length.toLocaleString()} upcoming sessions`;
-        $("cinemaGrid").innerHTML = data.cinemas
-          .map(
-            (c) =>
-              `<button class="cin-btn" data-cinema="${esc(c.name)}">${esc(c.name)}<span>${esc(c.suburb)}</span></button>`
-          )
-          .join("");
-        const allDates = [...new Set(upcomingSessions.map((s) => s.date))].sort();
-        $("dateStrip").innerHTML =
-          `<button class="date-btn active" data-date="all">All Days</button>` +
-          allDates
-            .map((d) => {
-              const p = dayParts(d, data.today);
-              return `<button class="date-btn" data-date="${d}"><span class="d-num">${p.num}</span><span class="d-wk">${p.label}</span></button>`;
-            })
-            .join("");
-        render();
-      })
-      .catch(() => {
-        $("brandMeta").textContent = "Failed to load data.json";
-      });
+        state.date = "all";
+        state.cinemas.clear();
+        state.includeChains = false;
+        state.chainNames = new Set(data.cinemas.filter((c) => c.tier === "chain").map((c) => c.name));
+        if (userSelected) {
+          const url = new URL(location.href);
+          url.searchParams.set("city", slug);
+          history.replaceState(history.state, "", url);
+          try { localStorage.setItem("cinesweep_city", slug); } catch { /* Storage is optional. */ }
+          trackFilter("city", slug);
+        }
+        document.title = `CineSweep | ${cityMeta().name} cinema screenings`;
+        for (const button of $("cityStrip").children) {
+          const active = button.dataset.city === slug;
+          button.classList.toggle("active", active);
+          button.setAttribute("aria-pressed", String(active));
+          if (active) button.scrollIntoView({ block: "nearest", inline: "nearest" });
+        }
+        refreshListings();
+        if (!pageViewed) {
+          trackPageView();
+          pageViewed = true;
+        }
+      } catch {
+        if (request === cityRequest) {
+          $("brandMeta").textContent = `Could not load ${cities[slug].name}. Select the city to retry.`;
+        }
+      }
+    }
+
+    $("cityStrip").innerHTML = Object.entries(cities).map(([slug, city]) =>
+      `<button class="date-btn" data-city="${slug}" aria-pressed="false">${city.name}</button>`
+    ).join("");
+    $("cityStrip").addEventListener("click", (e) => {
+      const button = e.target.closest("button[data-city]");
+      if (button) loadCity(button.dataset.city, true);
+    });
+    const masthead = document.querySelector(".masthead");
+    new ResizeObserver(() => {
+      document.documentElement.style.setProperty("--masthead-height", `${masthead.offsetHeight}px`);
+    }).observe(masthead);
+    initialCity().then((slug) => {
+      if (!cityRequest) loadCity(slug, false);
+    });
   </script>
 </body>
 </html>

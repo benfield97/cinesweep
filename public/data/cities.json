@@ -1,0 +1,111 @@
+{
+  "updatedAt": "2026-12-06T11:26:26.929Z",
+  "totalCinemas": 132,
+  "totalSessions": 14921,
+  "cities": [
+    {
+      "id": "melbourne",
+      "name": "Melbourne",
+      "state": "VIC",
+      "timeZone": "Australia/Melbourne",
+      "lat": -37.8136,
+      "lon": 144.9631,
+      "today": "2026-12-06",
+      "totalFilms": 211,
+      "totalSessions": 6128,
+      "cinemaCount": 55,
+      "dataUrl": "/data/melbourne.json"
+    },
+    {
+      "id": "sydney",
+      "name": "Sydney",
+      "state": "NSW",
+      "timeZone": "Australia/Sydney",
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "today": "2026-12-06",
+      "totalFilms": 189,
+      "totalSessions": 1586,
+      "cinemaCount": 15,
+      "dataUrl": "/data/sydney.json"
+    },
+    {
+      "id": "brisbane",
+      "name": "Brisbane",
+      "state": "QLD",
+      "timeZone": "Australia/Brisbane",
+      "lat": -27.4698,
+      "lon": 153.0251,
+      "today": "2026-12-06",
+      "totalFilms": 171,
+      "totalSessions": 2812,
+      "cinemaCount": 20,
+      "dataUrl": "/data/brisbane.json"
+    },
+    {
+      "id": "perth",
+      "name": "Perth",
+      "state": "WA",
+      "timeZone": "Australia/Perth",
+      "lat": -31.9505,
+      "lon": 115.8605,
+      "today": "2026-12-06",
+      "totalFilms": 192,
+      "totalSessions": 1120,
+      "cinemaCount": 14,
+      "dataUrl": "/data/perth.json"
+    },
+    {
+      "id": "adelaide",
+      "name": "Adelaide",
+      "state": "SA",
+      "timeZone": "Australia/Adelaide",
+      "lat": -34.9285,
+      "lon": 138.6007,
+      "today": "2026-12-06",
+      "totalFilms": 115,
+      "totalSessions": 1148,
+      "cinemaCount": 12,
+      "dataUrl": "/data/adelaide.json"
+    },
+    {
+      "id": "canberra",
+      "name": "Canberra",
+      "state": "ACT",
+      "timeZone": "Australia/Sydney",
+      "lat": -35.2809,
+      "lon": 149.13,
+      "today": "2026-12-06",
+      "totalFilms": 133,
+      "totalSessions": 1307,
+      "cinemaCount": 5,
+      "dataUrl": "/data/canberra.json"
+    },
+    {
+      "id": "hobart",
+      "name": "Hobart",
+      "state": "TAS",
+      "timeZone": "Australia/Hobart",
+      "lat": -42.8821,
+      "lon": 147.3272,
+      "today": "2026-12-06",
+      "totalFilms": 60,
+      "totalSessions": 655,
+      "cinemaCount": 7,
+      "dataUrl": "/data/hobart.json"
+    },
+    {
+      "id": "darwin",
+      "name": "Darwin",
+      "state": "NT",
+      "timeZone": "Australia/Darwin",
+      "lat": -12.4634,
+      "lon": 130.8456,
+      "today": "2026-12-06",
+      "totalFilms": 41,
+      "totalSessions": 165,
+      "cinemaCount": 4,
+      "dataUrl": "/data/darwin.json"
+    }
+  ]
+}

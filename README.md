@@ -1,12 +1,21 @@
 # CineSweep
 
-Find independent and arthouse screenings in Australia. CineSweep currently covers Melbourne. Browse by date or cinema, compare Letterboxd ratings, and book directly with the venue. [Browse Melbourne screenings](https://cinesweep.beninthefield.com).
+Find independent, arthouse and selected chain screenings across all eight Australian capitals. Browse by city, date or cinema, compare Letterboxd ratings, and book directly with the venue. [Browse screenings](https://cinesweep.beninthefield.com).
 
-## Melbourne cinemas
+## Coverage
 
-- ACMI, Cinema Nova, Eclipse Cinema, Sun Theatre, The Astor Theatre and Thornbury Picture House
-- Cameo Cinemas, Classic Cinemas and Lido Cinemas
-- Palace Balwyn, Palace Brighton Bay, Palace Church Street, Palace Como, Palace Penny Lane, Palace Westgarth, Pentridge Cinema and The Kino
+Verified from the 6 December 2026 scrape. Sessions count distinct screenings within each film by cinema, local date and time. A film screening in two cities counts once in each city's figures.
+
+| City | Cinemas | Indie | Chain | Films | Rated films | Sessions |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Melbourne | 55 | 36 | 19 | 211 | 165 | 6128 |
+| Sydney | 15 | 15 | 0 | 189 | 121 | 1586 |
+| Brisbane | 20 | 20 | 0 | 171 | 119 | 2812 |
+| Perth | 14 | 14 | 0 | 192 | 142 | 1120 |
+| Adelaide | 12 | 12 | 0 | 115 | 87 | 1148 |
+| Canberra | 5 | 5 | 0 | 133 | 102 | 1307 |
+| Hobart | 7 | 4 | 3 | 60 | 41 | 655 |
+| Darwin | 4 | 2 | 2 | 41 | 26 | 165 |
 
 ## Run locally
 
@@ -24,12 +33,20 @@ Open http://127.0.0.1:3456. To preview the checked-in listings, you can skip the
 
 Each module in `scrapers/` reads a cinema timetable or public booking feed. The runner cleans titles, groups films and removes duplicate sessions. The Letterboxd matcher tries film page URLs based on the title and release year, then reads available ratings, artwork and credits. It caches matches and misses locally for seven days. Films without a match still appear.
 
-The runner writes the combined schedule to `public/data.json`. New cinema sources can reuse this pipeline. Coverage outside Melbourne will also need city and time-zone handling. [Add a cinema](CONTRIBUTING.md).
+All cities share the Letterboxd cache at `data/letterboxd-cache.json`. When the same title and year appear in several cities, one lookup enriches every copy.
+
+- `public/data/cities.json` lists the eight capitals, their time zones, counts and schedule URLs.
+- `public/data/<city>.json` contains the local schedule, ratings and cinema list for one capital. Each cinema has an `indie` or `chain` tier.
+- `public/data.json` is a byte-for-byte copy of the Melbourne schedule for older clients.
+
+To add a source, return each session's local date and time and register the scraper in `scrape.mjs` with `{ name, mod, defaultCity }`. Multi-city sources return a city slug on each session.
 
 ## Cloudflare hosting and analytics
 
 Use `npm run preview` for a local Worker with its API routes. For your own deployment, enable Workers Analytics Engine, configure a Worker name and custom domain in `wrangler.jsonc` for your account, authenticate Wrangler, and run `npm run deploy`. Refresh the listings before deployment to serve a new schedule.
 
-The Worker serves static files and counts page views, film opens, booking clicks, Letterboxd clicks and filter changes in `cinesweep_events`. Events include approximate city and country, device class and referrer host/path. CineSweep omits cookies, visitor IDs, IP addresses, referrer queries and typed search terms from the dataset. Booking clicks count visits to a booking page, not completed sales.
+`GET /api/geo` returns Cloudflare's city, region, country, latitude (`lat`) and longitude (`lon`), plus a suggested capital in `nearestCity`. Australian coordinates select the closest capital by distance (`source: "cf-coords"`, with rounded `distanceKm`). Without coordinates, the Worker uses the Australian state or territory (`"cf-region"`). Other requests default to Melbourne (`"default"`). Distance is null for both fallbacks. The response sets `Cache-Control: no-store` and `Vary: CF-IPCountry`.
+
+The Worker serves static files and counts page views, film opens, booking clicks, Letterboxd clicks and filter changes in `cinesweep_events`. Events include the listing city (blob13), approximate visitor city and country, device class and referrer host/path. CineSweep omits cookies, visitor IDs, IP addresses, referrer queries and typed search terms from the dataset. Booking clicks count visits to a booking page, not completed sales.
 
 Set `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` in your shell. The token needs Account Analytics Read permission. Run `npm run stats` for the last seven days, or `npm run stats -- --days 30`. Reports account for Cloudflare sampling. [Analytics Engine SQL API](https://developers.cloudflare.com/analytics/analytics-engine/sql-api/).

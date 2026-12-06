@@ -15,6 +15,8 @@ const reports = [
   ["Top films by booking clicks", "blob2 AS film", "film", "booking_click"],
   ["Top cinemas by booking clicks", "blob3 AS cinema", "cinema", "booking_click"],
   ["Top cities and countries", "blob9 AS city, blob10 AS country", "city, country", "page_view"],
+  ["Page views by listing city", "blob13 AS listing_city", "listing_city", "page_view"],
+  ["Booking clicks by listing city", "blob13 AS listing_city", "listing_city", "booking_click"],
   ["Top referrers (blank means direct or unavailable)", "blob8 AS referrer", "referrer", "page_view"],
   ["Device breakdown", "blob11 AS device", "device", "page_view"],
   ["Filter usage", "blob6 AS filter_type, blob7 AS filter_value", "filter_type, filter_value", "filter_change"],

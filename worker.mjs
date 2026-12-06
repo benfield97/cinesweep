@@ -1,3 +1,45 @@
+import { CITIES } from "./lib/cities.mjs";
+
+function haversineKm(lat1, lon1, lat2, lon2) {
+  const R = 6371;
+  const toRad = (d) => (d * Math.PI) / 180;
+  const dLat = toRad(lat2 - lat1);
+  const dLon = toRad(lon2 - lon1);
+  const a =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
+  return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+}
+
+function detectCity(cf) {
+  if (!cf || cf.country !== "AU") {
+    return { nearestCity: "melbourne", source: "default", distanceKm: null };
+  }
+
+  // 1. Prefer exact coordinates (handles border towns & ACT/NSW cleanly)
+  const lat = String(cf.latitude ?? "").trim() ? Number(cf.latitude) : NaN;
+  const lon = String(cf.longitude ?? "").trim() ? Number(cf.longitude) : NaN;
+  if (Number.isFinite(lat) && Number.isFinite(lon)) {
+    let best = null;
+    let bestKm = Infinity;
+    for (const c of Object.values(CITIES)) {
+      const km = haversineKm(lat, lon, c.lat, c.lon);
+      if (km < bestKm) {
+        bestKm = km;
+        best = c.id;
+      }
+    }
+    if (best) return { nearestCity: best, source: "cf-coords", distanceKm: Math.round(bestKm) };
+  }
+
+  // 2. Fallback to AU state / territory code
+  const state = String(cf.regionCode || "").toUpperCase();
+  const stateCity = Object.values(CITIES).find(city => city.state === state);
+  if (stateCity) return { nearestCity: stateCity.id, source: "cf-region", distanceKm: null };
+
+  return { nearestCity: "melbourne", source: "default", distanceKm: null };
+}
+
 const events = new Set(["page_view", "film_open", "booking_click", "letterboxd_click", "filter_change"]);
 
 function referrer(value) {
@@ -39,11 +81,11 @@ async function record(request, env) {
   if (!events.has(p?.event)) return;
   const rating = Number.isFinite(p.rating) ? p.rating : 0;
   // blob1..12: event, film, cinema, date, time, filter type, filter value,
-  // referrer host/path, visitor city, country, device class, viewport band or rating.
+  // referrer host/path, visitor city, country, device class, viewport band or rating. blob13 is the listing city.
   const fields = [
     p.event, p.film, p.cinema, p.date, p.time, p.filterType, p.filterValue,
     referrer(p.referrer), request.cf?.city, request.cf?.country,
-    deviceClass(request.headers.get("user-agent") || ""), p.extra ?? String(p.rating ?? ""),
+    deviceClass(request.headers.get("user-agent") || ""), p.extra ?? String(p.rating ?? ""), p.city,
   ];
   env.EVENTS.writeDataPoint({
     indexes: [p.event],
@@ -64,7 +106,8 @@ export default {
       return Response.json({
         city: cf.city ?? null, region: cf.region ?? null, country: cf.country ?? null,
         lat: cf.latitude ?? null, lon: cf.longitude ?? null,
-      }, { headers: { "Cache-Control": "no-store" } });
+        ...detectCity(cf),
+      }, { headers: { "Cache-Control": "no-store", "Vary": "CF-IPCountry" } });
     }
     if (request.method === "POST" && pathname === "/api/event") {
       try {
