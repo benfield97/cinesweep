@@ -90,10 +90,10 @@
 
     .brand h1 {
       margin: 0;
-      font-family: var(--font-display);
+      font-family: var(--font-body);
       font-size: 22px;
-      font-weight: 700;
-      letter-spacing: -0.03em;
+      font-weight: 600;
+      letter-spacing: -0.02em;
     }
 
     .brand-meta {
@@ -844,9 +844,8 @@
   <header class="masthead">
     <div class="masthead-top">
       <div class="brand">
-        <h1>CineSweep</h1>
-        <span class="brand-meta" id="citySubtitle">Australian screenings</span>
-        <span class="brand-meta" id="brandMeta" role="status">Loading...</span>
+        <h1>cinesweep</h1>
+        <span class="brand-meta" id="citySubtitle" role="status">Australian screenings</span>
       </div>
     </div>
 
@@ -1495,7 +1494,6 @@
         for (const session of sessions) dates.add(session.date);
       }
       const cinemas = visibleCinemas();
-      $("brandMeta").textContent = `${filmCount} films · ${cinemas.length} cinemas · ${sessionCount.toLocaleString()} upcoming sessions`;
       $("citySubtitle").textContent = `${name} screenings`;
       $("chainsToggle").hidden = !state.chainNames.size;
       $("chainsToggle").textContent = `Include chains (${state.chainNames.size})`;
@@ -1532,7 +1530,7 @@
 
     async function loadCity(slug, userSelected) {
       const request = ++cityRequest;
-      $("brandMeta").textContent = `Loading ${cities[slug].name} screenings...`;
+      $("citySubtitle").textContent = `Loading ${cities[slug].name} screenings...`;
       try {
         let data = cityCache.get(slug);
         if (!data) {
@@ -1571,7 +1569,7 @@
         }
       } catch {
         if (request === cityRequest) {
-          $("brandMeta").textContent = `Could not load ${cities[slug].name}. Select the city to retry.`;
+          $("citySubtitle").textContent = `Could not load ${cities[slug].name}. Select the city to retry.`;
         }
       }
     }
