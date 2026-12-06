@@ -15,7 +15,7 @@ export async function indexedVenues() {
 async function indexed() {
   const venues = await indexedVenues();
   const batches = await mapLimit(venues,1,async url=>{
-    await new Promise(resolve => setTimeout(resolve,1500));
+    await new Promise(resolve => setTimeout(resolve,6000));
     const $ = await page(url);
     const theatre = $('script[type="application/ld+json"]').map((_,e)=>JSON.parse($(e).text())).get().find(x=>x["@type"]==="MovieTheater");
     if (!theatre) throw new Error("Missing cinema profile: "+url);
