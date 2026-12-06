@@ -1335,9 +1335,9 @@
         .join("");
 
       const aboutHtml =
-        f.tagline || f.synopsis || f.trailerEmbed
+        (f.letterboxdUrl && f.tagline) || f.synopsis || f.trailerEmbed
           ? `<div class="sheet-about">
-               ${f.tagline ? `<div class="sheet-tagline">${esc(f.tagline)}</div>` : ""}
+               ${f.letterboxdUrl && f.tagline ? `<div class="sheet-tagline">${esc(f.tagline)}</div>` : ""}
                ${f.synopsis ? `<p class="sheet-synopsis">${esc(f.synopsis)}</p>` : ""}
                ${f.trailerEmbed ? `<div id="trailerSlot"><iframe class="trailer-frame" src="${esc(f.trailerEmbed)}" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>` : ""}
              </div>`

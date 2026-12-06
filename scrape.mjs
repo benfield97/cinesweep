@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { CITIES, CITY_IDS } from "./lib/cities.mjs";
 import { cleanFilmTitle, filmKey, cityToday } from "./lib/utils.mjs";
-import { enrichWithLetterboxd } from "./lib/letterboxd.mjs";
+import { enrichWithLetterboxd, isRepertoryScreening } from "./lib/letterboxd.mjs";
 
 // Existing Melbourne core scrapers (default city = "melbourne")
 import * as astor from "./scrapers/astor.mjs";
@@ -84,7 +84,7 @@ function validateSession(s, defaultCity) {
   };
 }
 
-function buildCityFilms(citySessions) {
+export function buildCityFilms(citySessions) {
   const filmMap = new Map();
   const seenSessions = new Set();
 
@@ -93,19 +93,16 @@ function buildCityFilms(citySessions) {
     if (!cleaned.title) continue;
 
     const year = s.year || cleaned.year || null;
-    const baseKey = filmKey(cleaned.title, null);
-    let key = filmKey(cleaned.title, year);
-    const baseFilm = filmMap.get(baseKey);
-    if (!filmMap.has(key) && baseFilm && (!baseFilm.year || baseFilm.year === year)) {
-      key = baseKey;
-    }
+    const sessionTags = [...new Set([...cleaned.tags, ...(s.tags || [])])];
+    const repertory = !year && isRepertoryScreening({ cinemas: [s.cinema], tags: sessionTags });
+    const key = filmKey(cleaned.title, year) + (repertory ? "::rep" : "");
 
     if (!filmMap.has(key)) {
       filmMap.set(key, {
         id: key,
         title: cleaned.title,
         year,
-        director: null,
+        director: s.director || null,
         runtime: s.runtime || null,
         poster: s.poster || null,
         genres: [],
@@ -122,13 +119,12 @@ function buildCityFilms(citySessions) {
     }
 
     const film = filmMap.get(key);
-    if (year && !film.year) film.year = year;
+    if (s.director && !film.director) film.director = s.director;
     if (s.poster && !film.poster) film.poster = s.poster;
     if (s.runtime && !film.runtime) film.runtime = s.runtime;
     if (s.synopsis && !film.synopsis) film.synopsis = s.synopsis;
     if (s.trailerEmbed && !film.trailerEmbed) film.trailerEmbed = s.trailerEmbed;
 
-    const sessionTags = [...new Set([...cleaned.tags, ...(s.tags || [])])];
     for (const t of sessionTags) film.tags.add(t);
     film.cinemas.add(s.cinema);
 
@@ -149,21 +145,10 @@ function buildCityFilms(citySessions) {
   return [...filmMap.values()];
 }
 
-function mergeCityFilms(rawFilms) {
-  // Post-enrichment dedupe: merge films sharing a Letterboxd URL, or sharing the same title when one lacks a year
+export function mergeCityFilms(rawFilms) {
   const mergedMap = new Map();
   for (const f of rawFilms) {
-    const titleOnlyKey = filmKey(f.title, null);
-    let mergeKey = f.letterboxdUrl || filmKey(f.title, f.year);
-    if (!mergedMap.has(mergeKey)) {
-      const sibling = [...mergedMap.entries()].find(
-        ([, existing]) =>
-          (!existing.letterboxdUrl || !f.letterboxdUrl || existing.letterboxdUrl === f.letterboxdUrl) &&
-          filmKey(existing.title, null) === titleOnlyKey &&
-          (!existing.year || !f.year || existing.year === f.year)
-      );
-      if (sibling) mergeKey = sibling[0];
-    }
+    const mergeKey = f.letterboxdUrl || f.id;
     if (!mergedMap.has(mergeKey)) {
       mergedMap.set(mergeKey, f);
     } else {
@@ -174,16 +159,14 @@ function mergeCityFilms(rawFilms) {
       if (f.director && !target.director) target.director = f.director;
       if (f.runtime && !target.runtime) target.runtime = f.runtime;
       if (f.year && !target.year) target.year = f.year;
-      if (f.tagline && !target.tagline) target.tagline = f.tagline;
+      if (f.letterboxdUrl && f.tagline && !target.tagline) target.tagline = f.tagline;
       if (f.synopsis && !target.synopsis) target.synopsis = f.synopsis;
       if (f.trailerEmbed && !target.trailerEmbed) target.trailerEmbed = f.trailerEmbed;
       if (f.letterboxdRating !== null && target.letterboxdRating === null) {
         target.letterboxdRating = f.letterboxdRating;
         target.letterboxdRatingsCount = f.letterboxdRatingsCount;
-        target.letterboxdUrl = f.letterboxdUrl;
       }
       if (!target.genres.length) target.genres = f.genres;
-      if (!target.letterboxdUrl) target.letterboxdUrl = f.letterboxdUrl;
       for (const t of f.tags) target.tags.add(t);
       for (const c of f.cinemas) target.cinemas.add(c);
       const existing = new Set(target.sessions.map((s) => `${s.cinema}|${s.date}|${s.time}`));
@@ -372,7 +355,9 @@ async function main() {
   console.log(`  TOTAL          : ${String(grandCinemas).padStart(3)} cinemas | ${String(grandSessions).padStart(5)} deduped sessions`);
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (process.argv[1] && import.meta.filename === path.resolve(process.argv[1])) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}
