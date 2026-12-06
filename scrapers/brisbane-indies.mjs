@@ -64,7 +64,7 @@ async function gomaListings() {
   const section = home("section").filter((_, el) => /Current & Upcoming Programs/.test(home(el).find("h2,h3,h1").first().text()));
   const programs = new Set(section.find('a[href*="/cinema/program/"]').map((_, el) => new URL(home(el).attr("href"), goma).href).get());
   const pages = [home, ...await mapLimit([...programs], 3, url => page(url))];
-  return pages.flatMap($ => $("li.card").toArray().flatMap(el => {
+  const rows = pages.flatMap($ => $("li.card").toArray().flatMap(el => {
     const card = $(el), link = card.find('header a[href*="/cinema/screening/"]').first();
     if (!link.length || /Event Ended|Cancelled/i.test(card.find(".card__admission").text())) return [];
     const when = card.find(".card__when").text().match(/(\d{1,2}(?:[.:]\d{2})?)\s*(am|pm),\s*\w+\s+(\d+\s+\w+\s+\d{4})/i);
@@ -74,12 +74,21 @@ async function gomaListings() {
     title.find('[title="Release Date"], [title="Age Restriction/Classification"]').remove();
     return [{
       city: "brisbane", cinema: "GOMA Australian Cinémathèque", suburb: "South Brisbane",
+      screeningUrl: new URL(link.attr("href"), goma).href,
       year: release ? Number(release[0]) : null,
       rawTitle: title.text().replace(/\s+/g, " ").trim(), date: new Date(when[3] + " GMT").toISOString().slice(0, 10),
       time: parseTimeTo24h(when[1].replace(".", ":") + when[2]), bookingUrl: new URL(card.find('a[href*="qtix"]').attr("href") || link.attr("href"), goma).href,
       poster: card.find("img").attr("src") || null, tags: card.find(".card__info").map((_, tag) => $(tag).text().trim()).get().filter(Boolean),
     }];
   }));
+  const urls = [...new Set(rows.map(row => row.screeningUrl))];
+  const directors = await mapLimit(urls, 3, async url => {
+    const $ = await page(url);
+    const label = $("main strong").filter((_, el) => $(el).text().trim() === "Director:").first();
+    return label.parent().text().trim().replace(/^Director:\s*/, "").trim() || null;
+  });
+  const credits = new Map(urls.map((url, index) => [url, directors[index]]));
+  return rows.map(({ screeningUrl, ...row }) => ({ ...row, director: credits.get(screeningUrl) }));
 }
 
 export async function scrape() {

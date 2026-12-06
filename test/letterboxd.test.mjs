@@ -160,3 +160,10 @@ test("a nearby year alone does not resolve two different adaptations", async () 
   const second = { title, slug: slug + "-1958", year: 1958 };
   assert.equal(await lookup({ title, year: 1959 }, [first, second]), null);
 });
+
+test("a credited director verifies a translated title with the matching canonical slug", () => {
+  const film = { title: "A Midsummer Night's Dream", year: 1959, director: "Jiří Trnka" };
+  const hit = { title: "A Midsummer's Night Dream", slug: "a-midsummer-nights-dream-1959", year: 1959, director: "Jiří Trnka" };
+  assert.ok(scoreCandidate(film, hit).accepted);
+  assert.equal(scoreCandidate({ ...film, director: "Rudolph Cartier" }, hit).accepted, false);
+});
