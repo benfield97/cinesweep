@@ -2,10 +2,14 @@ import http from "node:http";
 import fs from "node:fs/promises";
 import path from "node:path";
 
+import { cityFromPath } from "./lib/seo.mjs";
+
 const PORT = Number(process.env.PORT || 3456);
 const PUBLIC_DIR = path.resolve("public");
 
 const MIME = {
+  ".xml": "application/xml; charset=utf-8",
+  ".txt": "text/plain; charset=utf-8",
   ".html": "text/html; charset=utf-8",
   ".js": "application/javascript; charset=utf-8",
   ".css": "text/css; charset=utf-8",
@@ -17,7 +21,7 @@ const MIME = {
 
 const server = http.createServer(async (req, res) => {
   const urlPath = (req.url || "/").split("?")[0];
-  const rel = urlPath === "/" ? "index.html" : urlPath.replace(/^\/+/, "");
+  const rel = urlPath === "/" || cityFromPath(urlPath) ? "index.html" : urlPath.replace(/^\/+/, "");
   const full = path.resolve(PUBLIC_DIR, rel);
 
   if (!full.startsWith(PUBLIC_DIR)) {

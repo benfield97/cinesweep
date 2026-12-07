@@ -1,5 +1,7 @@
 import { CITIES } from "./lib/cities.mjs";
 
+import { buildMeta, cityFromPath, filmSlug, findFilmBySlug, injectMeta } from "./lib/seo.mjs";
+
 function haversineKm(lat1, lon1, lat2, lon2) {
   const R = 6371;
   const toRad = (d) => (d * Math.PI) / 180;
@@ -40,7 +42,7 @@ function detectCity(cf) {
   return { nearestCity: "melbourne", source: "default", distanceKm: null };
 }
 
-const events = new Set(["page_view", "film_open", "booking_click", "letterboxd_click", "filter_change"]);
+const events = new Set(["page_view", "film_open", "booking_click", "letterboxd_click", "filter_change", "share_click"]);
 
 function referrer(value) {
   try {
@@ -94,6 +96,25 @@ async function record(request, env) {
   });
 }
 
+async function cityPage(request, env, city, rawSlug) {
+  const templateRequest = new Request(new URL("/", request.url), { method: "GET", headers: request.headers });
+  // A city preview needs the whole template even on conditional or range requests.
+  for (const key of ["if-none-match", "if-modified-since", "range"]) templateRequest.headers.delete(key);
+  const template = await env.ASSETS.fetch(templateRequest);
+  if (!template.ok) return template;
+  let film = null;
+  if (rawSlug) {
+    const data = await env.ASSETS.fetch(new Request(new URL(`/data/${city.id}.json`, request.url)));
+    if (data.ok) film = findFilmBySlug((await data.json()).films, rawSlug);
+  }
+  const meta = buildMeta({ city, film, filmSlugValue: filmSlug(film) });
+  const html = injectMeta(await template.text(), meta);
+  const headers = new Headers(template.headers);
+  for (const key of ["etag", "content-length", "content-encoding", "last-modified", "accept-ranges"]) headers.delete(key);
+  headers.set("content-type", "text/html; charset=utf-8");
+  return new Response(request.method === "HEAD" ? null : html, { status: 200, headers });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -116,6 +137,13 @@ export default {
         // Analytics failures must never interrupt navigation.
       }
       return new Response(null, { status: 204 });
+    }
+    if (request.method === "GET" || request.method === "HEAD") {
+      const cityId = url.searchParams.get("city");
+      const city = pathname === "/"
+        ? (Object.hasOwn(CITIES, cityId) ? CITIES[cityId] : null)
+        : cityFromPath(pathname);
+      if (city) return cityPage(request, env, city, url.searchParams.get("film"));
     }
     return env.ASSETS.fetch(request);
   },

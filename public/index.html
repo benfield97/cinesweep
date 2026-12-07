@@ -618,7 +618,14 @@
       text-transform: uppercase;
     }
 
-    .sheet-close {
+    .sheet-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sheet-share, .sheet-close {
+      border-radius: 0;
       border: 1px solid var(--ink);
       background: var(--bg);
       color: var(--ink);
@@ -779,7 +786,7 @@
       .cinema-toggle:not(.has-filter):not([aria-pressed="true"]):hover { background: var(--paper); }
       .date-btn:not(.active):hover { background: var(--paper); }
       .film-entry:hover .poster-box img { transform: scale(1.028); }
-      .sheet-close:hover { background: var(--ink); color: #fff; }
+      .sheet-share:hover, .sheet-close:hover { background: var(--ink); color: #fff; }
       .time-btn:hover { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
     }
 
@@ -900,7 +907,10 @@
     <div class="sheet-bar">
       <div class="sheet-bar-inner">
         <span id="sheetKicker">Film details</span>
-        <button class="sheet-close" id="sheetClose">Close</button>
+        <div class="sheet-actions">
+          <button type="button" class="sheet-share" id="sheetShare">Share</button>
+          <button type="button" class="sheet-close" id="sheetClose">Close</button>
+        </div>
       </div>
     </div>
     <div class="sheet-body" id="sheetBody"></div>
@@ -918,6 +928,8 @@
       darwin: { name: "Darwin", state: "NT", timeZone: "Australia/Darwin" },
     };
     const cityCache = new Map();
+    let activeFilm = null;
+    let shareResetTimer = null;
     let cityRequest = 0;
     let pageViewed = false;
     const state = {
@@ -961,6 +973,20 @@
       }
       const extra = innerWidth < 720 ? "narrow" : innerWidth < 1200 ? "medium" : "wide";
       trackEvent("page_view", { referrer, extra });
+    }
+
+    function filmSlug(filmOrId) {
+      return String(typeof filmOrId === "string" ? filmOrId : filmOrId?.id || "").toLowerCase().replace(/::/g, "-").replace(/[^a-z0-9-]+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
+    }
+
+    function findFilmBySlug(films, rawSlug) {
+      const norm = filmSlug(rawSlug);
+      if (!norm) return null;
+      const exact = films.find((f) => filmSlug(f) === norm || f.id === rawSlug);
+      if (exact) return exact;
+      const withYear = new RegExp("^" + norm + "-\\d{4}$");
+      const matches = films.filter((f) => withYear.test(filmSlug(f)));
+      return matches.length === 1 ? matches[0] : null;
     }
 
     function cityMeta() {
@@ -1250,6 +1276,11 @@
     function openSheet(filmId) {
       const f = state.data.films.find((x) => x.id === filmId);
       if (!f) return;
+      activeFilm = f;
+      clearTimeout(shareResetTimer);
+      $("sheetShare").textContent = "Share";
+      syncCityUrl(state.city, filmSlug(f));
+      document.title = `${f.title}${f.letterboxdRating !== null ? ` (${f.letterboxdRating.toFixed(2)}★)` : ""} | ${cityMeta().name} screenings on cinesweep`;
 
       const cutoff = cityCutoff(cityMeta().timeZone);
       const sess = f.sessions.filter((s) => {
@@ -1364,6 +1395,11 @@
 
     function closeSheet() {
       if (!$("sheet").classList.contains("open")) return;
+      activeFilm = null;
+      clearTimeout(shareResetTimer);
+      $("sheetShare").textContent = "Share";
+      syncCityUrl(state.city, null);
+      if (state.data) document.title = `cinesweep | ${cityMeta().name} cinema screenings`;
       $("sheet").inert = true;
       document.querySelector(".masthead").inert = false;
       $("wall").inert = false;
@@ -1474,6 +1510,46 @@
       openSheet(card.dataset.filmId);
     });
 
+    $("sheetShare").addEventListener("click", async () => {
+      if (!activeFilm || !state.city) return;
+      const film = activeFilm;
+      const city = state.city;
+      const url = `${location.origin}/${city}?film=${filmSlug(film)}`;
+      trackEvent("share_click", { film: film.title, rating: film.letterboxdRating });
+      const title = `${film.title} | ${cityMeta().name} screenings on cinesweep`;
+      const text = `${film.title} in ${cityMeta().name} on cinesweep`;
+      const isMobile = window.matchMedia?.("(pointer: coarse)").matches || /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent);
+      if (isMobile && typeof navigator.share === "function") {
+        try {
+          await navigator.share({ title, text, url });
+          return;
+        } catch (err) {
+          if (err?.name === "AbortError") return;
+        }
+      }
+      try {
+        await navigator.clipboard.writeText(url);
+      } catch {
+        const input = document.createElement("textarea");
+        input.value = url;
+        input.style.cssText = "position:fixed;opacity:0;pointer-events:none";
+        $("sheet").append(input);
+        try {
+          input.select();
+          if (!document.execCommand("copy")) return;
+        } catch {
+          return;
+        } finally {
+          input.remove();
+          if (activeFilm === film && state.city === city) $("sheetShare").focus({ preventScroll: true });
+        }
+      }
+      if (activeFilm !== film || state.city !== city) return;
+      clearTimeout(shareResetTimer);
+      $("sheetShare").textContent = "Copied";
+      shareResetTimer = setTimeout(() => { $("sheetShare").textContent = "Share"; }, 1800);
+    });
+
     $("sheetClose").addEventListener("click", closeSheet);
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") closeSheet();
@@ -1511,7 +1587,23 @@
       render();
     }
 
+    function cityFromPath() {
+      const seg = location.pathname.replace(/^\/+|\/+$/g, "").toLowerCase();
+      return Object.hasOwn(cities, seg) ? seg : null;
+    }
+
+    function syncCityUrl(slug, filmSlugValue) {
+      const url = new URL(location.href);
+      url.pathname = `/${slug}`;
+      url.searchParams.delete("city");
+      if (filmSlugValue) url.searchParams.set("film", filmSlugValue);
+      else if (filmSlugValue === null) url.searchParams.delete("film");
+      history.replaceState(history.state, "", url);
+    }
+
     async function initialCity() {
+      const pathCity = cityFromPath();
+      if (pathCity) return pathCity;
       const param = new URL(location.href).searchParams.get("city");
       if (Object.hasOwn(cities, param)) return param;
       try {
@@ -1540,6 +1632,7 @@
           cityCache.set(slug, data);
         }
         if (request !== cityRequest) return;
+        const url = new URL(location.href);
         if ($("sheet").classList.contains("open")) closeSheet();
         clearTimeout(searchTimer);
         state.city = slug;
@@ -1549,13 +1642,14 @@
         state.includeChains = false;
         state.chainNames = new Set(data.cinemas.filter((c) => c.tier === "chain").map((c) => c.name));
         if (userSelected) {
-          const url = new URL(location.href);
-          url.searchParams.set("city", slug);
-          history.replaceState(history.state, "", url);
+          const film = findFilmBySlug(data.films, url.searchParams.get("film"));
+          syncCityUrl(slug, film ? filmSlug(film) : null);
           try { localStorage.setItem("cinesweep_city", slug); } catch { /* Storage is optional. */ }
           trackFilter("city", slug);
+        } else if (url.searchParams.has("city") || url.pathname === "/" || (cityFromPath() && url.pathname !== `/${slug}`)) {
+          syncCityUrl(slug, undefined);
         }
-        document.title = `CineSweep | ${cityMeta().name} cinema screenings`;
+        document.title = `cinesweep | ${cityMeta().name} cinema screenings`;
         for (const button of $("cityStrip").children) {
           const active = button.dataset.city === slug;
           button.classList.toggle("active", active);
@@ -1563,6 +1657,11 @@
           if (active) button.scrollIntoView({ block: "nearest", inline: "nearest" });
         }
         refreshListings();
+        const requestedFilm = new URL(location.href).searchParams.get("film");
+        if (requestedFilm) {
+          const found = findFilmBySlug(data.films, requestedFilm);
+          if (found) openSheet(found.id);
+        }
         if (!pageViewed) {
           trackPageView();
           pageViewed = true;

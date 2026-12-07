@@ -1,0 +1,122 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import { load } from "cheerio";
+import { CITIES } from "../lib/cities.mjs";
+import { buildMeta, cityFromPath, filmSlug, findFilmBySlug, injectMeta } from "../lib/seo.mjs";
+import worker from "../worker.mjs";
+
+const template = await readFile(new URL("../public/index.html", import.meta.url), "utf8");
+const origin = "https://cinesweep.beninthefield.com";
+const city = CITIES.melbourne;
+const film = {
+  id: "the-fox", title: 'The Fox & "<Friends>"', letterboxdRating: 3.6,
+  director: "Dario Russo", year: 2026, cinemas: ["Cameo Cinemas", "Cinema Nova", "Classic Cinemas"],
+  poster: "https://example.com/poster?a=1&b=2",
+};
+
+test("city paths match all eight cities, ignoring case and trailing slashes", () => {
+  for (const slug of ["melbourne", "sydney", "brisbane", "perth", "adelaide", "canberra", "hobart", "darwin"]) {
+    assert.equal(cityFromPath("/" + slug), CITIES[slug]);
+    assert.equal(cityFromPath("/" + slug.toUpperCase() + "/"), CITIES[slug]);
+  }
+  for (const path of ["/", "/unknown", "/api/geo", "/melbourne/film", "/constructor"]) {
+    assert.equal(cityFromPath(path), null);
+  }
+});
+
+test("film slugs prefer exact matches and accept a unique year suffix", () => {
+  const heat = { id: "heat::1995" };
+  const remake = { id: "heat::1986" };
+  assert.equal(filmSlug(film), "the-fox");
+  assert.equal(filmSlug("heat::1995"), "heat-1995");
+  assert.equal(filmSlug(" !THE  Fox! "), "the-fox");
+  assert.equal(findFilmBySlug([film], "the-fox"), film);
+  assert.equal(findFilmBySlug([heat], "heat-1995"), heat);
+  assert.equal(findFilmBySlug([heat], "heat"), heat);
+  assert.equal(findFilmBySlug([heat, remake], "heat"), null);
+  assert.equal(findFilmBySlug([heat, remake], "heat::1995"), heat);
+  const exact = { id: "heat" };
+  assert.equal(findFilmBySlug([heat, exact], "heat"), exact);
+  assert.equal(findFilmBySlug([film], "!!!"), null);
+});
+
+function checkPreview(html, meta) {
+  const $ = load(html);
+  assert.equal($("title").text(), meta.title);
+  assert.equal($('link[rel="canonical"]').attr("href"), meta.canonical);
+  const tags = {
+    description: meta.description, "og:title": meta.title, "og:description": meta.description,
+    "og:url": meta.canonical, "twitter:card": meta.twitterCard,
+    "twitter:title": meta.title, "twitter:description": meta.description,
+    "og:image": meta.ogImage ?? undefined, "twitter:image": meta.ogImage ?? undefined,
+  };
+  for (const [name, value] of Object.entries(tags)) {
+    assert.equal($(`head meta[property="${name}"], head meta[name="${name}"]`).attr("content"), value);
+  }
+}
+
+test("city previews use the clean canonical and a summary card", () => {
+  const meta = buildMeta({ city });
+  assert.deepEqual(meta, {
+    title: "cinesweep | Melbourne cinema screenings",
+    description: "Find independent and arthouse cinema screenings in Melbourne. Compare Letterboxd ratings, browse session times and book direct.",
+    canonical: origin + "/melbourne", ogImage: null, twitterCard: "summary",
+  });
+  checkPreview(injectMeta(template, meta), meta);
+});
+
+test("film previews escape titles and poster URLs and describe the listed cinemas", () => {
+  const meta = buildMeta({ city, film, filmSlugValue: "the-fox" });
+  assert.equal(meta.title, film.title + " (3.60★) | Melbourne screenings on cinesweep");
+  assert.equal(meta.description, "Directed by Dario Russo (2026). Screening in Melbourne at Cameo Cinemas, Cinema Nova and more.");
+  assert.equal(meta.canonical, origin + "/melbourne?film=the-fox");
+  assert.equal(meta.ogImage, film.poster);
+  assert.equal(meta.twitterCard, "summary_large_image");
+  const html = injectMeta(template, meta);
+  assert.ok(html.includes("The Fox &amp; &quot;&lt;Friends&gt;&quot;"));
+  assert.ok(html.includes("a=1&amp;b=2"));
+  checkPreview(html, meta);
+});
+
+function assets(path) {
+  if (path === "/") return new Response(template);
+  if (path === "/data/melbourne.json") return Response.json({ films: [film] });
+  return new Response(null, { status: 404 });
+}
+
+test("worker serves city and film previews for clean and legacy URLs", async () => {
+  const env = { ASSETS: { fetch: req => assets(new URL(req.url).pathname) } };
+  for (const [path, matched] of [
+    ["/melbourne", null], ["/melbourne/", null], ["/melbourne?film=the-fox", film],
+    ["/?city=melbourne&film=the-fox", film], ["/melbourne?film=unknown", null],
+  ]) {
+    const response = await worker.fetch(new Request(origin + path), env);
+    assert.equal(response.status, 200);
+    assert.equal(response.headers.get("content-type"), "text/html; charset=utf-8");
+    checkPreview(await response.text(), buildMeta({ city, film: matched }));
+  }
+  const head = await worker.fetch(new Request(origin + "/melbourne", { method: "HEAD" }), env);
+  assert.equal(head.status, 200);
+  assert.equal(head.body, null);
+});
+
+test("worker records share_click with its listing city", async () => {
+  const points = [];
+  const env = { EVENTS: { writeDataPoint: point => points.push(point) } };
+  const request = new Request(origin + "/api/event", {
+    method: "POST", headers: { "content-type": "application/json", origin },
+    body: JSON.stringify({ event: "share_click", city: "melbourne", film: "The Fox" }),
+  });
+  assert.equal((await worker.fetch(request, env)).status, 204);
+  assert.equal(points.length, 1);
+  assert.deepEqual(points[0].indexes, ["share_click"]);
+  assert.equal(points[0].blobs[12], "melbourne");
+});
+
+test("old hostname redirects permanently with the path and query", async () => {
+  const path = "/melbourne?film=the-fox";
+  const response = await worker.fetch(new Request("https://melbfilmscreenings.beninthefield.com" + path), {});
+  assert.equal(response.status, 301);
+  assert.equal(response.headers.get("location"), origin + path);
+});
