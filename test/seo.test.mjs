@@ -7,7 +7,7 @@ import { buildMeta, cityFromPath, filmSlug, findFilmBySlug, injectMeta } from ".
 import worker from "../worker.mjs";
 
 const template = await readFile(new URL("../public/index.html", import.meta.url), "utf8");
-const origin = "https://cinesweep.beninthefield.com";
+const origin = "https://cinesweep.com";
 const city = CITIES.melbourne;
 const film = {
   id: "the-fox", title: 'The Fox & "<Friends>"', letterboxdRating: 3.6,
@@ -114,9 +114,11 @@ test("worker records share_click with its listing city", async () => {
   assert.equal(points[0].blobs[12], "melbourne");
 });
 
-test("old hostname redirects permanently with the path and query", async () => {
-  const path = "/melbourne?film=the-fox";
-  const response = await worker.fetch(new Request("https://melbfilmscreenings.beninthefield.com" + path), {});
-  assert.equal(response.status, 301);
-  assert.equal(response.headers.get("location"), origin + path);
-});
+for (const host of ["www.cinesweep.com", "cinesweep.beninthefield.com", "melbfilmscreenings.beninthefield.com"]) {
+  test(`worker redirects ${host} permanently with the path and query`, async () => {
+    const path = "/melbourne?film=the-fox&source=shared%20link";
+    const response = await worker.fetch(new Request(`https://${host}${path}`), {});
+    assert.equal(response.status, 301);
+    assert.equal(response.headers.get("location"), origin + path);
+  });
+}

@@ -8,6 +8,14 @@
   },
   "routes": [
     {
+      "pattern": "cinesweep.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.cinesweep.com",
+      "custom_domain": true
+    },
+    {
       "pattern": "cinesweep.beninthefield.com",
       "custom_domain": true
     },

@@ -2,6 +2,12 @@ import { CITIES } from "./lib/cities.mjs";
 
 import { buildMeta, cityFromPath, filmSlug, findFilmBySlug, injectMeta } from "./lib/seo.mjs";
 
+const REDIRECT_HOSTS = new Set([
+  "www.cinesweep.com",
+  "cinesweep.beninthefield.com",
+  "melbfilmscreenings.beninthefield.com",
+]);
+
 function haversineKm(lat1, lon1, lat2, lon2) {
   const R = 6371;
   const toRad = (d) => (d * Math.PI) / 180;
@@ -118,8 +124,8 @@ async function cityPage(request, env, city, rawSlug) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.hostname === "melbfilmscreenings.beninthefield.com") {
-      return Response.redirect(`https://cinesweep.beninthefield.com${url.pathname}${url.search}`, 301);
+    if (REDIRECT_HOSTS.has(url.hostname)) {
+      return Response.redirect(`https://cinesweep.com${url.pathname}${url.search}`, 301);
     }
     const { pathname } = url;
     if (request.method === "GET" && pathname === "/api/geo") {

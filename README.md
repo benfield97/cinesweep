@@ -1,6 +1,6 @@
 # CineSweep
 
-Find independent, arthouse and selected chain screenings across all eight Australian capitals. Browse by city, date or cinema, compare Letterboxd ratings, and book directly with the venue. [Browse screenings](https://cinesweep.beninthefield.com).
+Find independent, arthouse and selected chain screenings across all eight Australian capitals. Browse by city, date or cinema, compare Letterboxd ratings, and book directly with the venue. [Browse screenings](https://cinesweep.com).
 
 ## Coverage
 
