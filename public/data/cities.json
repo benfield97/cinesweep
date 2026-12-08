@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T01:09:50.082Z",
+  "updatedAt": "2026-12-08T01:32:33.676Z",
   "totalCinemas": 200,
-  "totalSessions": 55015,
+  "totalSessions": 54878,
   "cities": [
     {
       "id": "melbourne",
@@ -11,8 +11,8 @@
       "lat": -37.8136,
       "lon": 144.9631,
       "today": "2026-12-08",
-      "totalFilms": 217,
-      "totalSessions": 7528,
+      "totalFilms": 198,
+      "totalSessions": 7487,
       "cinemaCount": 55,
       "dataUrl": "/data/melbourne.json"
     },
@@ -24,8 +24,8 @@
       "lat": -33.8688,
       "lon": 151.2093,
       "today": "2026-12-08",
-      "totalFilms": 229,
-      "totalSessions": 16959,
+      "totalFilms": 176,
+      "totalSessions": 16889,
       "cinemaCount": 44,
       "dataUrl": "/data/sydney.json"
     },
@@ -37,8 +37,8 @@
       "lat": -27.4698,
       "lon": 153.0251,
       "today": "2026-12-08",
-      "totalFilms": 197,
-      "totalSessions": 11871,
+      "totalFilms": 169,
+      "totalSessions": 11762,
       "cinemaCount": 36,
       "dataUrl": "/data/brisbane.json"
     },
@@ -50,8 +50,8 @@
       "lat": -31.9505,
       "lon": 115.8605,
       "today": "2026-12-08",
-      "totalFilms": 225,
-      "totalSessions": 8420,
+      "totalFilms": 197,
+      "totalSessions": 8370,
       "cinemaCount": 28,
       "dataUrl": "/data/perth.json"
     },
@@ -63,8 +63,8 @@
       "lat": -34.9285,
       "lon": 138.6007,
       "today": "2026-12-08",
-      "totalFilms": 163,
-      "totalSessions": 6047,
+      "totalFilms": 140,
+      "totalSessions": 6215,
       "cinemaCount": 19,
       "dataUrl": "/data/adelaide.json"
     },
@@ -76,8 +76,8 @@
       "lat": -35.2809,
       "lon": 149.13,
       "today": "2026-12-08",
-      "totalFilms": 148,
-      "totalSessions": 2733,
+      "totalFilms": 132,
+      "totalSessions": 2693,
       "cinemaCount": 7,
       "dataUrl": "/data/canberra.json"
     },
@@ -89,8 +89,8 @@
       "lat": -42.8821,
       "lon": 147.3272,
       "today": "2026-12-08",
-      "totalFilms": 66,
-      "totalSessions": 1295,
+      "totalFilms": 61,
+      "totalSessions": 1299,
       "cinemaCount": 7,
       "dataUrl": "/data/hobart.json"
     },
@@ -102,8 +102,8 @@
       "lat": -12.4634,
       "lon": 130.8456,
       "today": "2026-12-08",
-      "totalFilms": 41,
-      "totalSessions": 162,
+      "totalFilms": 40,
+      "totalSessions": 163,
       "cinemaCount": 4,
       "dataUrl": "/data/darwin.json"
     }
