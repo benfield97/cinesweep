@@ -160,7 +160,7 @@
     }
 
     .seg button:active, .cinema-toggle:active { transform: scale(0.96); transition-duration: 0ms; }
-    .seg button.active[data-default], #sortSeg button.active, #chainsToggle[aria-pressed="true"] {
+    .seg button.active[data-default], #sortSeg button.active {
       background: none;
       color: var(--ink);
       border-bottom-color: var(--ink);
@@ -897,7 +897,6 @@
 
       <div class="venue-controls">
         <button class="cinema-toggle" id="cinemaToggle" aria-controls="cinemaDrawer" aria-expanded="false">Cinemas</button>
-        <button class="cinema-toggle" id="chainsToggle" aria-pressed="false" hidden>+ chains</button>
       </div>
 
       <div class="sort-group">
@@ -959,8 +958,6 @@
     let pageViewed = false;
     const state = {
       city: null,
-      includeChains: false,
-      chainNames: new Set(),
       data: null,
       era: "all",
       sort: "rating",
@@ -1085,13 +1082,11 @@
     }
 
     function visibleSession(s, cutoff) {
-      return (state.includeChains || !state.chainNames.has(s.cinema)) &&
-        withinRadius(s.cinema) &&
-        isUpcomingSession(s, cutoff);
+      return withinRadius(s.cinema) && isUpcomingSession(s, cutoff);
     }
 
     function visibleCinemas() {
-      const list = state.data.cinemas.filter((c) => (state.includeChains || c.tier !== "chain") && withinRadius(c.name));
+      const list = state.data.cinemas.filter((c) => withinRadius(c.name));
       if (state.userCoords) {
         return [...list].sort((a, b) => (state.cinemaDistances.get(a.name) ?? 9999) - (state.cinemaDistances.get(b.name) ?? 9999));
       }
@@ -1319,14 +1314,14 @@
         }
       }
 
-      // Unfiltered film count per day (same chains setting) so narrowed days read "5 of 41 films"
+      // Unfiltered film count per day so narrowed days read "5 of 41 films"
       const baseCounts = new Map();
       if (hasFlags) {
         const cutoff = cityCutoff(cityMeta().timeZone);
         for (const f of state.data.films) {
           const seenDays = new Set();
           for (const s of f.sessions) {
-            if ((state.includeChains || !state.chainNames.has(s.cinema)) && isUpcomingSession(s, cutoff)) {
+            if (isUpcomingSession(s, cutoff)) {
               seenDays.add(s.date);
             }
           }
@@ -1674,15 +1669,6 @@
       render();
     });
 
-    $("chainsToggle").addEventListener("click", () => {
-      state.includeChains = !state.includeChains;
-      if (!state.includeChains) {
-        for (const name of state.chainNames) state.cinemas.delete(name);
-      }
-      trackFilter("chains", state.includeChains ? "included" : "indie_only");
-      refreshListings();
-    });
-
     let searchTimer;
     $("searchInput").addEventListener("input", (e) => {
       state.search = e.target.value;
@@ -1759,9 +1745,6 @@
       }
       const cinemas = visibleCinemas();
       $("citySubtitle").textContent = `${name} screenings`;
-      $("chainsToggle").hidden = !state.chainNames.size;
-      $("chainsToggle").textContent = `+ ${state.chainNames.size} chains`;
-      $("chainsToggle").setAttribute("aria-pressed", String(state.includeChains));
       $("cinemaGrid").innerHTML = cinemas.map((c) => {
         const km = state.userCoords ? state.cinemaDistances.get(c.name) : undefined;
         const meta = km !== undefined ? `${c.suburb ? `${c.suburb} · ` : ""}${fmtKm(km)}` : c.suburb;
@@ -1829,8 +1812,6 @@
         state.data = data;
         state.date = "all";
         state.cinemas.clear();
-        state.includeChains = false;
-        state.chainNames = new Set(data.cinemas.filter((c) => c.tier === "chain").map((c) => c.name));
         if (userSelected) {
           const film = findFilmBySlug(data.films, url.searchParams.get("film"));
           syncCityUrl(slug, film ? filmSlug(film) : null);
