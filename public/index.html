@@ -1148,7 +1148,8 @@
           : `<span class="entry-score none">-</span>`;
 
       const interestingTags = f.tags.filter((t) =>
-        ["35mm", "70mm", "16mm", "4K", "Double Feature", "Sun Classics", "Q&A", "Live Score", "Restoration"].includes(t)
+        ["35mm", "70mm", "16mm", "4K", "Double Feature", "Sun Classics", "Q&A", "Live Score", "Restoration"].includes(t) ||
+        t.startsWith("Double bill with")
       );
       const tagsHtml = interestingTags.length
         ? `<div class="entry-tags">${interestingTags.slice(0, 2).map((t) => `<span class="entry-tag">${esc(t)}</span>`).join("")}</div>`

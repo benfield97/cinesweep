@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { CITIES, CITY_IDS } from "./lib/cities.mjs";
 import { cleanFilmTitle, stripStudioPrefix, filmKey, cityToday, directorNames, isRepertoryScreening } from "./lib/utils.mjs";
-import { enrichFilms } from "./lib/film-lookup.mjs";
+import { enrichFilms, splitDoubleBills } from "./lib/film-lookup.mjs";
 
 // Existing Melbourne core scrapers (default city = "melbourne")
 import * as astor from "./scrapers/astor.mjs";
@@ -260,7 +260,7 @@ function finalizeCityPayload(cityId, rawFilms, sourceStats, startedAt) {
   const cinemaMeta = new Map();
   let dedupedSessionCount = 0;
 
-  const outputFilms = mergeCityFilms(rawFilms.filter((f) => !f.hidden)).map((f) => {
+  const outputFilms = mergeCityFilms(splitDoubleBills(rawFilms.filter((f) => !f.hidden))).map((f) => {
     f.sessions.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
     dedupedSessionCount += f.sessions.length;
     for (const s of f.sessions) {
