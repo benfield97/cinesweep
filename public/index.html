@@ -1142,12 +1142,9 @@
           : fallbackHtml;
 
 
-      const partScores = (f.parts || []).filter((p) => p.rating != null);
       const scoreHtml =
         f.letterboxdRating !== null
           ? `<span class="entry-score" title="Letterboxd rating">${lbDotsSvg}${f.letterboxdRating.toFixed(2)}</span>`
-          : partScores.length
-          ? `<span class="entry-score" title="Letterboxd ratings">${lbDotsSvg}${partScores.map((p) => p.rating.toFixed(2)).join(" · ")}</span>`
           : `<span class="entry-score none">-</span>`;
 
       const interestingTags = f.tags.filter((t) =>
@@ -1205,18 +1202,16 @@
         return;
       }
 
-      // A double bill sorts by its best-rated film.
-      const bestScore = (f) => f.letterboxdRating ?? Math.max(-1, ...(f.parts || []).map((p) => p.rating ?? -1));
       const sortList = (list) => {
         return [...list].sort((a, b) => {
           if (state.sort === "time") {
             const ta = a.sessions[0].time;
             const tb = b.sessions[0].time;
             if (ta !== tb) return ta.localeCompare(tb);
-            return bestScore(b.film) - bestScore(a.film);
+            return (b.film.letterboxdRating ?? -1) - (a.film.letterboxdRating ?? -1);
           }
-          const ra = bestScore(a.film);
-          const rb = bestScore(b.film);
+          const ra = a.film.letterboxdRating ?? -1;
+          const rb = b.film.letterboxdRating ?? -1;
           if (rb !== ra) return rb - ra;
           return (b.film.letterboxdRatingsCount || 0) - (a.film.letterboxdRatingsCount || 0);
         });
@@ -1323,11 +1318,7 @@
              </a>`
           : f.letterboxdUrl
           ? `<a class="sheet-lb" href="${esc(f.letterboxdUrl)}" target="_blank" rel="noopener"><span>View on Letterboxd</span></a>`
-          : (f.parts || []).filter((p) => p.url).map((p) =>
-              `<a class="sheet-lb" href="${esc(p.url)}" target="_blank" rel="noopener">
-                 ${p.rating != null ? `${lbDotsSvg}<strong>${p.rating.toFixed(2)}</strong>` : ""}
-                 <span>${esc(p.title)} on Letterboxd</span>
-               </a>`).join("");
+          : "";
 
       const today = cityToday(cityMeta().timeZone);
       const sessionsHtml = [...byDay.entries()]
