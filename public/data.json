@@ -7,10 +7,10 @@
     "lat": -37.8136,
     "lon": 144.9631
   },
-  "updatedAt": "2026-12-08T01:32:33.676Z",
+  "updatedAt": "2026-12-08T01:38:15.935Z",
   "today": "2026-12-08",
   "totalFilms": 198,
-  "totalSessions": 7487,
+  "totalSessions": 7491,
   "ratedFilms": 159,
   "cinemas": [
     {
@@ -47,13 +47,13 @@
       "name": "Cinema Nova",
       "suburb": "Carlton",
       "tier": "indie",
-      "sessions": 288
+      "sessions": 290
     },
     {
       "name": "Classic Cinemas",
       "suburb": "Elsternwick",
       "tier": "indie",
-      "sessions": 320
+      "sessions": 323
     },
     {
       "name": "Dromana Drive-In",
@@ -227,7 +227,7 @@
       "name": "Peninsula Cinemas Rosebud",
       "suburb": "Rosebud",
       "tier": "indie",
-      "sessions": 185
+      "sessions": 186
     },
     {
       "name": "Pentridge Cinema",
@@ -281,7 +281,7 @@
       "name": "Sun Theatre",
       "suburb": "Yarraville",
       "tier": "indie",
-      "sessions": 105
+      "sessions": 104
     },
     {
       "name": "Sun Williamstown at Seaworks",
@@ -305,7 +305,7 @@
       "name": "The Kino Cinema Melbourne",
       "suburb": "Melbourne",
       "tier": "indie",
-      "sessions": 315
+      "sessions": 314
     },
     {
       "name": "The Memo Healesville",
@@ -346,144 +346,144 @@
   ],
   "sources": [
     {
+      "name": "HOYTS Cinemas AU",
+      "ok": true,
+      "sessions": 15458,
+      "invalid": 0,
+      "ms": 1259
+    },
+    {
       "name": "Sun Theatre",
       "ok": true,
-      "sessions": 105,
+      "sessions": 104,
       "invalid": 0,
-      "ms": 242
+      "ms": 1764
     },
     {
       "name": "Eclipse Cinema",
       "ok": true,
       "sessions": 130,
       "invalid": 0,
-      "ms": 303
-    },
-    {
-      "name": "HOYTS Cinemas AU",
-      "ok": true,
-      "sessions": 15458,
-      "invalid": 0,
-      "ms": 1247
+      "ms": 1795
     },
     {
       "name": "Thornbury Picture House",
       "ok": true,
       "sessions": 43,
       "invalid": 0,
-      "ms": 2091
+      "ms": 1887
     },
     {
       "name": "Canberra Indies",
       "ok": true,
-      "sessions": 350,
+      "sessions": 349,
       "invalid": 0,
-      "ms": 2363
+      "ms": 2413
     },
     {
       "name": "The Astor Theatre",
       "ok": true,
       "sessions": 34,
       "invalid": 0,
-      "ms": 3455
-    },
-    {
-      "name": "Darwin Cinemas",
-      "ok": true,
-      "sessions": 164,
-      "invalid": 0,
-      "ms": 3600
+      "ms": 3349
     },
     {
       "name": "Hobart Cinemas",
       "ok": true,
       "sessions": 1314,
       "invalid": 0,
-      "ms": 3945
-    },
-    {
-      "name": "Reading Cinemas AU",
-      "ok": true,
-      "sessions": 3499,
-      "invalid": 0,
-      "ms": 4584
+      "ms": 3558
     },
     {
       "name": "Lido / Classic / Cameo",
       "ok": true,
       "sessions": 804,
       "invalid": 0,
-      "ms": 4569
+      "ms": 3720
+    },
+    {
+      "name": "Darwin Cinemas",
+      "ok": true,
+      "sessions": 164,
+      "invalid": 0,
+      "ms": 3793
     },
     {
       "name": "Sydney Indies",
       "ok": true,
       "sessions": 1211,
       "invalid": 0,
-      "ms": 5888
+      "ms": 4537
     },
     {
-      "name": "Event / BCC Cinemas AU",
+      "name": "Reading Cinemas AU",
       "ok": true,
-      "sessions": 15073,
+      "sessions": 3499,
       "invalid": 0,
-      "ms": 7133
+      "ms": 5419
     },
     {
       "name": "Dendy Cinemas AU",
       "ok": true,
       "sessions": 3346,
       "invalid": 0,
-      "ms": 7420
+      "ms": 6113
+    },
+    {
+      "name": "Event / BCC Cinemas AU",
+      "ok": true,
+      "sessions": 15226,
+      "invalid": 0,
+      "ms": 7046
     },
     {
       "name": "ACMI",
       "ok": true,
       "sessions": 26,
       "invalid": 0,
-      "ms": 8956
-    },
-    {
-      "name": "Palace Cinemas AU",
-      "ok": true,
-      "sessions": 5898,
-      "invalid": 0,
-      "ms": 9673
+      "ms": 9268
     },
     {
       "name": "Cinema Nova",
       "ok": true,
       "sessions": 519,
       "invalid": 0,
-      "ms": 9754
+      "ms": 9391
+    },
+    {
+      "name": "Palace Cinemas AU",
+      "ok": true,
+      "sessions": 5896,
+      "invalid": 0,
+      "ms": 9925
     },
     {
       "name": "Perth Indies",
       "ok": true,
       "sessions": 1160,
       "invalid": 0,
-      "ms": 10990
+      "ms": 10509
     },
     {
       "name": "Brisbane Indies",
       "ok": true,
       "sessions": 2089,
       "invalid": 0,
-      "ms": 28599
+      "ms": 25033
     },
     {
       "name": "Adelaide Indies",
       "ok": true,
-      "sessions": 2522,
+      "sessions": 2552,
       "invalid": 0,
-      "ms": 69599
+      "ms": 59007
     },
     {
       "name": "Melbourne Extras",
       "ok": true,
       "sessions": 3525,
       "invalid": 0,
-      "ms": 156983
+      "ms": 155419
     }
   ],
   "films": [
@@ -501,7 +501,7 @@
       "synopsis": "Rated M\n\nThirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=HvW_N5p1q44",
       "letterboxdRating": 4.6,
-      "letterboxdRatingsCount": 1411736,
+      "letterboxdRatingsCount": 1412207,
       "letterboxdUrl": "https://letterboxd.com/film/you-can-see-everything/",
       "tags": [
         "OCaptions",
@@ -1074,14 +1074,6 @@
           "date": "2026-12-08",
           "time": "20:45",
           "bookingUrl": "https://www.classiccinemas.com.au/tickets?c=0000000002&s=135893",
-          "tags": []
-        },
-        {
-          "cinema": "The Kino Cinema Melbourne",
-          "suburb": "Melbourne",
-          "date": "2026-12-08",
-          "time": "23:20",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=300&session=277881",
           "tags": []
         },
         {
@@ -5572,39 +5564,6 @@
       ]
     },
     {
-      "id": "the-lord-of-the-rings::2001",
-      "title": "The Lord of the Rings: The Fellowship of the Ring",
-      "year": 2001,
-      "director": "Peter Jackson",
-      "runtime": 179,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/3t/vq/0u/m6/1tX9ZlgVvWjAQhMs1vAfsYpi7VK-0-600-0-900-crop.jpg?v=30bbb824e1",
-      "genres": [
-        "Adventure",
-        "Action",
-        "Fantasy"
-      ],
-      "tagline": "One ring to rule them all.",
-      "synopsis": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/_nZdmwHrcnw?rel=0&wmode=transparent",
-      "letterboxdRating": 4.39,
-      "letterboxdRatingsCount": 3449618,
-      "letterboxdUrl": "https://letterboxd.com/film/the-lord-of-the-rings-the-fellowship-of-the-ring/",
-      "tags": [],
-      "cinemas": [
-        "The Astor Theatre"
-      ],
-      "sessions": [
-        {
-          "cinema": "The Astor Theatre",
-          "suburb": "St Kilda",
-          "date": "2026-12-27",
-          "time": "11:00",
-          "bookingUrl": "https://www.astortheatre.net.au/sessions/2026-12-27-1100",
-          "tags": []
-        }
-      ]
-    },
-    {
       "id": "dune-part-two",
       "title": "Dune: Part Two",
       "year": 2024,
@@ -5717,7 +5676,7 @@
       "synopsis": "Rated M\n\nAfter her baby brother is abducted by a murder of crows, headstrong teenager Prue McKeel launches a desperate rescue mission into an enchanted forest hidden just beyond Portland, Ore. Joined by a hapless but loyal classmate, Prue risks it all as she navigates a world of bandits, talking animals and powerful figures driven by grief and ambition.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/6NuAcvRr_vU?si=oIv9FrugQYphYyrn",
       "letterboxdRating": 4.36,
-      "letterboxdRatingsCount": 695089,
+      "letterboxdRatingsCount": 695145,
       "letterboxdUrl": "https://letterboxd.com/film/wildwood-2026/",
       "tags": [
         "CC & AD",
@@ -6206,7 +6165,7 @@
       "synopsis": "Defy the Gods.\n\nIn a visionary reimagining of Homer’s timeless epic, Academy Award-winning auteur Christopher Nolan brings a masterful fusion of myth and spectacle in THE ODYSSEY. Starring Matt Damon as the indomitable Odysseus, this highly anticipated adaptation chronicles the hero’s treacherous journey home after the Trojan War.\n\nWith a gripping ensemble of talent, Nolan crafts a mesmerizing tale of survival, sacrifice, and defiance. Joining Damon in this star-studded cast are Tom Holland as Telemachus, Anne Hathaway as Penelope, Zendaya as Athena, and Robert Pattinson as Antinous. Charlize Theron, Lupita Nyong’o, Jon Bernthal, and Mia Goth round out the A-list ensemble.\n\nAfter the dust of the Trojan War has settled, Odysseus (Damon), the legendary king of Ithaca, embarks on a perilous odyssey across the seas to reunite with his beloved wife, Penelope, and son, Telemachus. But the gods of Olympus - led by the vengeful Poseidon - have other plans, and each step he takes brings him deeper into a world where the boundaries between man and myth blur. Torn between loyalty, love, and vengeance, Odysseus must confront not only the supernatural horrors that lurk at every turn but also the depths of his own soul.\n\nWith breathtaking visuals, relentless pacing, and Nolan’s signature exploration of the human condition, THE ODYSSEY is a cinematic tour de force and a journey through the ancient world that is as audacious and ambitious as the hero at its centre.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/a47TqJCIjD8",
       "letterboxdRating": 4.33,
-      "letterboxdRatingsCount": 4993984,
+      "letterboxdRatingsCount": 4993980,
       "letterboxdUrl": "https://letterboxd.com/film/the-odyssey-2026/",
       "tags": [
         "70mm",
@@ -6553,7 +6512,7 @@
       ]
     },
     {
-      "id": "look-back::2026",
+      "id": "look-back",
       "title": "Look Back",
       "year": 2024,
       "director": "Kiyotaka Oshiyama",
@@ -6567,7 +6526,7 @@
       "synopsis": "Palme d’Or-winning director Koreeda Hirokazu (‘Shoplifters’, ’Like Father Like Son’, ‘The Truth’) brings his signature humanism to LOOK BACK, a deeply moving adaptation of Tatsuki Fujimoto’s acclaimed 'one-shot' manga about the wild emotional swings of childhood friendship, and the process of finding your voice through art.\n\nNorthern Japan. Fourth-grader Fujino enjoys the admiration of her classmates, who delight in the four-panel comics she publishes in the school newspaper. But her confidence is shaken when Kyōmoto – a reclusive classmate whose social anxiety keeps her from attending school - begins submitting work of extraordinary and superior skill. What starts as quiet rivalry soon evolves into a profound creative partnership, bound by a shared devotion to illustration. As they grow together - and eventually apart - their journey traces the fragile interplay of connection, ambition and regret...\n\nShot entirely on 35mm over the course of a year in Nikaho – Fujimoto's own hometown, in the shadow of majestic Mount Chōkai – LOOK BACK follows the seasons as faithfully as its heroines follow their pens: snow and cherry blossoms, summer rice paddies, autumn harvests; the richly grained images give every frame the warmth of treasured photographs. The lead actresses spent four months learning to draw before cameras rolled, conveying a devotion felt in every scratch of pen on paper. Their younger counterparts, real-life classmates cast from a national search, are equally captivating as the characters in their primary school years.\n\nHailed as one of Koreeda’s finest films after its Venice premiere, where it collected five prizes (including the prestigious SIGNIS Award), LOOK BACK builds to a final, breathtaking flourish of artistry. A luminous ode to friendship and the creative spirit, it serves as a reminder to cherish the people who push us forward, and to savour those shared days while they last.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/nKmD2WjnV9g",
       "letterboxdRating": 4.28,
-      "letterboxdRatingsCount": 560497,
+      "letterboxdRatingsCount": 560499,
       "letterboxdUrl": "https://letterboxd.com/film/look-back-2024/",
       "tags": [],
       "cinemas": [
@@ -8836,7 +8795,7 @@
       "synopsis": "Rated MA15+\n\nShortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter island by their bureau chief, MJ (Steve Buscemi). Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students (Mariana di Girolamo and Ailín Salas) threatens to send everyone’s trip to this remote paradise sideways.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/U3aeVKrTpeU",
       "letterboxdRating": 4.14,
-      "letterboxdRatingsCount": 409876,
+      "letterboxdRatingsCount": 409957,
       "letterboxdUrl": "https://letterboxd.com/film/wild-horse-nine/",
       "tags": [
         "Bubs",
@@ -11266,330 +11225,6 @@
       ]
     },
     {
-      "id": "godzilla-minus-zero::2026",
-      "title": "Godzilla Minus One",
-      "year": 2023,
-      "director": "Takashi Yamazaki",
-      "runtime": 135,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/5/7/0/6/845706-godzilla-minus-one-0-600-0-900-crop.jpg?v=77a601d6de",
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Action"
-      ],
-      "tagline": "Live and Fight. Survive and Resist.",
-      "synopsis": "GODZILLA MINUS ZERO picks up in 1949, two years after the tumultuous events of Godzilla Minus One, and continues the story of the Shikishima family as they face an all-new calamity. \n\nAdditionally confirmed out of CinemaCon, Ryunosuke Kamiki, the hero who faced Godzilla’s terror in Godzilla Minus One, returns as Koichi Shikishima, and is joined by Minami Hamabe as Noriko Oishi, who miraculously survived Godzilla’s first attack on Tokyo.\n\nFans can look forward to seeing Godzilla presented to all new terrifying heights, making GODZILLA MINUS ZERO in a true cinematic event not to be missed.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/YYB5NBB8pTs",
-      "letterboxdRating": 4.08,
-      "letterboxdRatingsCount": 1128821,
-      "letterboxdUrl": "https://letterboxd.com/film/godzilla-minus-one/",
-      "tags": [
-        "D-BOX",
-        "AD"
-      ],
-      "cinemas": [
-        "Cinema Nova",
-        "Hoyts Eastland",
-        "Hoyts Highpoint",
-        "Hoyts Melbourne Central",
-        "Hoyts Northland",
-        "Hoyts The District Docklands",
-        "Pentridge Cinema",
-        "Reading Cinemas Burwood",
-        "The Astor Theatre"
-      ],
-      "sessions": [
-        {
-          "cinema": "Hoyts Northland",
-          "suburb": "Preston",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=NORTHL&sessionId=435288",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Melbourne Central",
-          "suburb": "Melbourne",
-          "date": "2026-12-08",
-          "time": "13:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=MCECIN&sessionId=404814",
-          "tags": [
-            "D-BOX"
-          ]
-        },
-        {
-          "cinema": "Hoyts Eastland",
-          "suburb": "Ringwood",
-          "date": "2026-12-08",
-          "time": "13:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=EASTLN&sessionId=454818",
-          "tags": [
-            "D-BOX"
-          ]
-        },
-        {
-          "cinema": "Hoyts The District Docklands",
-          "suburb": "Docklands",
-          "date": "2026-12-08",
-          "time": "15:10",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=DOCCIN&sessionId=162757",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Burwood",
-          "suburb": "Burwood",
-          "date": "2026-12-08",
-          "time": "16:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/Burwood/sessions/78041/10528",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Hoyts The District Docklands",
-          "suburb": "Docklands",
-          "date": "2026-12-08",
-          "time": "18:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=DOCCIN&sessionId=162764",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Highpoint",
-          "suburb": "Maribyrnong",
-          "date": "2026-12-08",
-          "time": "18:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=HIGPNT&sessionId=555021",
-          "tags": [
-            "D-BOX"
-          ]
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-09",
-          "time": "08:00",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150663",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Northland",
-          "suburb": "Preston",
-          "date": "2026-12-09",
-          "time": "10:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=NORTHL&sessionId=435336",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Eastland",
-          "suburb": "Ringwood",
-          "date": "2026-12-09",
-          "time": "12:30",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=EASTLN&sessionId=454819",
-          "tags": [
-            "D-BOX"
-          ]
-        },
-        {
-          "cinema": "Hoyts The District Docklands",
-          "suburb": "Docklands",
-          "date": "2026-12-09",
-          "time": "15:10",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=DOCCIN&sessionId=162793",
-          "tags": []
-        },
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-09",
-          "time": "15:45",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427442",
-          "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Burwood",
-          "suburb": "Burwood",
-          "date": "2026-12-09",
-          "time": "16:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/Burwood/sessions/77950/10528",
-          "tags": [
-            "AD"
-          ]
-        },
-        {
-          "cinema": "Hoyts The District Docklands",
-          "suburb": "Docklands",
-          "date": "2026-12-09",
-          "time": "18:10",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=DOCCIN&sessionId=162800",
-          "tags": []
-        },
-        {
-          "cinema": "Hoyts Highpoint",
-          "suburb": "Maribyrnong",
-          "date": "2026-12-09",
-          "time": "18:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=HIGPNT&sessionId=555093",
-          "tags": [
-            "D-BOX"
-          ]
-        },
-        {
-          "cinema": "Hoyts Melbourne Central",
-          "suburb": "Melbourne",
-          "date": "2026-12-09",
-          "time": "21:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=MCECIN&sessionId=404813",
-          "tags": [
-            "D-BOX"
-          ]
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-10",
-          "time": "08:00",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150728",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-10",
-          "time": "23:15",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150914",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-11",
-          "time": "07:45",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150865",
-          "tags": []
-        },
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-11",
-          "time": "20:40",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427632",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-11",
-          "time": "22:40",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150983",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-12",
-          "time": "07:45",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150932",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-12",
-          "time": "22:40",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150989",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-13",
-          "time": "07:45",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150992",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-13",
-          "time": "21:45",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151105",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-14",
-          "time": "07:45",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151049",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-14",
-          "time": "23:15",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151111",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-15",
-          "time": "07:45",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151114",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-15",
-          "time": "22:40",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151191",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-16",
-          "time": "07:45",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151189",
-          "tags": []
-        },
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-16",
-          "time": "20:40",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427632",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-17",
-          "time": "07:50",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151248",
-          "tags": []
-        },
-        {
-          "cinema": "The Astor Theatre",
-          "suburb": "St Kilda",
-          "date": "2026-12-19",
-          "time": "19:00",
-          "bookingUrl": "https://www.astortheatre.net.au/sessions/2026-12-19-000-2",
-          "tags": []
-        },
-        {
-          "cinema": "The Astor Theatre",
-          "suburb": "St Kilda",
-          "date": "2026-12-20",
-          "time": "06:00",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=180&session=6761",
-          "tags": []
-        }
-      ]
-    },
-    {
       "id": "angel-s-egg",
       "title": "Angel's Egg",
       "year": 1985,
@@ -11660,12 +11295,12 @@
       "synopsis": "Straight from an acclaimed festival run, Academy Award nominated writer-director Jesse Eisenberg’s (A Real Pain) hilarious musical comedy, THE DEBUT is a witty and ludicrously invigorating exploration of art, identity and reinvention, celebrating the liberating art of performance while also taking aim at those who take their passion way, way too far. With Julianne Moore delivering a showstopping performance that firmly places her as one of the frontrunners of this year’s Best Actress conversation.\n\nMona Friedman (Academy Award winner Julianne Moore) a meek, unassuming housewife begins to feel forlorn and sidelined in her life, as her children graduate school and her husband becomes increasingly distant. When the opportunity arises to audition for a small community theatre, she jumps at the chance and is unexpectedly cast in the production. Warmly welcomed by the community, Mona begins to delve into the realm of acting and performance. Under the tutelage of domineering theatre director Jerry (Academy Award nominee Paul Giamatti) who sees a spark and begins to push her to test the limits of what she can bring to the role, Mona slowly begins to transform into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role.\n\nA wildly funny and unexpectedly moving portrait of freedom and embracing the challenges of finding one’s voice and power to be who you want to be, THE DEBUT is performed with such breathtaking commitment that watching it becomes its own kind of theatrical high. Moore gives one of the most defined, convincing turns in her already illustrious career, with her nuanced performance giving an unmatched emotional depth and authenticity to Mona and all those who struggle with finding their own voice.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/bFxFy35-DCE",
       "letterboxdRating": 4.06,
-      "letterboxdRatingsCount": 17530,
+      "letterboxdRatingsCount": 17531,
       "letterboxdUrl": "https://letterboxd.com/film/the-debut-2026/",
       "tags": [
         "Preview",
-        "SPECEVENT",
         "Rooftop",
+        "SPECEVENT",
         "Event",
         "Special Event",
         "SPECIAL EVENT"
@@ -12118,7 +11753,7 @@
       "synopsis": "Welcome to a brand new Brand New Day.\n\nAfter a historic, record-breaking theatrical run, Sony Pictures’ Spider-Man: Brand New Day returns to cinemas for an exclusive theatrical re-release beginning December 3.\n\nThe film will be an extended cut titled Spider-Man: (Brand New) Brand New Day and will feature new scenes, including one with Rosario Dawson as the Night Nurse, along with a couple more surprises, offering audiences even more to discover when Peter Parker returns to the big screen.\n\nTom Holland returns as the web-slinging fan favourite hero in Sony and Marvel Studios’ highly anticipated SPIDER-MAN: BRAND NEW DAY, directed by Destin Daniel Cretton. The action-packed new instalment features a dynamic ensemble cast including Zendaya, Jacob Batalon, Mark Ruffalo, Jon Bernthal, and Florence Pugh alongside MCU newcomers Sadie Sink (Stranger Things), Liza Colón-Zayas (The Bear), Tramell Tillman (Severance) and Marvin Jones III (Spider-Man: Into the Spider-Verse).\n\nFollowing the events of Spider-Man: No Way Home (2021), the film finds Peter Parker (Holland) navigating a lonely new reality after the world has forgotten his identity. Determined to embrace a true “brand new day,” Peter focuses on being a friendly neighbourhood Spider-Man while struggling with the emotional cost of his sacrifice. However, moving forward proves difficult as echoes of his past and new threats begin to surface in New York City.\n\nSPIDER-MAN: BRAND NEW DAY promises a more grounded yet emotionally charged chapter in Peter Parker’s journey. As he redefines what it means to be a hero without the safety net of friends, mentors, or a secret identity, Peter must decide who he is when no one is watching.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/Tt5F0DQoWJA?si=YOYPGjk87i6C7HF1",
       "letterboxdRating": 4.02,
-      "letterboxdRatingsCount": 4982020,
+      "letterboxdRatingsCount": 4982335,
       "letterboxdUrl": "https://letterboxd.com/film/spider-man-brand-new-day/",
       "tags": [
         "ScreenX",
@@ -13022,7 +12657,7 @@
     {
       "id": "it-was-just-an-accident::rep",
       "title": "It Was Just an Accident",
-      "year": 2025,
+      "year": null,
       "director": "Jafar Panahi",
       "runtime": 103,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/3/3/4/9/8/1333498-it-was-just-an-accident-0-600-0-900-crop.jpg?v=d1e92cf746",
@@ -13036,7 +12671,7 @@
       "synopsis": "Jafar Panahi's Palme d'Or-winning \"It Was Just an Accident\" screens at ACMI. One late-night sound stirs a mechanic's buried trauma. Book your tickets now.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/9oHw2ubyWE4?rel=0&wmode=transparent",
       "letterboxdRating": 4,
-      "letterboxdRatingsCount": 356020,
+      "letterboxdRatingsCount": 356017,
       "letterboxdUrl": "https://letterboxd.com/film/it-was-just-an-accident/",
       "tags": [],
       "cinemas": [
@@ -13088,6 +12723,339 @@
           "date": "2026-12-14",
           "time": "03:20",
           "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=180&session=6733",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "godzilla-minus-zero::2026",
+      "title": "Godzilla Minus Zero",
+      "year": 2026,
+      "director": "Takashi Yamazaki",
+      "runtime": 135,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/6/6/8/4/1266684-godzilla-minus-zero-0-600-0-900-crop.jpg?v=38989be61d",
+      "genres": [
+        "Action",
+        "Horror",
+        "Science Fiction"
+      ],
+      "tagline": "There is no third time. Everything ends here.",
+      "synopsis": "GODZILLA MINUS ZERO picks up in 1949, two years after the tumultuous events of Godzilla Minus One, and continues the story of the Shikishima family as they face an all-new calamity. \n\nAdditionally confirmed out of CinemaCon, Ryunosuke Kamiki, the hero who faced Godzilla’s terror in Godzilla Minus One, returns as Koichi Shikishima, and is joined by Minami Hamabe as Noriko Oishi, who miraculously survived Godzilla’s first attack on Tokyo.\n\nFans can look forward to seeing Godzilla presented to all new terrifying heights, making GODZILLA MINUS ZERO in a true cinematic event not to be missed.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/YYB5NBB8pTs",
+      "letterboxdRating": 3.97,
+      "letterboxdRatingsCount": 453371,
+      "letterboxdUrl": "https://letterboxd.com/film/godzilla-minus-zero/",
+      "tags": [
+        "D-BOX",
+        "AD"
+      ],
+      "cinemas": [
+        "Cinema Nova",
+        "FOMO Cinemas",
+        "Hoyts Eastland",
+        "Hoyts Highpoint",
+        "Hoyts Melbourne Central",
+        "Hoyts Northland",
+        "Hoyts The District Docklands",
+        "Pentridge Cinema",
+        "Reading Cinemas Burwood",
+        "The Astor Theatre"
+      ],
+      "sessions": [
+        {
+          "cinema": "Hoyts Northland",
+          "suburb": "Preston",
+          "date": "2026-12-08",
+          "time": "10:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=NORTHL&sessionId=435288",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Melbourne Central",
+          "suburb": "Melbourne",
+          "date": "2026-12-08",
+          "time": "13:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=MCECIN&sessionId=404814",
+          "tags": [
+            "D-BOX"
+          ]
+        },
+        {
+          "cinema": "Hoyts Eastland",
+          "suburb": "Ringwood",
+          "date": "2026-12-08",
+          "time": "13:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=EASTLN&sessionId=454818",
+          "tags": [
+            "D-BOX"
+          ]
+        },
+        {
+          "cinema": "Hoyts The District Docklands",
+          "suburb": "Docklands",
+          "date": "2026-12-08",
+          "time": "15:10",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=DOCCIN&sessionId=162757",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Burwood",
+          "suburb": "Burwood",
+          "date": "2026-12-08",
+          "time": "16:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/Burwood/sessions/78041/10528",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Hoyts The District Docklands",
+          "suburb": "Docklands",
+          "date": "2026-12-08",
+          "time": "18:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=DOCCIN&sessionId=162764",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Highpoint",
+          "suburb": "Maribyrnong",
+          "date": "2026-12-08",
+          "time": "18:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=HIGPNT&sessionId=555021",
+          "tags": [
+            "D-BOX"
+          ]
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-09",
+          "time": "08:00",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150663",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Northland",
+          "suburb": "Preston",
+          "date": "2026-12-09",
+          "time": "10:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=NORTHL&sessionId=435336",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Eastland",
+          "suburb": "Ringwood",
+          "date": "2026-12-09",
+          "time": "12:30",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=EASTLN&sessionId=454819",
+          "tags": [
+            "D-BOX"
+          ]
+        },
+        {
+          "cinema": "Hoyts The District Docklands",
+          "suburb": "Docklands",
+          "date": "2026-12-09",
+          "time": "15:10",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=DOCCIN&sessionId=162793",
+          "tags": []
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-09",
+          "time": "15:45",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427442",
+          "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Burwood",
+          "suburb": "Burwood",
+          "date": "2026-12-09",
+          "time": "16:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/Burwood/sessions/77950/10528",
+          "tags": [
+            "AD"
+          ]
+        },
+        {
+          "cinema": "Hoyts The District Docklands",
+          "suburb": "Docklands",
+          "date": "2026-12-09",
+          "time": "18:10",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=DOCCIN&sessionId=162800",
+          "tags": []
+        },
+        {
+          "cinema": "Hoyts Highpoint",
+          "suburb": "Maribyrnong",
+          "date": "2026-12-09",
+          "time": "18:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=HIGPNT&sessionId=555093",
+          "tags": [
+            "D-BOX"
+          ]
+        },
+        {
+          "cinema": "Hoyts Melbourne Central",
+          "suburb": "Melbourne",
+          "date": "2026-12-09",
+          "time": "21:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=MCECIN&sessionId=404813",
+          "tags": [
+            "D-BOX"
+          ]
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-10",
+          "time": "08:00",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150728",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-10",
+          "time": "23:15",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150914",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-11",
+          "time": "07:45",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150865",
+          "tags": []
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-11",
+          "time": "20:40",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427632",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-11",
+          "time": "22:40",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150983",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-12",
+          "time": "07:45",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150932",
+          "tags": []
+        },
+        {
+          "cinema": "FOMO Cinemas",
+          "suburb": "Brunswick East",
+          "date": "2026-12-12",
+          "time": "10:50",
+          "bookingUrl": "https://fomocinemas.com.au/movie-details/0001000670/Godzilla%20Minus%20Zero%20-%20Subbed?sessionId=34098",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-12",
+          "time": "22:40",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150989",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-13",
+          "time": "07:45",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150992",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-13",
+          "time": "21:45",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151105",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-14",
+          "time": "07:45",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151049",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-14",
+          "time": "23:15",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151111",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-15",
+          "time": "07:45",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151114",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-15",
+          "time": "22:40",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151191",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-16",
+          "time": "07:45",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151189",
+          "tags": []
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-16",
+          "time": "20:40",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427632",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-17",
+          "time": "07:50",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=151248",
+          "tags": []
+        },
+        {
+          "cinema": "The Astor Theatre",
+          "suburb": "St Kilda",
+          "date": "2026-12-19",
+          "time": "19:00",
+          "bookingUrl": "https://www.astortheatre.net.au/sessions/2026-12-19-000-2",
+          "tags": []
+        },
+        {
+          "cinema": "The Astor Theatre",
+          "suburb": "St Kilda",
+          "date": "2026-12-20",
+          "time": "06:00",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=180&session=6761",
           "tags": []
         }
       ]
@@ -13150,39 +13118,6 @@
           "tags": [
             "RETRO"
           ]
-        }
-      ]
-    },
-    {
-      "id": "godzilla-minus-zero-subbed",
-      "title": "Godzilla Minus Zero",
-      "year": 2026,
-      "director": "Takashi Yamazaki",
-      "runtime": 135,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/6/6/8/4/1266684-godzilla-minus-zero-0-600-0-900-crop.jpg?v=38989be61d",
-      "genres": [
-        "Action",
-        "Horror",
-        "Science Fiction"
-      ],
-      "tagline": "There is no third time. Everything ends here.",
-      "synopsis": "Rated M\n\nWar reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/XbWoyfA44qA?rel=0&wmode=transparent",
-      "letterboxdRating": 3.97,
-      "letterboxdRatingsCount": 453383,
-      "letterboxdUrl": "https://letterboxd.com/film/godzilla-minus-zero/",
-      "tags": [],
-      "cinemas": [
-        "FOMO Cinemas"
-      ],
-      "sessions": [
-        {
-          "cinema": "FOMO Cinemas",
-          "suburb": "Brunswick East",
-          "date": "2026-12-12",
-          "time": "10:50",
-          "bookingUrl": "https://fomocinemas.com.au/movie-details/0001000670/Godzilla%20Minus%20Zero%20-%20Subbed?sessionId=34098",
-          "tags": []
         }
       ]
     },
@@ -13279,6 +13214,55 @@
           "date": "2026-12-16",
           "time": "18:45",
           "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=423529",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sense-and-sensibility::2026",
+      "title": "Sense and Sensibility",
+      "year": 2026,
+      "director": "Georgia Oakley",
+      "runtime": 131,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/7/9/9/0/1/1379901-sense-and-sensibility-2026-0-600-0-900-crop.jpg?v=b5907f1c8c",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "tagline": "No one knows your heart like a sister.",
+      "synopsis": "No one knows your heart like a sister.\n\nFrom BAFTA nominated director Georgia Oakley (Blue Jean), comes the adaptation of Jane Austen’s beloved novel, SENSE AND SENSIBILITY, a sweeping period drama that follows three sisters’ experiences of love, loss and heartbreak.\n\nFollowing the death of their father, the Dashwood sisters; the sensible and prudent Elinor, the romantic and passionate Marianne, and the young Margaret, and their mother are left financially destitute, when their family estate, Norland Park, is left to their half-brother John on the basis of a law that limits the transfer of property to male heirs. Although he is instructed to take care of his sisters, John is dissuaded of his duty by his greedy wife and they are forced to move to Barton Cottage in rural Devonshire, offered to them by a generous relative Sir John Middleton.\n\nBefore leaving Norland, Elinor forms a quiet connection to Edward Ferrars, the brother of John’s wife, but they are separated when she moves and discovers his prior engagement to Lucy Steele. While Marianne struggles with her romantic aspirations when she must choose between the young and attractive John Willoughby and the older and sensible Colonel Brandon.\n\nFeaturing an outstanding lead cast, including Golden Globe nominee Daisy Edgar-Jones (Normal People) as Elinor, Esmé Creed-Miles (Hanna) as Marianne, BAFTA nominee George MacKay (1917) as Edward, Golden Globe nominee Caitríona Balfe (Outlander) as Mrs. Dashwood and BAFTA winner Fiona Shaw (Killing Eve) as Mrs. Jennings, SENSE AND SENSIBILITY artfully explores the contention between living by your head or by your heart, showcasing that by having a balance of both rational thought (sense) and genuine feeling (sensibility) one will live a truly content life.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/XPas2JTqspE",
+      "letterboxdRating": 3.95,
+      "letterboxdRatingsCount": 332229,
+      "letterboxdUrl": "https://letterboxd.com/film/sense-and-sensibility-2026/",
+      "tags": [],
+      "cinemas": [
+        "Palace Balwyn Cinema",
+        "Pentridge Cinema"
+      ],
+      "sessions": [
+        {
+          "cinema": "Palace Balwyn Cinema",
+          "suburb": "Balwyn",
+          "date": "2026-12-09",
+          "time": "05:00",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=100&session=396632",
+          "tags": []
+        },
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-09",
+          "time": "21:45",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150773",
+          "tags": []
+        },
+        {
+          "cinema": "Palace Balwyn Cinema",
+          "suburb": "Balwyn",
+          "date": "2026-12-10",
+          "time": "05:00",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=100&session=396673",
           "tags": []
         }
       ]
@@ -22052,7 +22036,7 @@
     {
       "id": "dune",
       "title": "Dune",
-      "year": 2021,
+      "year": null,
       "director": "Denis Villeneuve",
       "runtime": 155,
       "poster": "https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751",
@@ -22064,7 +22048,7 @@
       "synopsis": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence-a commodity capable of unlocking humanity's greatest potential-only those who can conquer their fear will survive.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Cltyas8Lt2A?rel=0&wmode=transparent",
       "letterboxdRating": 3.9,
-      "letterboxdRatingsCount": 4757573,
+      "letterboxdRatingsCount": 4757452,
       "letterboxdUrl": "https://letterboxd.com/film/dune-2021/",
       "tags": [
         "IMAX",
@@ -22181,19 +22165,19 @@
       ]
     },
     {
-      "id": "sense-and-sensibility::2026",
+      "id": "sense-and-sensibility",
       "title": "Sense and Sensibility",
       "year": 1995,
       "director": "Ang Lee",
-      "runtime": 131,
+      "runtime": 136,
       "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/2/3/2/49232-sense-and-sensibility-0-600-0-900-crop.jpg?v=15cebc0b43",
       "genres": [
         "Drama",
         "Romance"
       ],
       "tagline": "Lose your heart and come to your senses.",
-      "synopsis": "No one knows your heart like a sister.\n\nFrom BAFTA nominated director Georgia Oakley (Blue Jean), comes the adaptation of Jane Austen’s beloved novel, SENSE AND SENSIBILITY, a sweeping period drama that follows three sisters’ experiences of love, loss and heartbreak.\n\nFollowing the death of their father, the Dashwood sisters; the sensible and prudent Elinor, the romantic and passionate Marianne, and the young Margaret, and their mother are left financially destitute, when their family estate, Norland Park, is left to their half-brother John on the basis of a law that limits the transfer of property to male heirs. Although he is instructed to take care of his sisters, John is dissuaded of his duty by his greedy wife and they are forced to move to Barton Cottage in rural Devonshire, offered to them by a generous relative Sir John Middleton.\n\nBefore leaving Norland, Elinor forms a quiet connection to Edward Ferrars, the brother of John’s wife, but they are separated when she moves and discovers his prior engagement to Lucy Steele. While Marianne struggles with her romantic aspirations when she must choose between the young and attractive John Willoughby and the older and sensible Colonel Brandon.\n\nFeaturing an outstanding lead cast, including Golden Globe nominee Daisy Edgar-Jones (Normal People) as Elinor, Esmé Creed-Miles (Hanna) as Marianne, BAFTA nominee George MacKay (1917) as Edward, Golden Globe nominee Caitríona Balfe (Outlander) as Mrs. Dashwood and BAFTA winner Fiona Shaw (Killing Eve) as Mrs. Jennings, SENSE AND SENSIBILITY artfully explores the contention between living by your head or by your heart, showcasing that by having a balance of both rational thought (sense) and genuine feeling (sensibility) one will live a truly content life.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/XPas2JTqspE",
+      "synopsis": "The Dashwood sisters, sensible Elinor and passionate Marianne, learn that their prospects of marriage seem doomed by their family's sudden loss of fortune. After Henry Dashwood dies unexpectedly, his estate must pass on by law to his son. These circumstances leave Mr. Dashwood's wife and daughters without a home and with barely enough money to live on. As Elinor and Marianne struggle to find romantic fulfillment in a society obsessed with financial and social status, they must learn to mix sense with sensibility in their dealings with both money and men.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/5unqnd-CGz4?rel=0&wmode=transparent",
       "letterboxdRating": 3.88,
       "letterboxdRatingsCount": 272283,
       "letterboxdUrl": "https://letterboxd.com/film/sense-and-sensibility/",
@@ -22203,9 +22187,7 @@
       "cinemas": [
         "Arts Centre Warburton",
         "Cinema Nova",
-        "Palace Balwyn Cinema",
         "Peninsula Cinemas Rosebud",
-        "Pentridge Cinema",
         "The Memo Healesville",
         "Waverley Cinemas"
       ],
@@ -22224,14 +22206,6 @@
           "date": "2026-12-08",
           "time": "19:00",
           "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
-          "tags": []
-        },
-        {
-          "cinema": "Palace Balwyn Cinema",
-          "suburb": "Balwyn",
-          "date": "2026-12-09",
-          "time": "05:00",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=100&session=396632",
           "tags": []
         },
         {
@@ -22266,22 +22240,6 @@
           "date": "2026-12-09",
           "time": "19:00",
           "bookingUrl": "https://yarraranges.sales.ticketsearch.com/sales/sales/sales?ctc=731&ismenuhide=true",
-          "tags": []
-        },
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-09",
-          "time": "21:45",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150773",
-          "tags": []
-        },
-        {
-          "cinema": "Palace Balwyn Cinema",
-          "suburb": "Balwyn",
-          "date": "2026-12-10",
-          "time": "05:00",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=100&session=396673",
           "tags": []
         },
         {
@@ -22696,7 +22654,7 @@
     {
       "id": "i-play-rocky",
       "title": "I Play Rocky",
-      "year": 2027,
+      "year": 2026,
       "director": "Peter Farrelly",
       "runtime": 128,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/7/0/2/2/8/1170228-i-play-rocky-0-600-0-900-crop.jpg?v=d568ec1f72",
@@ -22708,7 +22666,7 @@
       "synopsis": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/hnhS5zvuzGM?si=LuVGKWdLDOPHo9LJ",
       "letterboxdRating": 3.84,
-      "letterboxdRatingsCount": 136235,
+      "letterboxdRatingsCount": 136278,
       "letterboxdUrl": "https://letterboxd.com/film/i-play-rocky/",
       "tags": [
         "Preview",
@@ -24440,7 +24398,7 @@
     {
       "id": "i-love-boosters",
       "title": "I Love Boosters",
-      "year": 2026,
+      "year": null,
       "director": "Boots Riley",
       "runtime": 113,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/0/8/1/0/1110810-i-love-boosters-0-600-0-900-crop.jpg?v=a760551168",
@@ -24453,7 +24411,7 @@
       "synopsis": "A fearless crew of inventive young women turn shoplifting into a radical act of defiance.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/I1xZegSgN8w?rel=0&wmode=transparent",
       "letterboxdRating": 3.78,
-      "letterboxdRatingsCount": 241205,
+      "letterboxdRatingsCount": 241197,
       "letterboxdUrl": "https://letterboxd.com/film/i-love-boosters/",
       "tags": [],
       "cinemas": [
@@ -24610,7 +24568,7 @@
       "synopsis": "Follows Raymund Gunn, the last human private detective, in a futuristic world inhabited by humans and aliens.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Lo0DJm3tTz0",
       "letterboxdRating": 3.74,
-      "letterboxdRatingsCount": 10804,
+      "letterboxdRatingsCount": 10835,
       "letterboxdUrl": "https://letterboxd.com/film/ray-gunn/",
       "tags": [],
       "cinemas": [
@@ -24937,7 +24895,7 @@
       "synopsis": "On an Orkney isle, siblings Isla and Sandy hunt birds and talk to mythical beings while fighting off outsiders.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/iIwWrsIJUfI",
       "letterboxdRating": 3.71,
-      "letterboxdRatingsCount": 22235,
+      "letterboxdRatingsCount": 22236,
       "letterboxdUrl": "https://letterboxd.com/film/the-incomer/",
       "tags": [
         "OCaptions",
@@ -25254,7 +25212,7 @@
     {
       "id": "clayface",
       "title": "Clayface",
-      "year": 2026,
+      "year": null,
       "director": "James Watkins",
       "runtime": 108,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/6/3/6/1284636-clayface-0-600-0-900-crop.jpg?v=eb305849d5",
@@ -25267,7 +25225,7 @@
       "synopsis": "A shape-shifting creature made of magical clay haunts Gotham City, alternating between villain and ally of Batman. ",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/f7jlCqdtwdM?rel=0&wmode=transparent",
       "letterboxdRating": 3.7,
-      "letterboxdRatingsCount": 950052,
+      "letterboxdRatingsCount": 949941,
       "letterboxdUrl": "https://letterboxd.com/film/clayface/",
       "tags": [
         "D-BOX",
@@ -25403,7 +25361,7 @@
       "synopsis": "Rated MA15+\n\nNick (Jai Courtney) is an ordinary Australian bloke whose life unravels when he discovers that his fiancée, Kori (Emily Browning), has been unfaithful. Heartbroken and desperate to repair their relationship, he accepts an unusual offer from a cunning fox, voiced by Olivia Colman, who promises to transform Kori into his idea of the perfect woman. But the bargain comes at a dangerous cost, giving the fox control over the natural world. As reality begins to shift around him, Nick must confront the consequences of his wish and decide whether love can survive without freedom, flaws and choice.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/_XEZHlWlZ_o",
       "letterboxdRating": 3.68,
-      "letterboxdRatingsCount": 6938,
+      "letterboxdRatingsCount": 6939,
       "letterboxdUrl": "https://letterboxd.com/film/the-fox-2025/",
       "tags": [
         "Bubs",
@@ -28333,7 +28291,7 @@
       "synopsis": "FATHERLAND centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) - actress, writer and rally driver. In the summer of 1949, at the height of the Cold War, father and daughter embark on a challenging and emotional road trip in a black Buick taking them across a Germany in ruins - from US dominated Frankfurt to Soviet controlled Weimar. Returning home after sixteen years of exile in the US, Thomas Mann has to face not only a divided fatherland, but also a deep fracture within his own family.\n\nWith FATHERLAND, Pawlikowski picks up where he left off with his award-winning Ida and Cold War, exploring – in his elliptic, distilled style - the themes of identity, family, love and guilt amid the turmoil and confusion of post-war Europe.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/k6Gt4BZGK5c",
       "letterboxdRating": 3.66,
-      "letterboxdRatingsCount": 73053,
+      "letterboxdRatingsCount": 73076,
       "letterboxdUrl": "https://letterboxd.com/film/fatherland-2026/",
       "tags": [],
       "cinemas": [
@@ -28537,7 +28495,7 @@
       "synopsis": "Rated MA15+\n\nIn a quiet seaside village, an independent fisherwoman who has spent her life on the fringes of her community takes fate into her own hands—by commissioning a husband made entirely of wicker. Her unconventional romance soon sets tongues wagging, bringing buried desires, old prejudices and simmering rivalries to the surface.  Weaving whimsical fantasy with sharp humour and heartfelt emotion, this charming tale celebrates love, individuality and the courage to live life on your own terms.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/3FqCH-Q_3TM",
       "letterboxdRating": 3.65,
-      "letterboxdRatingsCount": 289006,
+      "letterboxdRatingsCount": 289063,
       "letterboxdUrl": "https://letterboxd.com/film/wicker/",
       "tags": [
         "AD",
@@ -30760,6 +30718,88 @@
       ]
     },
     {
+      "id": "jiff-giant-the-play",
+      "title": "Giant - The Play",
+      "year": null,
+      "director": "Nicholas Hytner",
+      "runtime": 136,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/5/6/5/0/7/1556507-giant-the-play-0-600-0-900-crop.jpg?v=6864b1e814",
+      "genres": [
+        "Drama"
+      ],
+      "tagline": "A world-famous children's author under threat. A battle of wills in the wake of scandal. And one chance to make amends.",
+      "synopsis": "Set in the summer of 1983, just before the release of The Witches, Giant imagines a tense meeting between Roald Dahl and his American and British publishers as they scramble to contain the fallout from his public denunciation of Israel and defence of the Palestinians in a review of a book on the 1982 Lebanon war. Filmed live onstage at the Harold Pinter Theatre in London's West End in 2025.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/iJ6aCRF3_m0?rel=0&wmode=transparent",
+      "letterboxdRating": 3.65,
+      "letterboxdRatingsCount": 393,
+      "letterboxdUrl": "https://letterboxd.com/film/giant-the-play/",
+      "tags": [
+        "THEATRE",
+        "NT Live"
+      ],
+      "cinemas": [
+        "Cinema Nova",
+        "Classic Cinemas",
+        "Peninsula Cinemas Rosebud"
+      ],
+      "sessions": [
+        {
+          "cinema": "Peninsula Cinemas Rosebud",
+          "suburb": "Rosebud",
+          "date": "2026-12-08",
+          "time": "13:00",
+          "bookingUrl": "https://www.movietkts.com.au/redirectURL.jsp?venuecode=ROSBUD&moviecode=GIANTTHEPL&sessioncode=221411&linktype=TICKET",
+          "tags": []
+        },
+        {
+          "cinema": "Classic Cinemas",
+          "suburb": "Elsternwick",
+          "date": "2026-12-09",
+          "time": "12:15",
+          "bookingUrl": "https://www.classiccinemas.com.au/tickets?c=0000000002&s=136086",
+          "tags": [
+            "NT Live"
+          ]
+        },
+        {
+          "cinema": "Classic Cinemas",
+          "suburb": "Elsternwick",
+          "date": "2026-12-10",
+          "time": "10:30",
+          "bookingUrl": "https://www.classiccinemas.com.au/tickets?c=0000000002&s=136440",
+          "tags": [
+            "THEATRE"
+          ]
+        },
+        {
+          "cinema": "Classic Cinemas",
+          "suburb": "Elsternwick",
+          "date": "2026-12-14",
+          "time": "10:30",
+          "bookingUrl": "https://www.classiccinemas.com.au/tickets?c=0000000002&s=136439",
+          "tags": [
+            "THEATRE"
+          ]
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-19",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427636",
+          "tags": []
+        },
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-20",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=427636",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "the-holiday::2006",
       "title": "The Holiday",
       "year": 2006,
@@ -31508,7 +31548,7 @@
       "synopsis": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/k0kJieJ1k6k?rel=0&wmode=transparent",
       "letterboxdRating": 3.62,
-      "letterboxdRatingsCount": 1336397,
+      "letterboxdRatingsCount": 1336482,
       "letterboxdUrl": "https://letterboxd.com/film/home-alone-2-lost-in-new-york/",
       "tags": [
         "Free",
@@ -31642,7 +31682,7 @@
     {
       "id": "teenage-sex-and-death-at-camp-miasma",
       "title": "Teenage Sex and Death at Camp Miasma",
-      "year": 2026,
+      "year": null,
       "director": "Jane Schoenbrun",
       "runtime": 112,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/2/3/8/6/7/1123867-teenage-sex-and-death-at-camp-miasma-0-600-0-900-crop.jpg?v=f6059120f8",
@@ -31655,7 +31695,7 @@
       "synopsis": "After years of slapdash sequels and waning fandom, the Camp Miasma slasher franchise is handed over to an enthusiastic young director for resurrection. But when she visits the original's star, a now-reclusive actress shrouded in mystery, the two women fall into a blood-soaked world of desire, fear, and delirium.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/MA5NqUMEdbI?rel=0&wmode=transparent",
       "letterboxdRating": 3.62,
-      "letterboxdRatingsCount": 531418,
+      "letterboxdRatingsCount": 531399,
       "letterboxdUrl": "https://letterboxd.com/film/teenage-sex-and-death-at-camp-miasma/",
       "tags": [],
       "cinemas": [
@@ -31688,7 +31728,7 @@
       "synopsis": "Rated MA15+\n\nIn 2006, ambitious television journalist Chris Hansen (Robert Pattinson) sets out to make history with a groundbreaking Dateline NBC investigation. As To Catch a Predator becomes a cultural phenomenon, Hansen’s confrontations with adults attempting to meet minors transform true-crime television and propel him into the national spotlight. But behind the sensational ratings and growing fame, questions emerge about ethics, responsibility and the dangerous line between investigative journalism and entertainment.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/mK1ZEQIaYRA",
       "letterboxdRating": 3.61,
-      "letterboxdRatingsCount": 1409806,
+      "letterboxdRatingsCount": 1409942,
       "letterboxdUrl": "https://letterboxd.com/film/primetime-2026/",
       "tags": [
         "AD"
@@ -32835,7 +32875,7 @@
       ]
     },
     {
-      "id": "bad-apples::2026",
+      "id": "bad-apples",
       "title": "Bad Apples",
       "year": 2026,
       "director": "Jonatan Etzler",
@@ -33199,7 +33239,7 @@
       ]
     },
     {
-      "id": "pressure::2026",
+      "id": "pressure",
       "title": "Pressure",
       "year": 2026,
       "director": "Anthony Maras",
@@ -34550,113 +34590,6 @@
       ]
     },
     {
-      "id": "the-italian-job::2026",
-      "title": "The Italian Job",
-      "year": 1969,
-      "director": "Peter Collinson",
-      "runtime": 99,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/1/3/6/46136-the-italian-job-0-600-0-900-crop.jpg?v=490273fd25",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
-      ],
-      "tagline": "Introducing the plans for a new business venture: \"The Italian Job.\"",
-      "synopsis": "Join us on Saturday 12 December as we pay tribute to the late, great Sir Michael Caine with a special screening of The Italian Job, celebrating the astonishing career, wit and unmistakable charm of one of Britain's most beloved actors.\n\nAs the red, white and blue Mini Coopers rock from side to side along a tunnel, with £4 million in gold bullion in their boots and Quincy Jones's infectious score swinging away in the background, ask yourself this: is there a film - certainly a British film - that delivers a greater infusion of pure joy than The Italian Job?\n\nA flashy, fast romp that chases a team of career criminals throughout one of the biggest international gold heists to ever appear on film. The unparalleled Michael Caine is arresting, leading a cast that truly embodies the Swinging ‘60s, including Britannia’s premier export Noël Coward (In Which We Serve 1942), dripping aristocratic disdain in his final film role, and the late, great Benny Hill (The Benny Hill Show).\n\nCharlie Croker (Caine), is a stylish thief fresh out of prison. He takes over “The Italian Job”, a complicated plan to steal gold bullion from Italy, right from underneath the noses of the Italian Police and the Mafia. Combining action, humour, and an incontrovertible sense of style, this is undoubtedly one of the quintessential British caper films of the 1960s.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/E41MDJjE87s",
-      "letterboxdRating": 3.53,
-      "letterboxdRatingsCount": 64965,
-      "letterboxdUrl": "https://letterboxd.com/film/the-italian-job/",
-      "tags": [
-        "BFF26",
-        "RETRO"
-      ],
-      "cinemas": [
-        "Palace Balwyn Cinema",
-        "Palace Brighton Bay Cinema",
-        "Palace Cinema Como",
-        "Palace Penny Lane Cinema",
-        "Palace Westgarth Cinema",
-        "Pentridge Cinema",
-        "The Kino Cinema Melbourne"
-      ],
-      "sessions": [
-        {
-          "cinema": "Pentridge Cinema",
-          "suburb": "Coburg",
-          "date": "2026-12-13",
-          "time": "02:30",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150854",
-          "tags": [
-            "BFF26"
-          ]
-        },
-        {
-          "cinema": "Palace Penny Lane Cinema",
-          "suburb": "Moonee Ponds",
-          "date": "2026-12-13",
-          "time": "02:30",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=190&session=61777",
-          "tags": [
-            "BFF26"
-          ]
-        },
-        {
-          "cinema": "Palace Westgarth Cinema",
-          "suburb": "Northcote",
-          "date": "2026-12-13",
-          "time": "02:30",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=159&session=203723",
-          "tags": [
-            "BFF26"
-          ]
-        },
-        {
-          "cinema": "Palace Balwyn Cinema",
-          "suburb": "Balwyn",
-          "date": "2026-12-13",
-          "time": "02:30",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=100&session=396732",
-          "tags": [
-            "BFF26",
-            "RETRO"
-          ]
-        },
-        {
-          "cinema": "The Kino Cinema Melbourne",
-          "suburb": "Melbourne",
-          "date": "2026-12-13",
-          "time": "02:30",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=300&session=277944",
-          "tags": [
-            "BFF26",
-            "RETRO"
-          ]
-        },
-        {
-          "cinema": "Palace Cinema Como",
-          "suburb": "South Yarra",
-          "date": "2026-12-13",
-          "time": "02:30",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=155&session=320515",
-          "tags": [
-            "BFF26"
-          ]
-        },
-        {
-          "cinema": "Palace Brighton Bay Cinema",
-          "suburb": "Brighton",
-          "date": "2026-12-13",
-          "time": "02:30",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=151&session=198462",
-          "tags": [
-            "BFF26",
-            "RETRO"
-          ]
-        }
-      ]
-    },
-    {
       "id": "love-actually::2025",
       "title": "Love Actually",
       "year": 2025,
@@ -34801,7 +34734,7 @@
       "synopsis": "Rated M\n\nA gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road.\r\n\r\nMusic, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/I6tMFYT9s7E",
       "letterboxdRating": 3.5,
-      "letterboxdRatingsCount": 52758,
+      "letterboxdRatingsCount": 52950,
       "letterboxdUrl": "https://letterboxd.com/film/behemoth-2026/",
       "tags": [
         "OCaptions",
@@ -38485,7 +38418,7 @@
     {
       "id": "going-down",
       "title": "Going Down",
-      "year": 1983,
+      "year": null,
       "director": "Haydn Keenan",
       "runtime": 94,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/9/4/0/0/0/194000-going-down-1983-0-600-0-900-crop.jpg?v=2b9c78dbc0",
@@ -40874,6 +40807,112 @@
       ]
     },
     {
+      "id": "the-italian-job::2026",
+      "title": "The Italian Job",
+      "year": 2003,
+      "director": "F. Gary Gray",
+      "runtime": 99,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/9/4/7/46947-the-italian-job-0-600-0-900-crop.jpg?v=eff66e8c8e",
+      "genres": [
+        "Crime",
+        "Action"
+      ],
+      "tagline": "Get in. Get out. Get even.",
+      "synopsis": "Join us on Saturday 12 December as we pay tribute to the late, great Sir Michael Caine with a special screening of The Italian Job, celebrating the astonishing career, wit and unmistakable charm of one of Britain's most beloved actors.\n\nAs the red, white and blue Mini Coopers rock from side to side along a tunnel, with £4 million in gold bullion in their boots and Quincy Jones's infectious score swinging away in the background, ask yourself this: is there a film - certainly a British film - that delivers a greater infusion of pure joy than The Italian Job?\n\nA flashy, fast romp that chases a team of career criminals throughout one of the biggest international gold heists to ever appear on film. The unparalleled Michael Caine is arresting, leading a cast that truly embodies the Swinging ‘60s, including Britannia’s premier export Noël Coward (In Which We Serve 1942), dripping aristocratic disdain in his final film role, and the late, great Benny Hill (The Benny Hill Show).\n\nCharlie Croker (Caine), is a stylish thief fresh out of prison. He takes over “The Italian Job”, a complicated plan to steal gold bullion from Italy, right from underneath the noses of the Italian Police and the Mafia. Combining action, humour, and an incontrovertible sense of style, this is undoubtedly one of the quintessential British caper films of the 1960s.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/E41MDJjE87s",
+      "letterboxdRating": 3.26,
+      "letterboxdRatingsCount": 219923,
+      "letterboxdUrl": "https://letterboxd.com/film/the-italian-job-2003/",
+      "tags": [
+        "BFF26",
+        "RETRO"
+      ],
+      "cinemas": [
+        "Palace Balwyn Cinema",
+        "Palace Brighton Bay Cinema",
+        "Palace Cinema Como",
+        "Palace Penny Lane Cinema",
+        "Palace Westgarth Cinema",
+        "Pentridge Cinema",
+        "The Kino Cinema Melbourne"
+      ],
+      "sessions": [
+        {
+          "cinema": "Pentridge Cinema",
+          "suburb": "Coburg",
+          "date": "2026-12-13",
+          "time": "02:30",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=165&session=150854",
+          "tags": [
+            "BFF26"
+          ]
+        },
+        {
+          "cinema": "Palace Penny Lane Cinema",
+          "suburb": "Moonee Ponds",
+          "date": "2026-12-13",
+          "time": "02:30",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=190&session=61777",
+          "tags": [
+            "BFF26"
+          ]
+        },
+        {
+          "cinema": "Palace Westgarth Cinema",
+          "suburb": "Northcote",
+          "date": "2026-12-13",
+          "time": "02:30",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=159&session=203723",
+          "tags": [
+            "BFF26"
+          ]
+        },
+        {
+          "cinema": "Palace Balwyn Cinema",
+          "suburb": "Balwyn",
+          "date": "2026-12-13",
+          "time": "02:30",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=100&session=396732",
+          "tags": [
+            "BFF26",
+            "RETRO"
+          ]
+        },
+        {
+          "cinema": "The Kino Cinema Melbourne",
+          "suburb": "Melbourne",
+          "date": "2026-12-13",
+          "time": "02:30",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=300&session=277944",
+          "tags": [
+            "BFF26",
+            "RETRO"
+          ]
+        },
+        {
+          "cinema": "Palace Cinema Como",
+          "suburb": "South Yarra",
+          "date": "2026-12-13",
+          "time": "02:30",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=155&session=320515",
+          "tags": [
+            "BFF26"
+          ]
+        },
+        {
+          "cinema": "Palace Brighton Bay Cinema",
+          "suburb": "Brighton",
+          "date": "2026-12-13",
+          "time": "02:30",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=151&session=198462",
+          "tags": [
+            "BFF26",
+            "RETRO"
+          ]
+        }
+      ]
+    },
+    {
       "id": "christy::2025",
       "title": "Christy",
       "year": 2025,
@@ -40888,7 +40927,7 @@
       "synopsis": "Sydney Sweeney stars as boxing pioneer Christy Salters in David Michôd's 'Christy', a true story of survival in and out of the ring. Book tickets at ACMI.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/hSHwFDPfeV8?rel=0&wmode=transparent",
       "letterboxdRating": 3.24,
-      "letterboxdRatingsCount": 52744,
+      "letterboxdRatingsCount": 52745,
       "letterboxdUrl": "https://letterboxd.com/film/christy-2025-1/",
       "tags": [],
       "cinemas": [
@@ -40939,6 +40978,39 @@
           "tags": [
             "Double Feature"
           ]
+        }
+      ]
+    },
+    {
+      "id": "the-lord-of-the-rings::2001",
+      "title": "The Lord of the Rings",
+      "year": 1978,
+      "director": "Peter Jackson",
+      "runtime": 132,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/2/7/51927-the-lord-of-the-rings-0-600-0-900-crop.jpg?v=949372fd60",
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Animation"
+      ],
+      "tagline": "Fantasy...beyond your imagination",
+      "synopsis": "The Fellowship of the Ring embark on a journey to destroy the One Ring and end Sauron's reign over Middle-earth.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/wPe6BNPUmI0?rel=0&wmode=transparent",
+      "letterboxdRating": 3.21,
+      "letterboxdRatingsCount": 56838,
+      "letterboxdUrl": "https://letterboxd.com/film/the-lord-of-the-rings/",
+      "tags": [],
+      "cinemas": [
+        "The Astor Theatre"
+      ],
+      "sessions": [
+        {
+          "cinema": "The Astor Theatre",
+          "suburb": "St Kilda",
+          "date": "2026-12-27",
+          "time": "11:00",
+          "bookingUrl": "https://www.astortheatre.net.au/sessions/2026-12-27-1100",
+          "tags": []
         }
       ]
     },
@@ -41354,7 +41426,7 @@
       "synopsis": "Two-time Academy Award-winning filmmaker Pedro Almodóvar (Pain and Glory, Talk to Her) returns to Spanish-language cinema with BITTER CHRISTMAS, a visually sumptuous, wickedly witty and intricately layered tragicomedy that blurs the boundaries between life, art and fiction.\n\nWhen advertising director Elsa (Bárbara Lennie) loses her mother, she buries herself in work rather than confronting her grief. Pushed to breaking point, she escapes Madrid for the volcanic landscapes of Lanzarote with her friend Patricia (Victoria Luengo), where personal heartbreak and creative inspiration begin to intertwine. Meanwhile, acclaimed filmmaker Raúl (Leonardo Sbaraglia), struggling with a creative crisis, begins writing a screenplay inspired by the tragedy of a close collaborator, imagining a woman whose life increasingly mirrors his own.\n\nAs their parallel stories fold into one another, intimate relationships become artistic material, exposing the uncomfortable consequences of turning real lives into fiction. Featuring an acclaimed ensemble including Aitana Sánchez-Gijón, Patrick Criado, Milena Smit and Quim Gutiérrez, BITTER CHRISTMAS is Almodóvar at his most playful and provocative, a dazzling exploration of grief, desire and the irresistible urge to transform life into art.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/R-9dlnkY448",
       "letterboxdRating": 3.14,
-      "letterboxdRatingsCount": 73404,
+      "letterboxdRatingsCount": 73407,
       "letterboxdUrl": "https://letterboxd.com/film/bitter-christmas/",
       "tags": [],
       "cinemas": [
@@ -42003,7 +42075,7 @@
       ]
     },
     {
-      "id": "buddy::2026",
+      "id": "buddy",
       "title": "Buddy",
       "year": 2026,
       "director": "Casper Kelly",
@@ -42015,8 +42087,8 @@
         "Horror"
       ],
       "tagline": "It's Buddy!",
-      "synopsis": "Welcome to the happiest place on television. Just remember to follow the rules! \n\nFrom the twisted mind of Casper Kelly, creator of the cult viral sensation ‘Too Many Cooks’, and the producers of ‘Weapons’, comes BUDDY, a gloriously deranged, blood-soaked horror-comedy that transforms the colourful nostalgia of childhood television into a nightmarish spectacle of mayhem and madness. \n\nMeet Buddy (Emmy Award winner Keegan-Michael Key), the bright orange unicorn and beloved host of It’s Buddy!, a seemingly wholesome children’s television show filled with catchy singalongs, cheerful characters and endless smiles. But beneath the candy-coloured sets and infectious enthusiasm lurks something far more sinister. When one child refuses to play along and mysteriously disappears, the remaining children begin to rebel against their tyrannical host, embarking on a perilous journey to the mythical Diamond City. Meanwhile, in the real world, a traumatised mother (Emmy Award winner Cristin Milioti) finds herself drawn into Buddy’s increasingly twisted universe.\n\nAlso starring Topher Grace, two-time Academy Award nominee Michael Shannon and Patton Oswalt, BUDDY is a deliriously inventive, wickedly funny and gleefully grotesque descent into childhood nostalgia gone horribly wrong. Playtime has never been so terrifying.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/48KzWN78pXw",
+      "synopsis": "Set inside a children’s television show gone horribly wrong.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/48KzWN78pXw?si=_Ok4ZsL8nHWhLdyR",
       "letterboxdRating": 3.07,
       "letterboxdRatingsCount": 465353,
       "letterboxdUrl": "https://letterboxd.com/film/buddy-2026/",
@@ -42550,13 +42622,13 @@
       "synopsis": "Rated M\n\nThis November, comedy icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Niro reunite, joined by Grammy winner and Oscar® nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet the Parents franchise.\r\n\r\nWritten and directed by John Hamburg, who co-wrote the three previous Meet the Parents films, Focker-In-Law is produced by Oscar® nominee Jane Rosenthal and Robert De Niro for Tribeca Productions; Ben Stiller and Oscar® winner John Lesher for Red Hour Films.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/WU1867esUQw?si=NSi3Ja53XxP0RsOi",
       "letterboxdRating": 3.04,
-      "letterboxdRatingsCount": 142082,
+      "letterboxdRatingsCount": 142163,
       "letterboxdUrl": "https://letterboxd.com/film/focker-in-law/",
       "tags": [
-        "BYOBaby",
         "OCaptions",
-        "NO LIFT",
+        "BYOBaby",
         "Outdoors",
+        "NO LIFT",
         "AD",
         "Xtremescreen",
         "TitanLuxe",
@@ -42879,14 +42951,6 @@
           "tags": [
             "AD"
           ]
-        },
-        {
-          "cinema": "Sun Theatre",
-          "suburb": "Yarraville",
-          "date": "2026-12-08",
-          "time": "12:45",
-          "bookingUrl": "https://www.movietkts.com.au/Sun-Theatre-Yarraville/S26FOCKERINLAW/2026-12-08/12:45pm/St-George",
-          "tags": []
         },
         {
           "cinema": "Hoyts Victoria Gardens",
@@ -48531,7 +48595,7 @@
       "synopsis": "Rated PG\n\nWhen an awkward teenager begins to discover that his differences may actually be extraordinary magical abilities, he and his fiercely determined mum are thrust into a hidden world where nothing is as it seems. Together, they'll uncover long-buried secrets, face incredible dangers, and discover that embracing who you truly are can change everything.  Packed with heart, humour and spellbinding adventure, this enchanting family fantasy is a magical celebration of courage, self-discovery and the unbreakable bond between mother and son.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=T3o9J8kC-MY&t=1s",
       "letterboxdRating": 3.03,
-      "letterboxdRatingsCount": 49471,
+      "letterboxdRatingsCount": 49527,
       "letterboxdUrl": "https://letterboxd.com/film/hexed-2026/",
       "tags": [
         "OCaptions",
@@ -52746,7 +52810,7 @@
     {
       "id": "paw-patrol-the-dino-movie",
       "title": "PAW Patrol: The Dino Movie",
-      "year": 2026,
+      "year": null,
       "director": "Cal Brunker",
       "runtime": 88,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/7/1/9/6/9/1071969-paw-patrol-the-dino-movie-0-600-0-900-crop.jpg?v=d334907f1f",
@@ -52802,7 +52866,7 @@
       "synopsis": "Andrew Garfield stars as the legendary leader of a ferocious rebellion against the tyranny of King Richard II. As war burns across England, he forms an army of the people to face the King’s might in a fight for justice and survival.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/H6WCVhHqljo?si=SEEToTzdeG7qt3Eb",
       "letterboxdRating": 2.82,
-      "letterboxdRatingsCount": 81418,
+      "letterboxdRatingsCount": 81426,
       "letterboxdUrl": "https://letterboxd.com/film/the-uprising-2026/",
       "tags": [
         "Rooftop",
@@ -54677,11 +54741,11 @@
       "synopsis": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen overrunning the town's mall.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=FmM2giDwLAE",
       "letterboxdRating": 2.79,
-      "letterboxdRatingsCount": 18334,
+      "letterboxdRatingsCount": 18372,
       "letterboxdUrl": "https://letterboxd.com/film/violent-night-2/",
       "tags": [
-        "OCaptions",
         "NO LIFT",
+        "OCaptions",
         "AD",
         "OC",
         "D-BOX",
@@ -56909,40 +56973,9 @@
       ]
     },
     {
-      "id": "tusk::1980",
-      "title": "Tusk",
-      "year": 1980,
-      "director": "Alejandro Jodorowsky",
-      "runtime": 119,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/7/3/5/8/3/73583-tusk-0-600-0-900-crop.jpg?v=2067abaffe",
-      "genres": [
-        "Drama"
-      ],
-      "tagline": "One of a kind",
-      "synopsis": "An English girl and an Indian elephant, born on the same day, share a common destiny...",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/vum6Ymho5TQ?rel=0&wmode=transparent",
-      "letterboxdRating": 2.75,
-      "letterboxdRatingsCount": 1043,
-      "letterboxdUrl": "https://letterboxd.com/film/tusk/",
-      "tags": [],
-      "cinemas": [
-        "The Astor Theatre"
-      ],
-      "sessions": [
-        {
-          "cinema": "The Astor Theatre",
-          "suburb": "St Kilda",
-          "date": "2026-12-12",
-          "time": "19:00",
-          "bookingUrl": "https://www.astortheatre.net.au/sessions/2026-12-12-1900",
-          "tags": []
-        }
-      ]
-    },
-    {
       "id": "street-fighter",
       "title": "Street Fighter",
-      "year": 2026,
+      "year": null,
       "director": "Kitao Sakurai",
       "runtime": 120,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/4/0/2/9/0/1040290-street-fighter-2026-0-600-0-900-crop.jpg?v=5cc9002644",
@@ -56954,7 +56987,7 @@
       "synopsis": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/U6sbm1OaJb8?rel=0&wmode=transparent",
       "letterboxdRating": 2.72,
-      "letterboxdRatingsCount": 228585,
+      "letterboxdRatingsCount": 228559,
       "letterboxdUrl": "https://letterboxd.com/film/street-fighter-2026/",
       "tags": [
         "D-BOX",
@@ -57003,7 +57036,7 @@
       "synopsis": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/mSBwJWdRYuI?si=6dYgc50AT54eGutf",
       "letterboxdRating": 2.71,
-      "letterboxdRatingsCount": 625,
+      "letterboxdRatingsCount": 631,
       "letterboxdUrl": "https://letterboxd.com/film/zero-ad-the-birth-of-christ/",
       "tags": [],
       "cinemas": [
@@ -57297,7 +57330,7 @@
     {
       "id": "verity",
       "title": "Verity",
-      "year": 2026,
+      "year": null,
       "director": "Michael Showalter",
       "runtime": 117,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/6/7/1/5/1/1167151-verity-2026-0-600-0-900-crop.jpg?v=3169444893",
@@ -57309,7 +57342,7 @@
       "synopsis": "Lowen Ashleigh is hired by Jeremy Crawford to ghostwrite novels for his bestselling author wife Verity, who is unable to finish following an accident. Lowen gradually uncovers Verity's disturbing truths while residing at the Crawfords' home to work.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/xdPMKhjMSFs?rel=0&wmode=transparent",
       "letterboxdRating": 2.62,
-      "letterboxdRatingsCount": 571484,
+      "letterboxdRatingsCount": 571443,
       "letterboxdUrl": "https://letterboxd.com/film/verity-2026/",
       "tags": [
         "APEX"
@@ -57784,11 +57817,11 @@
       ]
     },
     {
-      "id": "jodofest-tusk::2026",
+      "id": "tusk::1980",
       "title": "Tusk",
       "year": 2014,
-      "director": "Kevin Smith",
-      "runtime": 72,
+      "director": "Alejandro Jodorowsky",
+      "runtime": 102,
       "poster": "https://a.ltrbxd.com/resized/sm/upload/wi/5v/kd/wf/mmtVpRhu6UvHTF4Oz3sojJFDPL9-0-600-0-900-crop.jpg?v=5c518af279",
       "genres": [
         "Horror",
@@ -57798,13 +57831,21 @@
       "synopsis": "When his best friend and podcast co-host goes missing in the backwoods of Canada, a young guy joins forces with his friend's girlfriend to search for him.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/BCQJnOn0ru0?rel=0&wmode=transparent",
       "letterboxdRating": 2.39,
-      "letterboxdRatingsCount": 305349,
+      "letterboxdRatingsCount": 305351,
       "letterboxdUrl": "https://letterboxd.com/film/tusk-2014/",
       "tags": [],
       "cinemas": [
         "The Astor Theatre"
       ],
       "sessions": [
+        {
+          "cinema": "The Astor Theatre",
+          "suburb": "St Kilda",
+          "date": "2026-12-12",
+          "time": "19:00",
+          "bookingUrl": "https://www.astortheatre.net.au/sessions/2026-12-12-1900",
+          "tags": []
+        },
         {
           "cinema": "The Astor Theatre",
           "suburb": "St Kilda",
@@ -57830,7 +57871,7 @@
       "synopsis": "A trio of astronauts survive a destructive re-entry to Earth and find that they are cut off from the world.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/T9hlzHwn_h0?si=-y18CmZUYZY6M14r",
       "letterboxdRating": 2.25,
-      "letterboxdRatingsCount": 1394,
+      "letterboxdRatingsCount": 1400,
       "letterboxdUrl": "https://letterboxd.com/film/above-the-below/",
       "tags": [
         "NO LIFT",
@@ -67724,16 +67765,19 @@
       "id": "ramayana",
       "title": "Ramayana",
       "year": null,
-      "director": null,
+      "director": "Gennadi Pechnikov, Vladimir Grave",
       "runtime": null,
-      "poster": null,
-      "genres": [],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/3/6/2/5/3/1136253-ramayana-0-600-0-900-crop.jpg?v=73cefd09ee",
+      "genres": [
+        "Fantasy",
+        "Family"
+      ],
       "tagline": null,
-      "synopsis": null,
+      "synopsis": "This is not just an ordinary story. It contains the teachings of the ancient sages, which are presented through an allegorical narrative combined with philosophy and bhakti. The characters of Rama, Sita, Lakshmana, Bharata, Hanuman and Ravana are integral parts of the cultural consciousness of India.",
       "trailerEmbed": null,
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
+      "letterboxdUrl": "https://letterboxd.com/film/ramayana/",
       "tags": [
         "Xtremescreen"
       ],
@@ -68955,7 +68999,7 @@
       "year": 2026,
       "director": "Denis Chernov",
       "runtime": 88,
-      "poster": "https://d2apwscfoijj3f.cloudfront.net/wpdata/images/115706-l.jpg",
+      "poster": "https://movingstory-prod.imgix.net/movies/thumbnails/little-monsters-2.jpg?w=610&h=255&auto=compress,format&fit=crop",
       "genres": [],
       "tagline": null,
       "synopsis": "Finnick, a mischievous house spirit, accidentally activates an ancient magical staff and loses his power of invisibility, threatening the existence of his fellow spirits (Finns). Together with his human friend Christine, he embarks on an adventure to recover his powers, escape a monster hunter and save the Finns.",
@@ -69750,7 +69794,7 @@
     {
       "id": "amazing-mighty-micro-monsters-3d",
       "title": "Amazing Mighty Micro Monsters 3D",
-      "year": null,
+      "year": 2015,
       "director": "Mike Davis",
       "runtime": 45,
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/4/4/4/903444-amazing-mighty-micro-monsters-3d-0-600-0-900-crop.jpg?v=f98f09e1be",
@@ -70211,6 +70255,39 @@
       ]
     },
     {
+      "id": "jan-tankard-s-bete-noire",
+      "title": "Jan Tankard’s Bête Noire",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": null,
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [
+        "Jazz"
+      ],
+      "cinemas": [
+        "Lido Cinemas"
+      ],
+      "sessions": [
+        {
+          "cinema": "Lido Cinemas",
+          "suburb": "Hawthorn",
+          "date": "2026-12-12",
+          "time": "20:00",
+          "bookingUrl": "https://www.lidocinemas.com.au/tickets?c=0000000003&s=112618",
+          "tags": [
+            "Jazz"
+          ]
+        }
+      ]
+    },
+    {
       "id": "bonegilla-the-migrants-journey",
       "title": "Bonegilla: The Migrant's Journey",
       "year": null,
@@ -70247,39 +70324,6 @@
       ]
     },
     {
-      "id": "jan-tankard-s-bete-noire",
-      "title": "Jan Tankard’s Bête Noire",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": null,
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "Jazz"
-      ],
-      "cinemas": [
-        "Lido Cinemas"
-      ],
-      "sessions": [
-        {
-          "cinema": "Lido Cinemas",
-          "suburb": "Hawthorn",
-          "date": "2026-12-12",
-          "time": "20:00",
-          "bookingUrl": "https://www.lidocinemas.com.au/tickets?c=0000000003&s=112618",
-          "tags": [
-            "Jazz"
-          ]
-        }
-      ]
-    },
-    {
       "id": "jiff-wish-you-long-life",
       "title": "Wish You Long Life",
       "year": 2026,
@@ -70309,6 +70353,64 @@
           "tags": [
             "JIFF"
           ]
+        }
+      ]
+    },
+    {
+      "id": "home-alone-and-home-alone-2-lost-in-new-york",
+      "title": "Home Alone and Home Alone 2: Lost in New York",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/e6/mn/oi/ky/8IWPBT1rkAaI8Kpk5V3WfQRklJ7-0-600-0-900-crop.jpg?v=cb22d36a0e",
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [],
+      "cinemas": [
+        "Cinema Nova"
+      ],
+      "sessions": [
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-15",
+          "time": "19:00",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=391656",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "howl-s-moving-castle-laputa-castle-in-the-sky",
+      "title": "Howl's Moving Castle + Laputa Castle in the Sky",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/0/6/2/49062-howl-s-moving-castle-0-600-0-900-crop.jpg?v=fde81bda52",
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [],
+      "cinemas": [
+        "Cinema Nova"
+      ],
+      "sessions": [
+        {
+          "cinema": "Cinema Nova",
+          "suburb": "Carlton",
+          "date": "2026-12-08",
+          "time": "19:00",
+          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=391655",
+          "tags": []
         }
       ]
     },
@@ -70424,64 +70526,6 @@
           "date": "2026-12-13",
           "time": "23:00",
           "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=180&session=6732",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "home-alone-and-home-alone-2-lost-in-new-york",
-      "title": "Home Alone and Home Alone 2: Lost in New York",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/e6/mn/oi/ky/8IWPBT1rkAaI8Kpk5V3WfQRklJ7-0-600-0-900-crop.jpg?v=cb22d36a0e",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Cinema Nova"
-      ],
-      "sessions": [
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-15",
-          "time": "19:00",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=391656",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "howl-s-moving-castle-laputa-castle-in-the-sky",
-      "title": "Howl's Moving Castle + Laputa Castle in the Sky",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/0/6/2/49062-howl-s-moving-castle-0-600-0-900-crop.jpg?v=fde81bda52",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "Cinema Nova"
-      ],
-      "sessions": [
-        {
-          "cinema": "Cinema Nova",
-          "suburb": "Carlton",
-          "date": "2026-12-08",
-          "time": "19:00",
-          "bookingUrl": "https://ticketing.cinemanova.com.au/Ticketing/visSelectTickets.aspx?cinemacode=1&txtSessionId=391655",
           "tags": []
         }
       ]

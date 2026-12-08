@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T01:32:33.676Z",
+  "updatedAt": "2026-12-08T01:38:15.935Z",
   "totalCinemas": 200,
-  "totalSessions": 54878,
+  "totalSessions": 55055,
   "cities": [
     {
       "id": "melbourne",
@@ -12,7 +12,7 @@
       "lon": 144.9631,
       "today": "2026-12-08",
       "totalFilms": 198,
-      "totalSessions": 7487,
+      "totalSessions": 7491,
       "cinemaCount": 55,
       "dataUrl": "/data/melbourne.json"
     },
@@ -24,8 +24,8 @@
       "lat": -33.8688,
       "lon": 151.2093,
       "today": "2026-12-08",
-      "totalFilms": 176,
-      "totalSessions": 16889,
+      "totalFilms": 177,
+      "totalSessions": 17050,
       "cinemaCount": 44,
       "dataUrl": "/data/sydney.json"
     },
@@ -38,7 +38,7 @@
       "lon": 153.0251,
       "today": "2026-12-08",
       "totalFilms": 169,
-      "totalSessions": 11762,
+      "totalSessions": 11752,
       "cinemaCount": 36,
       "dataUrl": "/data/brisbane.json"
     },
@@ -51,7 +51,7 @@
       "lon": 115.8605,
       "today": "2026-12-08",
       "totalFilms": 197,
-      "totalSessions": 8370,
+      "totalSessions": 8369,
       "cinemaCount": 28,
       "dataUrl": "/data/perth.json"
     },
@@ -63,8 +63,8 @@
       "lat": -34.9285,
       "lon": 138.6007,
       "today": "2026-12-08",
-      "totalFilms": 140,
-      "totalSessions": 6215,
+      "totalFilms": 139,
+      "totalSessions": 6244,
       "cinemaCount": 19,
       "dataUrl": "/data/adelaide.json"
     },
@@ -76,8 +76,8 @@
       "lat": -35.2809,
       "lon": 149.13,
       "today": "2026-12-08",
-      "totalFilms": 132,
-      "totalSessions": 2693,
+      "totalFilms": 130,
+      "totalSessions": 2687,
       "cinemaCount": 7,
       "dataUrl": "/data/canberra.json"
     },

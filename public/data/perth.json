@@ -7,11 +7,11 @@
     "lat": -31.9505,
     "lon": 115.8605
   },
-  "updatedAt": "2026-12-08T01:32:33.676Z",
+  "updatedAt": "2026-12-08T01:38:15.935Z",
   "today": "2026-12-08",
   "totalFilms": 197,
-  "totalSessions": 8370,
-  "ratedFilms": 154,
+  "totalSessions": 8369,
+  "ratedFilms": 153,
   "cinemas": [
     {
       "name": "Camelot Outdoor Cinema",
@@ -101,7 +101,7 @@
       "name": "Luna On SX, Fremantle",
       "suburb": "Fremantle",
       "tier": "indie",
-      "sessions": 173
+      "sessions": 174
     },
     {
       "name": "Luna Outdoor",
@@ -167,7 +167,7 @@
       "name": "The Revival House",
       "suburb": "Como",
       "tier": "indie",
-      "sessions": 43
+      "sessions": 41
     },
     {
       "name": "UWA Somerville Auditorium",
@@ -184,144 +184,144 @@
   ],
   "sources": [
     {
+      "name": "HOYTS Cinemas AU",
+      "ok": true,
+      "sessions": 15458,
+      "invalid": 0,
+      "ms": 1259
+    },
+    {
       "name": "Sun Theatre",
       "ok": true,
-      "sessions": 105,
+      "sessions": 104,
       "invalid": 0,
-      "ms": 242
+      "ms": 1764
     },
     {
       "name": "Eclipse Cinema",
       "ok": true,
       "sessions": 130,
       "invalid": 0,
-      "ms": 303
-    },
-    {
-      "name": "HOYTS Cinemas AU",
-      "ok": true,
-      "sessions": 15458,
-      "invalid": 0,
-      "ms": 1247
+      "ms": 1795
     },
     {
       "name": "Thornbury Picture House",
       "ok": true,
       "sessions": 43,
       "invalid": 0,
-      "ms": 2091
+      "ms": 1887
     },
     {
       "name": "Canberra Indies",
       "ok": true,
-      "sessions": 350,
+      "sessions": 349,
       "invalid": 0,
-      "ms": 2363
+      "ms": 2413
     },
     {
       "name": "The Astor Theatre",
       "ok": true,
       "sessions": 34,
       "invalid": 0,
-      "ms": 3455
-    },
-    {
-      "name": "Darwin Cinemas",
-      "ok": true,
-      "sessions": 164,
-      "invalid": 0,
-      "ms": 3600
+      "ms": 3349
     },
     {
       "name": "Hobart Cinemas",
       "ok": true,
       "sessions": 1314,
       "invalid": 0,
-      "ms": 3945
-    },
-    {
-      "name": "Reading Cinemas AU",
-      "ok": true,
-      "sessions": 3499,
-      "invalid": 0,
-      "ms": 4584
+      "ms": 3558
     },
     {
       "name": "Lido / Classic / Cameo",
       "ok": true,
       "sessions": 804,
       "invalid": 0,
-      "ms": 4569
+      "ms": 3720
+    },
+    {
+      "name": "Darwin Cinemas",
+      "ok": true,
+      "sessions": 164,
+      "invalid": 0,
+      "ms": 3793
     },
     {
       "name": "Sydney Indies",
       "ok": true,
       "sessions": 1211,
       "invalid": 0,
-      "ms": 5888
+      "ms": 4537
     },
     {
-      "name": "Event / BCC Cinemas AU",
+      "name": "Reading Cinemas AU",
       "ok": true,
-      "sessions": 15073,
+      "sessions": 3499,
       "invalid": 0,
-      "ms": 7133
+      "ms": 5419
     },
     {
       "name": "Dendy Cinemas AU",
       "ok": true,
       "sessions": 3346,
       "invalid": 0,
-      "ms": 7420
+      "ms": 6113
+    },
+    {
+      "name": "Event / BCC Cinemas AU",
+      "ok": true,
+      "sessions": 15226,
+      "invalid": 0,
+      "ms": 7046
     },
     {
       "name": "ACMI",
       "ok": true,
       "sessions": 26,
       "invalid": 0,
-      "ms": 8956
-    },
-    {
-      "name": "Palace Cinemas AU",
-      "ok": true,
-      "sessions": 5898,
-      "invalid": 0,
-      "ms": 9673
+      "ms": 9268
     },
     {
       "name": "Cinema Nova",
       "ok": true,
       "sessions": 519,
       "invalid": 0,
-      "ms": 9754
+      "ms": 9391
+    },
+    {
+      "name": "Palace Cinemas AU",
+      "ok": true,
+      "sessions": 5896,
+      "invalid": 0,
+      "ms": 9925
     },
     {
       "name": "Perth Indies",
       "ok": true,
       "sessions": 1160,
       "invalid": 0,
-      "ms": 10990
+      "ms": 10509
     },
     {
       "name": "Brisbane Indies",
       "ok": true,
       "sessions": 2089,
       "invalid": 0,
-      "ms": 28599
+      "ms": 25033
     },
     {
       "name": "Adelaide Indies",
       "ok": true,
-      "sessions": 2522,
+      "sessions": 2552,
       "invalid": 0,
-      "ms": 69599
+      "ms": 59007
     },
     {
       "name": "Melbourne Extras",
       "ok": true,
       "sessions": 3525,
       "invalid": 0,
-      "ms": 156983
+      "ms": 155419
     }
   ],
   "films": [
@@ -339,7 +339,7 @@
       "synopsis": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. ",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/HvW_N5p1q44",
       "letterboxdRating": 4.6,
-      "letterboxdRatingsCount": 1411736,
+      "letterboxdRatingsCount": 1412207,
       "letterboxdUrl": "https://letterboxd.com/film/you-can-see-everything/",
       "tags": [
         "LUX",
@@ -3099,7 +3099,7 @@
       "synopsis": "From the makers of Coraline, Wildwood is a sweeping, darkly magical adventure about a young girl who ventures into a dangerous hidden forest to rescue her brother.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Q26nSA8EMR0",
       "letterboxdRating": 4.36,
-      "letterboxdRatingsCount": 695089,
+      "letterboxdRatingsCount": 695145,
       "letterboxdUrl": "https://letterboxd.com/film/wildwood-2026/",
       "tags": [
         "D-BOX",
@@ -3694,7 +3694,7 @@
       "synopsis": "Christopher Nolan’s next film, The Odyssey, is a mythic action epic shot across the world using brand new IMAX® film technology. ",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/a47TqJCIjD8",
       "letterboxdRating": 4.33,
-      "letterboxdRatingsCount": 4993984,
+      "letterboxdRatingsCount": 4993980,
       "letterboxdUrl": "https://letterboxd.com/film/the-odyssey-2026/",
       "tags": [
         "IMAX",
@@ -3980,7 +3980,7 @@
       "synopsis": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction… but an unexpected friendship means he may not have to do it alone.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Q2UjkMU_ZWQ?rel=0&wmode=transparent",
       "letterboxdRating": 4.31,
-      "letterboxdRatingsCount": 4897625,
+      "letterboxdRatingsCount": 4897614,
       "letterboxdUrl": "https://letterboxd.com/film/project-hail-mary/",
       "tags": [],
       "cinemas": [
@@ -4012,7 +4012,7 @@
       "synopsis": "Palme d’Or-winning director Koreeda Hirokazu (‘Shoplifters’, ’Like Father Like Son’, ‘The Truth’) brings his signature humanism to LOOK BACK, a deeply moving adaptation of Tatsuki Fujimoto’s acclaimed 'one-shot' manga about the wild emotional swings of childhood friendship, and the process of finding your voice through art.\n\nNorthern Japan. Fourth-grader Fujino enjoys the admiration of her classmates, who delight in the four-panel comics she publishes in the school newspaper. But her confidence is shaken when Kyōmoto – a reclusive classmate whose social anxiety keeps her from attending school - begins submitting work of extraordinary and superior skill. What starts as quiet rivalry soon evolves into a profound creative partnership, bound by a shared devotion to illustration. As they grow together - and eventually apart - their journey traces the fragile interplay of connection, ambition and regret...\n\nShot entirely on 35mm over the course of a year in Nikaho – Fujimoto's own hometown, in the shadow of majestic Mount Chōkai – LOOK BACK follows the seasons as faithfully as its heroines follow their pens: snow and cherry blossoms, summer rice paddies, autumn harvests; the richly grained images give every frame the warmth of treasured photographs. The lead actresses spent four months learning to draw before cameras rolled, conveying a devotion felt in every scratch of pen on paper. Their younger counterparts, real-life classmates cast from a national search, are equally captivating as the characters in their primary school years.\n\nHailed as one of Koreeda’s finest films after its Venice premiere, where it collected five prizes (including the prestigious SIGNIS Award), LOOK BACK builds to a final, breathtaking flourish of artistry. A luminous ode to friendship and the creative spirit, it serves as a reminder to cherish the people who push us forward, and to savour those shared days while they last.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/nKmD2WjnV9g",
       "letterboxdRating": 4.28,
-      "letterboxdRatingsCount": 560497,
+      "letterboxdRatingsCount": 560499,
       "letterboxdUrl": "https://letterboxd.com/film/look-back-2024/",
       "tags": [
         "BOUTIQUE RCLN"
@@ -4745,7 +4745,7 @@
       "synopsis": "From Academy Award and six-time BAFTA winning writer-director Martin McDonagh (The Banshees of Inisherin, Three Billboards Outside Ebbing, Missouri) comes WILD HORSE NINE, a blistering dark comedy about aging, guilt, friendship and the impossible attempt to negotiate with one’s own past. Spearheaded by powerhouses, Academy Award nominee John Malkovich and Academy Award winner Sam Rockwell, in two phenomenal, Oscar-worthy performances.\n\nShortly before the 1973 Chilean coup, CIA agents Chris (Malkovich) and Lee (Rockwell) are dispatched from Santiago to Easter Island by their bureau chief, MJ (Golden Globe winner Steve Buscemi). Amongst the Island's iconic statues, the longtime partners wrestle with their dark pasts and present conspiracies and Chris begins to question whether he and Lee were ever friends, and whether there is an ulterior motive behind the trip. As Chris's newfound bond with a pair of rebellious students (Mariana di Girolamo and Ailín Salas) threatens to send everyone’s trip to this remote paradise sideways, Lee must grapple with the secret mission he has been tasked to complete.\n\nAn unexpectedly moving reckoning of friendship, morality, and lives spent doing terrible things, WILD HORSE NINE is an absurdly poetic, deeply melancholy, and ultimately devastating exploration of what it means to be human, beautifully showcasing how we are all just living one day at a time until time runs out. With a wickedly entertaining and cynical yet soulful performance from Malkovich, with many calling it his finest performance of the 21st century.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/U3aeVKrTpeU",
       "letterboxdRating": 4.14,
-      "letterboxdRatingsCount": 409876,
+      "letterboxdRatingsCount": 409957,
       "letterboxdUrl": "https://letterboxd.com/film/wild-horse-nine/",
       "tags": [
         "BOUTIQUE RCLN"
@@ -5461,255 +5461,6 @@
       ]
     },
     {
-      "id": "godzilla-minus-zero",
-      "title": "Godzilla Minus One",
-      "year": 2023,
-      "director": "Takashi Yamazaki",
-      "runtime": 135,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/5/7/0/6/845706-godzilla-minus-one-0-600-0-900-crop.jpg?v=77a601d6de",
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Action"
-      ],
-      "tagline": "Live and Fight. Survive and Resist.",
-      "synopsis": "GODZILLA MINUS ZERO picks up in 1949, two years after the tumultuous events of Godzilla Minus One, and continues the story of the Shikishima family. ",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/MSp68m8OJus?rel=0&wmode=transparent",
-      "letterboxdRating": 4.08,
-      "letterboxdRatingsCount": 1128821,
-      "letterboxdUrl": "https://letterboxd.com/film/godzilla-minus-one/",
-      "tags": [
-        "Japanese, Eng Sub"
-      ],
-      "cinemas": [
-        "Hoyts Carousel",
-        "Hoyts Rockingham",
-        "Hoyts Warwick"
-      ],
-      "sessions": [
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-08",
-          "time": "10:10",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539479",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Rockingham",
-          "suburb": "Rockingham",
-          "date": "2026-12-08",
-          "time": "11:50",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=ROKCIN&sessionId=13141",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-08",
-          "time": "14:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539506",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-08",
-          "time": "18:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539524",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-09",
-          "time": "10:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539544",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Rockingham",
-          "suburb": "Rockingham",
-          "date": "2026-12-09",
-          "time": "11:50",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=ROKCIN&sessionId=13186",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-09",
-          "time": "14:45",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539572",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-09",
-          "time": "18:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539590",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-10",
-          "time": "15:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539436",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-10",
-          "time": "18:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539449",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-11",
-          "time": "15:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539803",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-11",
-          "time": "18:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539815",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-12",
-          "time": "15:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539866",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Warwick",
-          "suburb": "Warwick",
-          "date": "2026-12-12",
-          "time": "15:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WARCIN&sessionId=65527",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-12",
-          "time": "18:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539877",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-13",
-          "time": "15:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539928",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Warwick",
-          "suburb": "Warwick",
-          "date": "2026-12-13",
-          "time": "15:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WARCIN&sessionId=65546",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-13",
-          "time": "18:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539937",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-14",
-          "time": "15:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539681",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-14",
-          "time": "18:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539694",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-15",
-          "time": "15:00",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539746",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        },
-        {
-          "cinema": "Hoyts Carousel",
-          "suburb": "Cannington",
-          "date": "2026-12-15",
-          "time": "18:15",
-          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539757",
-          "tags": [
-            "Japanese, Eng Sub"
-          ]
-        }
-      ]
-    },
-    {
       "id": "trash-classics-true-stories",
       "title": "True Stories",
       "year": 1986,
@@ -5790,7 +5541,7 @@
       "synopsis": "Straight from an acclaimed festival run, Academy Award nominated writer-director Jesse Eisenberg’s (A Real Pain) hilarious musical comedy, THE DEBUT is a witty and ludicrously invigorating exploration of art, identity and reinvention, celebrating the liberating art of performance while also taking aim at those who take their passion way, way too far. With Julianne Moore delivering a showstopping performance that firmly places her as one of the frontrunners of this year’s Best Actress conversation.\n\nMona Friedman (Academy Award winner Julianne Moore) a meek, unassuming housewife begins to feel forlorn and sidelined in her life, as her children graduate school and her husband becomes increasingly distant. When the opportunity arises to audition for a small community theatre, she jumps at the chance and is unexpectedly cast in the production. Warmly welcomed by the community, Mona begins to delve into the realm of acting and performance. Under the tutelage of domineering theatre director Jerry (Academy Award nominee Paul Giamatti) who sees a spark and begins to push her to test the limits of what she can bring to the role, Mona slowly begins to transform into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role.\n\nA wildly funny and unexpectedly moving portrait of freedom and embracing the challenges of finding one’s voice and power to be who you want to be, THE DEBUT is performed with such breathtaking commitment that watching it becomes its own kind of theatrical high. Moore gives one of the most defined, convincing turns in her already illustrious career, with her nuanced performance giving an unmatched emotional depth and authenticity to Mona and all those who struggle with finding their own voice.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/bFxFy35-DCE",
       "letterboxdRating": 4.06,
-      "letterboxdRatingsCount": 17530,
+      "letterboxdRatingsCount": 17531,
       "letterboxdUrl": "https://letterboxd.com/film/the-debut-2026/",
       "tags": [
         "Special Event",
@@ -6149,7 +5900,7 @@
       "synopsis": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/Tt5F0DQoWJA?si=YOYPGjk87i6C7HF1",
       "letterboxdRating": 4.02,
-      "letterboxdRatingsCount": 4982020,
+      "letterboxdRatingsCount": 4982335,
       "letterboxdUrl": "https://letterboxd.com/film/spider-man-brand-new-day/",
       "tags": [
         "Xtremescreen",
@@ -8278,6 +8029,255 @@
       ]
     },
     {
+      "id": "godzilla-minus-zero",
+      "title": "Godzilla Minus Zero",
+      "year": null,
+      "director": "Takashi Yamazaki",
+      "runtime": 135,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/6/6/8/4/1266684-godzilla-minus-zero-0-600-0-900-crop.jpg?v=38989be61d",
+      "genres": [
+        "Action",
+        "Horror",
+        "Science Fiction"
+      ],
+      "tagline": "There is no third time. Everything ends here.",
+      "synopsis": "GODZILLA MINUS ZERO picks up in 1949, two years after the tumultuous events of Godzilla Minus One, and continues the story of the Shikishima family. ",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/XbWoyfA44qA?rel=0&wmode=transparent",
+      "letterboxdRating": 3.97,
+      "letterboxdRatingsCount": 453371,
+      "letterboxdUrl": "https://letterboxd.com/film/godzilla-minus-zero/",
+      "tags": [
+        "Japanese, Eng Sub"
+      ],
+      "cinemas": [
+        "Hoyts Carousel",
+        "Hoyts Rockingham",
+        "Hoyts Warwick"
+      ],
+      "sessions": [
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-08",
+          "time": "10:10",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539479",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Rockingham",
+          "suburb": "Rockingham",
+          "date": "2026-12-08",
+          "time": "11:50",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=ROKCIN&sessionId=13141",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-08",
+          "time": "14:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539506",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-08",
+          "time": "18:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539524",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-09",
+          "time": "10:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539544",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Rockingham",
+          "suburb": "Rockingham",
+          "date": "2026-12-09",
+          "time": "11:50",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=ROKCIN&sessionId=13186",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-09",
+          "time": "14:45",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539572",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-09",
+          "time": "18:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539590",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-10",
+          "time": "15:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539436",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-10",
+          "time": "18:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539449",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-11",
+          "time": "15:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539803",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-11",
+          "time": "18:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539815",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-12",
+          "time": "15:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539866",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Warwick",
+          "suburb": "Warwick",
+          "date": "2026-12-12",
+          "time": "15:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WARCIN&sessionId=65527",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-12",
+          "time": "18:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539877",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-13",
+          "time": "15:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539928",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Warwick",
+          "suburb": "Warwick",
+          "date": "2026-12-13",
+          "time": "15:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WARCIN&sessionId=65546",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-13",
+          "time": "18:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539937",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-14",
+          "time": "15:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539681",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-14",
+          "time": "18:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539694",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-15",
+          "time": "15:00",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539746",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        },
+        {
+          "cinema": "Hoyts Carousel",
+          "suburb": "Cannington",
+          "date": "2026-12-15",
+          "time": "18:15",
+          "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539757",
+          "tags": [
+            "Japanese, Eng Sub"
+          ]
+        }
+      ]
+    },
+    {
       "id": "the-nightmare-before-christmas",
       "title": "The Nightmare Before Christmas",
       "year": 2026,
@@ -8357,6 +8357,88 @@
           "date": "2027-01-29",
           "time": "19:00",
           "bookingUrl": "https://tickets.oztix.com.au/outlet/event/cff2af22-4ec4-4c9a-ab39-f24c2a6baabb",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "sense-and-sensibility",
+      "title": "Sense and Sensibility",
+      "year": 2026,
+      "director": "Georgia Oakley",
+      "runtime": 131,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/7/9/9/0/1/1379901-sense-and-sensibility-2026-0-600-0-900-crop.jpg?v=b5907f1c8c",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "tagline": "No one knows your heart like a sister.",
+      "synopsis": "No one knows your heart like a sister.\n\nFrom BAFTA nominated director Georgia Oakley (Blue Jean), comes the adaptation of Jane Austen’s beloved novel, SENSE AND SENSIBILITY, a sweeping period drama that follows three sisters’ experiences of love, loss and heartbreak.\n\nFollowing the death of their father, the Dashwood sisters; the sensible and prudent Elinor, the romantic and passionate Marianne, and the young Margaret, and their mother are left financially destitute, when their family estate, Norland Park, is left to their half-brother John on the basis of a law that limits the transfer of property to male heirs. Although he is instructed to take care of his sisters, John is dissuaded of his duty by his greedy wife and they are forced to move to Barton Cottage in rural Devonshire, offered to them by a generous relative Sir John Middleton.\n\nBefore leaving Norland, Elinor forms a quiet connection to Edward Ferrars, the brother of John’s wife, but they are separated when she moves and discovers his prior engagement to Lucy Steele. While Marianne struggles with her romantic aspirations when she must choose between the young and attractive John Willoughby and the older and sensible Colonel Brandon.\n\nFeaturing an outstanding lead cast, including Golden Globe nominee Daisy Edgar-Jones (Normal People) as Elinor, Esmé Creed-Miles (Hanna) as Marianne, BAFTA nominee George MacKay (1917) as Edward, Golden Globe nominee Caitríona Balfe (Outlander) as Mrs. Dashwood and BAFTA winner Fiona Shaw (Killing Eve) as Mrs. Jennings, SENSE AND SENSIBILITY artfully explores the contention between living by your head or by your heart, showcasing that by having a balance of both rational thought (sense) and genuine feeling (sensibility) one will live a truly content life.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/XPas2JTqspE",
+      "letterboxdRating": 3.95,
+      "letterboxdRatingsCount": 332229,
+      "letterboxdUrl": "https://letterboxd.com/film/sense-and-sensibility-2026/",
+      "tags": [],
+      "cinemas": [
+        "Telethon Community Cinemas Joondalup",
+        "Telethon Community Cinemas Murdoch",
+        "Windsor Cinema, Nedlands"
+      ],
+      "sessions": [
+        {
+          "cinema": "Windsor Cinema, Nedlands",
+          "suburb": "Nedlands",
+          "date": "2026-12-10",
+          "time": "14:00",
+          "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=WNDSOR&sessionIndex=31517",
+          "tags": []
+        },
+        {
+          "cinema": "Windsor Cinema, Nedlands",
+          "suburb": "Nedlands",
+          "date": "2026-12-12",
+          "time": "13:30",
+          "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=WNDSOR&sessionIndex=31525",
+          "tags": []
+        },
+        {
+          "cinema": "Telethon Community Cinemas Joondalup",
+          "suburb": "Joondalup",
+          "date": "2026-12-13",
+          "time": "19:45",
+          "bookingUrl": "https://communitycinemas.com.au/session/sense-and-sensibility-at-joondalup-on-2026-12-13t194500/",
+          "tags": []
+        },
+        {
+          "cinema": "Telethon Community Cinemas Murdoch",
+          "suburb": "Murdoch",
+          "date": "2026-12-13",
+          "time": "19:45",
+          "bookingUrl": "https://communitycinemas.com.au/session/sense-and-sensibility-at-murdoch-on-2026-12-13t194500/",
+          "tags": []
+        },
+        {
+          "cinema": "Windsor Cinema, Nedlands",
+          "suburb": "Nedlands",
+          "date": "2026-12-14",
+          "time": "14:00",
+          "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=WNDSOR&sessionIndex=31534",
+          "tags": []
+        },
+        {
+          "cinema": "Windsor Cinema, Nedlands",
+          "suburb": "Nedlands",
+          "date": "2026-12-15",
+          "time": "14:00",
+          "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=WNDSOR&sessionIndex=31538",
+          "tags": []
+        },
+        {
+          "cinema": "Windsor Cinema, Nedlands",
+          "suburb": "Nedlands",
+          "date": "2026-12-16",
+          "time": "13:00",
+          "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=WNDSOR&sessionIndex=31542",
           "tags": []
         }
       ]
@@ -19543,7 +19625,7 @@
     {
       "id": "dune-re-issue",
       "title": "Dune",
-      "year": 2021,
+      "year": null,
       "director": "Denis Villeneuve",
       "runtime": 165,
       "poster": "https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751",
@@ -19555,20 +19637,12 @@
       "synopsis": "A mythic and emotionally charged hero’s journey, “Dune” tells the story of Paul Atreides, a brilliant and gifted young man born into a great destiny.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Cltyas8Lt2A?rel=0&wmode=transparent",
       "letterboxdRating": 3.9,
-      "letterboxdRatingsCount": 4757573,
+      "letterboxdRatingsCount": 4757452,
       "letterboxdUrl": "https://letterboxd.com/film/dune-2021/",
       "tags": [
-        "IMAX",
-        "Double Feature",
-        "Recliner",
-        "Infra-Red Hearing",
-        "Special Event",
-        "V-Max",
-        "Audio Description"
+        "IMAX"
       ],
       "cinemas": [
-        "Event Cinemas Innaloo",
-        "Event Cinemas Whitford",
         "Hoyts Carousel"
       ],
       "sessions": [
@@ -19583,20 +19657,6 @@
           ]
         },
         {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-08",
-          "time": "11:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15795909",
-          "tags": [
-            "Double Feature",
-            "IMAX",
-            "Recliner",
-            "Infra-Red Hearing",
-            "Special Event"
-          ]
-        },
-        {
           "cinema": "Hoyts Carousel",
           "suburb": "Cannington",
           "date": "2026-12-09",
@@ -19607,20 +19667,6 @@
           ]
         },
         {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-09",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15795906",
-          "tags": [
-            "Double Feature",
-            "IMAX",
-            "Recliner",
-            "Infra-Red Hearing",
-            "Special Event"
-          ]
-        },
-        {
           "cinema": "Hoyts Carousel",
           "suburb": "Cannington",
           "date": "2026-12-15",
@@ -19628,33 +19674,6 @@
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539647",
           "tags": [
             "IMAX"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-15",
-          "time": "17:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810393",
-          "tags": [
-            "Double Feature",
-            "IMAX",
-            "Recliner",
-            "Infra-Red Hearing",
-            "Special Event"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Whitford",
-          "suburb": "Hillarys",
-          "date": "2026-12-15",
-          "time": "17:45",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15802016",
-          "tags": [
-            "Double Feature",
-            "V-Max",
-            "Audio Description",
-            "Special Event"
           ]
         }
       ]
@@ -19783,88 +19802,6 @@
           "date": "2027-03-14",
           "time": "19:30",
           "bookingUrl": "https://tickets.perthfestival.com.au/79989/79994",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "sense-and-sensibility",
-      "title": "Sense and Sensibility",
-      "year": 1995,
-      "director": "Ang Lee",
-      "runtime": 131,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/2/3/2/49232-sense-and-sensibility-0-600-0-900-crop.jpg?v=15cebc0b43",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "tagline": "Lose your heart and come to your senses.",
-      "synopsis": "No one knows your heart like a sister.\n\nFrom BAFTA nominated director Georgia Oakley (Blue Jean), comes the adaptation of Jane Austen’s beloved novel, SENSE AND SENSIBILITY, a sweeping period drama that follows three sisters’ experiences of love, loss and heartbreak.\n\nFollowing the death of their father, the Dashwood sisters; the sensible and prudent Elinor, the romantic and passionate Marianne, and the young Margaret, and their mother are left financially destitute, when their family estate, Norland Park, is left to their half-brother John on the basis of a law that limits the transfer of property to male heirs. Although he is instructed to take care of his sisters, John is dissuaded of his duty by his greedy wife and they are forced to move to Barton Cottage in rural Devonshire, offered to them by a generous relative Sir John Middleton.\n\nBefore leaving Norland, Elinor forms a quiet connection to Edward Ferrars, the brother of John’s wife, but they are separated when she moves and discovers his prior engagement to Lucy Steele. While Marianne struggles with her romantic aspirations when she must choose between the young and attractive John Willoughby and the older and sensible Colonel Brandon.\n\nFeaturing an outstanding lead cast, including Golden Globe nominee Daisy Edgar-Jones (Normal People) as Elinor, Esmé Creed-Miles (Hanna) as Marianne, BAFTA nominee George MacKay (1917) as Edward, Golden Globe nominee Caitríona Balfe (Outlander) as Mrs. Dashwood and BAFTA winner Fiona Shaw (Killing Eve) as Mrs. Jennings, SENSE AND SENSIBILITY artfully explores the contention between living by your head or by your heart, showcasing that by having a balance of both rational thought (sense) and genuine feeling (sensibility) one will live a truly content life.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/XPas2JTqspE",
-      "letterboxdRating": 3.88,
-      "letterboxdRatingsCount": 272283,
-      "letterboxdUrl": "https://letterboxd.com/film/sense-and-sensibility/",
-      "tags": [],
-      "cinemas": [
-        "Telethon Community Cinemas Joondalup",
-        "Telethon Community Cinemas Murdoch",
-        "Windsor Cinema, Nedlands"
-      ],
-      "sessions": [
-        {
-          "cinema": "Windsor Cinema, Nedlands",
-          "suburb": "Nedlands",
-          "date": "2026-12-10",
-          "time": "14:00",
-          "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=WNDSOR&sessionIndex=31517",
-          "tags": []
-        },
-        {
-          "cinema": "Windsor Cinema, Nedlands",
-          "suburb": "Nedlands",
-          "date": "2026-12-12",
-          "time": "13:30",
-          "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=WNDSOR&sessionIndex=31525",
-          "tags": []
-        },
-        {
-          "cinema": "Telethon Community Cinemas Joondalup",
-          "suburb": "Joondalup",
-          "date": "2026-12-13",
-          "time": "19:45",
-          "bookingUrl": "https://communitycinemas.com.au/session/sense-and-sensibility-at-joondalup-on-2026-12-13t194500/",
-          "tags": []
-        },
-        {
-          "cinema": "Telethon Community Cinemas Murdoch",
-          "suburb": "Murdoch",
-          "date": "2026-12-13",
-          "time": "19:45",
-          "bookingUrl": "https://communitycinemas.com.au/session/sense-and-sensibility-at-murdoch-on-2026-12-13t194500/",
-          "tags": []
-        },
-        {
-          "cinema": "Windsor Cinema, Nedlands",
-          "suburb": "Nedlands",
-          "date": "2026-12-14",
-          "time": "14:00",
-          "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=WNDSOR&sessionIndex=31534",
-          "tags": []
-        },
-        {
-          "cinema": "Windsor Cinema, Nedlands",
-          "suburb": "Nedlands",
-          "date": "2026-12-15",
-          "time": "14:00",
-          "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=WNDSOR&sessionIndex=31538",
-          "tags": []
-        },
-        {
-          "cinema": "Windsor Cinema, Nedlands",
-          "suburb": "Nedlands",
-          "date": "2026-12-16",
-          "time": "13:00",
-          "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=WNDSOR&sessionIndex=31542",
           "tags": []
         }
       ]
@@ -20209,7 +20146,7 @@
     {
       "id": "i-play-rocky",
       "title": "I Play Rocky",
-      "year": 2027,
+      "year": 2026,
       "director": "Peter Farrelly",
       "runtime": 128,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/7/0/2/2/8/1170228-i-play-rocky-0-600-0-900-crop.jpg?v=d568ec1f72",
@@ -20221,7 +20158,7 @@
       "synopsis": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/vvZI-mqaxHI",
       "letterboxdRating": 3.84,
-      "letterboxdRatingsCount": 136235,
+      "letterboxdRatingsCount": 136278,
       "letterboxdUrl": "https://letterboxd.com/film/i-play-rocky/",
       "tags": [
         "Xtremescreen",
@@ -21507,7 +21444,7 @@
     {
       "id": "the-beloved",
       "title": "The Beloved",
-      "year": 2026,
+      "year": null,
       "director": "Rodrigo Sorogoyen",
       "runtime": 136,
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/6/8/3/5/7/968357-the-beloved-2026-0-600-0-900-crop.jpg?v=4479b11471",
@@ -21518,7 +21455,7 @@
       "synopsis": "The acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his new project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/2I5LLG2XBco?rel=0&wmode=transparent",
       "letterboxdRating": 3.84,
-      "letterboxdRatingsCount": 61479,
+      "letterboxdRatingsCount": 61475,
       "letterboxdUrl": "https://letterboxd.com/film/the-beloved-2026/",
       "tags": [],
       "cinemas": [
@@ -21735,7 +21672,7 @@
     {
       "id": "black-christmas::2026",
       "title": "Black Christmas",
-      "year": 2026,
+      "year": 1974,
       "director": "Bob Clark",
       "runtime": 98,
       "poster": "https://a.ltrbxd.com/resized/film-poster/4/1/3/0/5/41305-black-christmas-0-600-0-900-crop.jpg?v=d92adfabac",
@@ -21748,7 +21685,7 @@
       "synopsis": "Twas the night before Christmas… a killer on the loose.\n\nReturning to cinemas over half a century on from its terrifying release, director Bob Clark’s (Murder by Decree) holiday horror, BLACK CHRISTMAS.\n\nIt's time for Christmas break, and the sorority sisters make plans for the holiday, but the strange anonymous phone calls are beginning to put them on edge. When Clare disappears, they contact the police, who don't express much concern. Meanwhile Jess is planning to get an abortion, but boyfriend Peter is very much against it. The police finally begin to get concerned when a 13-year-old girl is found dead in the park. They set up a wiretap to the sorority house, but will they be in time to prevent a sorority girl attrition problem?\n\nA pioneer in the slasher genre, BLACK CHRISTMAS, is a frightening and anxiety inducing antidote to the saccharine sweetness of most Christmastime fare. Featuring a standout cast, including Olivia Hussey (Romeo and Juliet), Margot Kidder (Superman) and John Saxon (A Nightmare on Elm Street), BLACK CHRISTMAS is filled with stylish visuals, fiendishly inventive slaughter and unexpected twists.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/TbzMWFXkOaY?rel=0&wmode=transparent",
       "letterboxdRating": 3.83,
-      "letterboxdRatingsCount": 239852,
+      "letterboxdRatingsCount": 239879,
       "letterboxdUrl": "https://letterboxd.com/film/black-christmas/",
       "tags": [
         "RETRO"
@@ -22150,7 +22087,7 @@
     {
       "id": "i-love-boosters",
       "title": "I Love Boosters",
-      "year": 2026,
+      "year": null,
       "director": "Boots Riley",
       "runtime": 113,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/0/8/1/0/1110810-i-love-boosters-0-600-0-900-crop.jpg?v=a760551168",
@@ -22163,7 +22100,7 @@
       "synopsis": "A fearless crew of inventive young women turn shoplifting into a radical act of defiance.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/I1xZegSgN8w?rel=0&wmode=transparent",
       "letterboxdRating": 3.78,
-      "letterboxdRatingsCount": 241205,
+      "letterboxdRatingsCount": 241197,
       "letterboxdUrl": "https://letterboxd.com/film/i-love-boosters/",
       "tags": [],
       "cinemas": [
@@ -22216,7 +22153,7 @@
     {
       "id": "the-sheep-detectives",
       "title": "The Sheep Detectives",
-      "year": 2026,
+      "year": null,
       "director": "Kyle Balda",
       "runtime": 109,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/3/1/3/5/1183135-the-sheep-detectives-0-600-0-900-crop.jpg?v=c7b622176e",
@@ -22229,7 +22166,7 @@
       "synopsis": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/826SRt1CFbg?rel=0&wmode=transparent",
       "letterboxdRating": 3.77,
-      "letterboxdRatingsCount": 1163774,
+      "letterboxdRatingsCount": 1163758,
       "letterboxdUrl": "https://letterboxd.com/film/the-sheep-detectives/",
       "tags": [],
       "cinemas": [
@@ -22396,7 +22333,7 @@
     {
       "id": "rams",
       "title": "Rams",
-      "year": 2015,
+      "year": null,
       "director": "Grímur Hákonarson",
       "runtime": 93,
       "poster": "https://a.ltrbxd.com/resized/film-poster/2/6/4/9/3/1/264931-rams-0-600-0-900-crop.jpg?v=92e429900d",
@@ -22427,7 +22364,7 @@
     {
       "id": "artificial",
       "title": "Artificial",
-      "year": 2026,
+      "year": null,
       "director": "Luca Guadagnino",
       "runtime": 141,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/6/8/6/7/2/1368672-artificial-2026-0-600-0-900-crop.jpg?v=dcf7eb1991",
@@ -22553,7 +22490,7 @@
       "synopsis": "Winner of the NEXT Innovator Award at the 2026 Sundance Film Festival, the heartwarming comedy, THE INCOMER, follows reclusive siblings Sandy (Grant O’Rourke, Outlander) and Isla (Gayle Rankin, GLOW) and the hilarious lengths they will employ to defend their breathtaking remote Scottish isle home from dreaded “incomers”.\n\nOne day, Daniel (Domhnall Gleeson, About Time), an awkward and socially inept council official arrives to evacuate the siblings. Bringing with him the strange mainland ways of laws, paperwork, veganism and internet wizardry, he turns their world upside down. As long-held beliefs begin to crumble, each of them must confront the truth, embrace change, and dare to imagine a life beyond the island while fighting to preserve the heritage they have sworn to defend.\n\nA vibrant, heartfelt and wonderfully weird, genre-defying fairytale that perfectly melds themes of love and loss with those of betrayal and beginnings, THE INCOMER is a prime example of deft storytelling meeting a perfect ensemble, with writer-director Louis Paxton beautifully exploring the delightfully strange dance that is human connection.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/iIwWrsIJUfI",
       "letterboxdRating": 3.71,
-      "letterboxdRatingsCount": 22235,
+      "letterboxdRatingsCount": 22236,
       "letterboxdUrl": "https://letterboxd.com/film/the-incomer/",
       "tags": [],
       "cinemas": [
@@ -22889,7 +22826,7 @@
     {
       "id": "clayface",
       "title": "Clayface",
-      "year": 2026,
+      "year": null,
       "director": "James Watkins",
       "runtime": 108,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/6/3/6/1284636-clayface-0-600-0-900-crop.jpg?v=eb305849d5",
@@ -22902,7 +22839,7 @@
       "synopsis": "A shape-shifting creature made of magical clay haunts Gotham City, alternating between villain and ally of Batman. ",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/f7jlCqdtwdM?rel=0&wmode=transparent",
       "letterboxdRating": 3.7,
-      "letterboxdRatingsCount": 950052,
+      "letterboxdRatingsCount": 949941,
       "letterboxdUrl": "https://letterboxd.com/film/clayface/",
       "tags": [],
       "cinemas": [
@@ -23010,7 +22947,7 @@
       "synopsis": "An affable fox hunter encounters a shape-shifting fox who offers him an opportunity to transform his partner into the perfect woman and in doing so take control. ",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/_XEZHlWlZ_o",
       "letterboxdRating": 3.68,
-      "letterboxdRatingsCount": 6938,
+      "letterboxdRatingsCount": 6939,
       "letterboxdUrl": "https://letterboxd.com/film/the-fox-2025/",
       "tags": [
         "Original",
@@ -24558,7 +24495,7 @@
       "synopsis": "FATHERLAND centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) - actress, writer and rally driver. In the summer of 1949, at the height of the Cold War, father and daughter embark on a challenging and emotional road trip in a black Buick taking them across a Germany in ruins - from US dominated Frankfurt to Soviet controlled Weimar. Returning home after sixteen years of exile in the US, Thomas Mann has to face not only a divided fatherland, but also a deep fracture within his own family.\n\nWith FATHERLAND, Pawlikowski picks up where he left off with his award-winning Ida and Cold War, exploring – in his elliptic, distilled style - the themes of identity, family, love and guilt amid the turmoil and confusion of post-war Europe.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/k6Gt4BZGK5c",
       "letterboxdRating": 3.66,
-      "letterboxdRatingsCount": 73053,
+      "letterboxdRatingsCount": 73076,
       "letterboxdUrl": "https://letterboxd.com/film/fatherland-2026/",
       "tags": [],
       "cinemas": [
@@ -24658,7 +24595,7 @@
     {
       "id": "zootopia-2",
       "title": "Zootopia 2",
-      "year": 2025,
+      "year": null,
       "director": "Jared Bush, Byron Howard",
       "runtime": 108,
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/7/3/4/2/977342-zootopia-2-0-600-0-900-crop.jpg?v=00a15a97bc",
@@ -24673,7 +24610,7 @@
       "synopsis": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De’Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/sEgPQ7HKoBA?rel=0&wmode=transparent",
       "letterboxdRating": 3.66,
-      "letterboxdRatingsCount": 2060269,
+      "letterboxdRatingsCount": 2060251,
       "letterboxdUrl": "https://letterboxd.com/film/zootopia-2/",
       "tags": [],
       "cinemas": [
@@ -24706,7 +24643,7 @@
       "synopsis": "A fisherwoman lives on the fringes of a seaside village; she is unmarried, stinky, and constantly teased. One day, sick of her neighbors, she orders a wicker husband.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/3FqCH-Q_3TM",
       "letterboxdRating": 3.65,
-      "letterboxdRatingsCount": 289006,
+      "letterboxdRatingsCount": 289063,
       "letterboxdUrl": "https://letterboxd.com/film/wicker/",
       "tags": [
         "Original",
@@ -25913,7 +25850,7 @@
     {
       "id": "how-the-grinch-stole-christmas",
       "title": "How the Grinch Stole Christmas",
-      "year": 2000,
+      "year": null,
       "director": "Ron Howard",
       "runtime": 105,
       "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/5/5/3/47553-the-grinch-0-600-0-900-crop.jpg?v=38c8815075",
@@ -25926,7 +25863,7 @@
       "synopsis": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/UnyPPS1Z-Vs?rel=0&wmode=transparent",
       "letterboxdRating": 3.62,
-      "letterboxdRatingsCount": 1326034,
+      "letterboxdRatingsCount": 1325992,
       "letterboxdUrl": "https://letterboxd.com/film/how-the-grinch-stole-christmas-2000/",
       "tags": [],
       "cinemas": [
@@ -26062,7 +25999,7 @@
       "synopsis": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/mK1ZEQIaYRA",
       "letterboxdRating": 3.61,
-      "letterboxdRatingsCount": 1409806,
+      "letterboxdRatingsCount": 1409942,
       "letterboxdUrl": "https://letterboxd.com/film/primetime-2026/",
       "tags": [],
       "cinemas": [
@@ -26381,7 +26318,7 @@
     {
       "id": "toy-story-5",
       "title": "Toy Story 5",
-      "year": 2026,
+      "year": null,
       "director": "Andrew Stanton",
       "runtime": 102,
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/7/1/8/6/977186-toy-story-5-0-600-0-900-crop.jpg?v=d0ac6a7d01",
@@ -26395,7 +26332,7 @@
       "synopsis": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/QftAW9TTmuQ?rel=0&wmode=transparent",
       "letterboxdRating": 3.6,
-      "letterboxdRatingsCount": 1325791,
+      "letterboxdRatingsCount": 1325774,
       "letterboxdUrl": "https://letterboxd.com/film/toy-story-5/",
       "tags": [],
       "cinemas": [
@@ -28913,43 +28850,6 @@
       ]
     },
     {
-      "id": "the-italian-job::2026",
-      "title": "The Italian Job",
-      "year": 1969,
-      "director": "Peter Collinson",
-      "runtime": 99,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/1/3/6/46136-the-italian-job-0-600-0-900-crop.jpg?v=490273fd25",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
-      ],
-      "tagline": "Introducing the plans for a new business venture: \"The Italian Job.\"",
-      "synopsis": "Join us on Saturday 12 December as we pay tribute to the late, great Sir Michael Caine with a special screening of The Italian Job, celebrating the astonishing career, wit and unmistakable charm of one of Britain's most beloved actors.\n\nAs the red, white and blue Mini Coopers rock from side to side along a tunnel, with £4 million in gold bullion in their boots and Quincy Jones's infectious score swinging away in the background, ask yourself this: is there a film - certainly a British film - that delivers a greater infusion of pure joy than The Italian Job?\n\nA flashy, fast romp that chases a team of career criminals throughout one of the biggest international gold heists to ever appear on film. The unparalleled Michael Caine is arresting, leading a cast that truly embodies the Swinging ‘60s, including Britannia’s premier export Noël Coward (In Which We Serve 1942), dripping aristocratic disdain in his final film role, and the late, great Benny Hill (The Benny Hill Show).\n\nCharlie Croker (Caine), is a stylish thief fresh out of prison. He takes over “The Italian Job”, a complicated plan to steal gold bullion from Italy, right from underneath the noses of the Italian Police and the Mafia. Combining action, humour, and an incontrovertible sense of style, this is undoubtedly one of the quintessential British caper films of the 1960s.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/E41MDJjE87s",
-      "letterboxdRating": 3.53,
-      "letterboxdRatingsCount": 64965,
-      "letterboxdUrl": "https://letterboxd.com/film/the-italian-job/",
-      "tags": [
-        "BFF26"
-      ],
-      "cinemas": [
-        "Palace Raine Square Perth"
-      ],
-      "sessions": [
-        {
-          "cinema": "Palace Raine Square Perth",
-          "suburb": "Perth",
-          "date": "2026-12-12",
-          "time": "23:30",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=600&session=165499",
-          "tags": [
-            "BFF26"
-          ]
-        }
-      ]
-    },
-    {
       "id": "love-actually",
       "title": "Love Actually",
       "year": null,
@@ -29166,7 +29066,7 @@
       "synopsis": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road.\n\n",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/I6tMFYT9s7E",
       "letterboxdRating": 3.5,
-      "letterboxdRatingsCount": 52758,
+      "letterboxdRatingsCount": 52950,
       "letterboxdUrl": "https://letterboxd.com/film/behemoth-2026/",
       "tags": [
         "OPEN CAPTION",
@@ -33060,7 +32960,7 @@
     {
       "id": "paper-tiger",
       "title": "Paper Tiger",
-      "year": 2026,
+      "year": null,
       "director": "James Gray",
       "runtime": 115,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/7/0/5/0/1267050-paper-tiger-2026-0-600-0-900-crop.jpg?v=f384179489",
@@ -33073,7 +32973,7 @@
       "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/dUxQ3ltEEwU?rel=0&wmode=transparent",
       "letterboxdRating": 3.4,
-      "letterboxdRatingsCount": 89966,
+      "letterboxdRatingsCount": 89919,
       "letterboxdUrl": "https://letterboxd.com/film/paper-tiger-2026/",
       "tags": [],
       "cinemas": [
@@ -33172,7 +33072,7 @@
     {
       "id": "goat",
       "title": "GOAT",
-      "year": 2026,
+      "year": null,
       "director": "Tyree Dillihay",
       "runtime": 100,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/7/9/9/5/3/1179953-goat-2026-0-600-0-900-crop.jpg?v=35c7b7eebe",
@@ -33185,7 +33085,7 @@
       "synopsis": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/kmY-rYS7yng?rel=0&wmode=transparent",
       "letterboxdRating": 3.36,
-      "letterboxdRatingsCount": 354940,
+      "letterboxdRatingsCount": 354934,
       "letterboxdUrl": "https://letterboxd.com/film/goat-2026/",
       "tags": [],
       "cinemas": [
@@ -33286,164 +33186,6 @@
           "time": "19:45",
           "bookingUrl": "https://rooftopmovies.com.au/movie/high-school-musical#8556:4153",
           "tags": []
-        }
-      ]
-    },
-    {
-      "id": "mr-bhaarath",
-      "title": "Mr. Bharath",
-      "year": 1986,
-      "director": "S. P. Muthuraman",
-      "runtime": 131,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/3/2/8/3328-mr-bharath-0-600-0-900-crop.jpg?v=744eb0ef81",
-      "genres": [
-        "Drama"
-      ],
-      "tagline": null,
-      "synopsis": "A naive young man with a childlike view unwittingly disrupts his older brother's efforts to honor a family tradition before marriage. An unexpected romance emerges as his sincerity helps others gain new perspective.",
-      "trailerEmbed": null,
-      "letterboxdRating": 3.34,
-      "letterboxdRatingsCount": 586,
-      "letterboxdUrl": "https://letterboxd.com/film/mr-bharath/",
-      "tags": [
-        "Original",
-        "Recliner",
-        "Cinema India",
-        "English Subtitles",
-        "No Free Tickets",
-        "TAMIL",
-        "Half-Price"
-      ],
-      "cinemas": [
-        "Event Cinemas Innaloo",
-        "Event Cinemas Whitford"
-      ],
-      "sessions": [
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-10",
-          "time": "21:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810516",
-          "tags": [
-            "Original",
-            "Recliner",
-            "Cinema India",
-            "English Subtitles",
-            "No Free Tickets",
-            "TAMIL"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Whitford",
-          "suburb": "Hillarys",
-          "date": "2026-12-11",
-          "time": "21:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15807166",
-          "tags": [
-            "Original",
-            "Cinema India",
-            "English Subtitles",
-            "TAMIL"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-11",
-          "time": "21:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810554",
-          "tags": [
-            "Original",
-            "Recliner",
-            "Cinema India",
-            "English Subtitles",
-            "TAMIL"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-12",
-          "time": "21:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810447",
-          "tags": [
-            "Original",
-            "Recliner",
-            "Cinema India",
-            "English Subtitles",
-            "TAMIL"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Whitford",
-          "suburb": "Hillarys",
-          "date": "2026-12-12",
-          "time": "21:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15807167",
-          "tags": [
-            "Original",
-            "Cinema India",
-            "English Subtitles",
-            "TAMIL"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-13",
-          "time": "21:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810369",
-          "tags": [
-            "Original",
-            "Recliner",
-            "Cinema India",
-            "English Subtitles",
-            "TAMIL"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-14",
-          "time": "21:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810636",
-          "tags": [
-            "Original",
-            "Recliner",
-            "Cinema India",
-            "English Subtitles",
-            "TAMIL"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Whitford",
-          "suburb": "Hillarys",
-          "date": "2026-12-15",
-          "time": "21:10",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15807202",
-          "tags": [
-            "Original",
-            "Half-Price",
-            "Cinema India",
-            "English Subtitles",
-            "TAMIL"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-15",
-          "time": "21:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810692",
-          "tags": [
-            "Original",
-            "Half-Price",
-            "Recliner",
-            "Cinema India",
-            "English Subtitles",
-            "TAMIL"
-          ]
         }
       ]
     },
@@ -33617,6 +33359,42 @@
           "time": "19:30",
           "bookingUrl": "https://megatix.com.au/events/the-santa-clause",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": "the-italian-job::2026",
+      "title": "The Italian Job",
+      "year": 2003,
+      "director": "F. Gary Gray",
+      "runtime": 99,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/9/4/7/46947-the-italian-job-0-600-0-900-crop.jpg?v=eff66e8c8e",
+      "genres": [
+        "Crime",
+        "Action"
+      ],
+      "tagline": "Get in. Get out. Get even.",
+      "synopsis": "Join us on Saturday 12 December as we pay tribute to the late, great Sir Michael Caine with a special screening of The Italian Job, celebrating the astonishing career, wit and unmistakable charm of one of Britain's most beloved actors.\n\nAs the red, white and blue Mini Coopers rock from side to side along a tunnel, with £4 million in gold bullion in their boots and Quincy Jones's infectious score swinging away in the background, ask yourself this: is there a film - certainly a British film - that delivers a greater infusion of pure joy than The Italian Job?\n\nA flashy, fast romp that chases a team of career criminals throughout one of the biggest international gold heists to ever appear on film. The unparalleled Michael Caine is arresting, leading a cast that truly embodies the Swinging ‘60s, including Britannia’s premier export Noël Coward (In Which We Serve 1942), dripping aristocratic disdain in his final film role, and the late, great Benny Hill (The Benny Hill Show).\n\nCharlie Croker (Caine), is a stylish thief fresh out of prison. He takes over “The Italian Job”, a complicated plan to steal gold bullion from Italy, right from underneath the noses of the Italian Police and the Mafia. Combining action, humour, and an incontrovertible sense of style, this is undoubtedly one of the quintessential British caper films of the 1960s.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/E41MDJjE87s",
+      "letterboxdRating": 3.26,
+      "letterboxdRatingsCount": 219923,
+      "letterboxdUrl": "https://letterboxd.com/film/the-italian-job-2003/",
+      "tags": [
+        "BFF26"
+      ],
+      "cinemas": [
+        "Palace Raine Square Perth"
+      ],
+      "sessions": [
+        {
+          "cinema": "Palace Raine Square Perth",
+          "suburb": "Perth",
+          "date": "2026-12-12",
+          "time": "23:30",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=600&session=165499",
+          "tags": [
+            "BFF26"
+          ]
         }
       ]
     },
@@ -34844,7 +34622,7 @@
     {
       "id": "minions-and-monsters",
       "title": "Minions & Monsters",
-      "year": 2026,
+      "year": null,
       "director": "Pierre Coffin",
       "runtime": 90,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/9/6/8/0/8/1196808-minions-monsters-2026-0-600-0-900-crop.jpg?v=8ff282e996",
@@ -34859,7 +34637,7 @@
       "synopsis": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/V-O-uBaHk3c?rel=0&wmode=transparent",
       "letterboxdRating": 3.18,
-      "letterboxdRatingsCount": 570247,
+      "letterboxdRatingsCount": 570238,
       "letterboxdUrl": "https://letterboxd.com/film/minions-monsters-2026/",
       "tags": [],
       "cinemas": [
@@ -34967,7 +34745,7 @@
       "synopsis": "Two-time Academy Award-winning filmmaker Pedro Almodóvar (Pain and Glory, Talk to Her) returns to Spanish-language cinema with BITTER CHRISTMAS, a visually sumptuous, wickedly witty and intricately layered tragicomedy that blurs the boundaries between life, art and fiction.\n\nWhen advertising director Elsa (Bárbara Lennie) loses her mother, she buries herself in work rather than confronting her grief. Pushed to breaking point, she escapes Madrid for the volcanic landscapes of Lanzarote with her friend Patricia (Victoria Luengo), where personal heartbreak and creative inspiration begin to intertwine. Meanwhile, acclaimed filmmaker Raúl (Leonardo Sbaraglia), struggling with a creative crisis, begins writing a screenplay inspired by the tragedy of a close collaborator, imagining a woman whose life increasingly mirrors his own.\n\nAs their parallel stories fold into one another, intimate relationships become artistic material, exposing the uncomfortable consequences of turning real lives into fiction. Featuring an acclaimed ensemble including Aitana Sánchez-Gijón, Patrick Criado, Milena Smit and Quim Gutiérrez, BITTER CHRISTMAS is Almodóvar at his most playful and provocative, a dazzling exploration of grief, desire and the irresistible urge to transform life into art.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/R-9dlnkY448",
       "letterboxdRating": 3.14,
-      "letterboxdRatingsCount": 73404,
+      "letterboxdRatingsCount": 73407,
       "letterboxdUrl": "https://letterboxd.com/film/bitter-christmas/",
       "tags": [],
       "cinemas": [
@@ -42927,7 +42705,7 @@
       "synopsis": "“Disney’s Hexed,” an impulsive and unconventional teenage girl named Billie discovers secret magical abilities.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/T3o9J8kC-MY",
       "letterboxdRating": 3.03,
-      "letterboxdRatingsCount": 49471,
+      "letterboxdRatingsCount": 49527,
       "letterboxdUrl": "https://letterboxd.com/film/hexed-2026/",
       "tags": [
         "Xtremescreen",
@@ -42947,9 +42725,7 @@
         "Open caption (subtitles)",
         "Everyday value member tickets",
         "BRING YOUR BABY",
-        "Party Packages",
-        "Standard",
-        "Gold"
+        "Party Packages"
       ],
       "cinemas": [
         "Event Cinemas Innaloo",
@@ -42964,9 +42740,6 @@
         "Hoyts Rockingham",
         "Hoyts Southlands",
         "Hoyts Warwick",
-        "Palace Raine Square Perth",
-        "Reading Cinemas Armadale",
-        "Reading Cinemas Belmont",
         "Rooftop Movies",
         "Telethon Community Cinemas Bassendean",
         "Telethon Community Cinemas Burswood",
@@ -43049,16 +42822,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198492/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Warwick",
           "suburb": "Warwick",
           "date": "2026-12-08",
@@ -43074,16 +42837,6 @@
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=KYPCIN&sessionId=108172",
           "tags": [
             "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-08",
-          "time": "10:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49859/HO00004609",
-          "tags": [
-            "Standard"
           ]
         },
         {
@@ -43155,16 +42908,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-08",
-          "time": "12:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198493/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Event Cinemas Innaloo",
           "suburb": "Innaloo",
           "date": "2026-12-08",
@@ -43184,16 +42927,6 @@
           "time": "13:00",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=JOOCIN&sessionId=46114",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-08",
-          "time": "13:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49891/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Warwick",
@@ -43249,16 +42982,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-08",
-          "time": "14:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49854/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Event Cinemas Innaloo",
           "suburb": "Innaloo",
           "date": "2026-12-08",
@@ -43269,16 +42992,6 @@
             "Half-Price",
             "Infra-Red Hearing",
             "No Free Tickets"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-08",
-          "time": "15:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198494/HO00004609",
-          "tags": [
-            "Standard"
           ]
         },
         {
@@ -43376,32 +43089,12 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-08",
-          "time": "17:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49867/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Currambine",
           "suburb": "Currambine",
           "date": "2026-12-08",
           "time": "17:15",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CURCIN&sessionId=62662",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-08",
-          "time": "17:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198663/HO00004609",
-          "tags": [
-            "Gold"
-          ]
         },
         {
           "cinema": "Hoyts Currambine",
@@ -43454,22 +43147,6 @@
           "date": "2026-12-08",
           "time": "18:45",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539528",
-          "tags": []
-        },
-        {
-          "cinema": "Palace Raine Square Perth",
-          "suburb": "Perth",
-          "date": "2026-12-08",
-          "time": "21:45",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=600&session=165259",
-          "tags": []
-        },
-        {
-          "cinema": "Palace Raine Square Perth",
-          "suburb": "Perth",
-          "date": "2026-12-09",
-          "time": "00:15",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=600&session=165220",
           "tags": []
         },
         {
@@ -43545,16 +43222,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-09",
-          "time": "10:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198451/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Warwick",
           "suburb": "Warwick",
           "date": "2026-12-09",
@@ -43593,16 +43260,6 @@
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=JOOCIN&sessionId=46139",
           "tags": [
             "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-09",
-          "time": "10:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49876/HO00004609",
-          "tags": [
-            "Standard"
           ]
         },
         {
@@ -43653,16 +43310,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-09",
-          "time": "12:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198450/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Event Cinemas Innaloo",
           "suburb": "Innaloo",
           "date": "2026-12-09",
@@ -43692,16 +43339,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-09",
-          "time": "13:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49893/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Warwick",
           "suburb": "Warwick",
           "date": "2026-12-09",
@@ -43726,16 +43363,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-09",
-          "time": "14:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49871/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Event Cinemas Innaloo",
           "suburb": "Innaloo",
           "date": "2026-12-09",
@@ -43746,16 +43373,6 @@
             "FAMILY SAVER",
             "Infra-Red Hearing",
             "No Free Tickets"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-09",
-          "time": "15:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198449/HO00004609",
-          "tags": [
-            "Standard"
           ]
         },
         {
@@ -43853,32 +43470,12 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-09",
-          "time": "17:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49884/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Currambine",
           "suburb": "Currambine",
           "date": "2026-12-09",
           "time": "17:15",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CURCIN&sessionId=62818",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-09",
-          "time": "17:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198674/HO00004609",
-          "tags": [
-            "Gold"
-          ]
         },
         {
           "cinema": "Hoyts Currambine",
@@ -43930,22 +43527,6 @@
           "date": "2026-12-09",
           "time": "18:45",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539594",
-          "tags": []
-        },
-        {
-          "cinema": "Palace Raine Square Perth",
-          "suburb": "Perth",
-          "date": "2026-12-09",
-          "time": "21:30",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=600&session=165287",
-          "tags": []
-        },
-        {
-          "cinema": "Palace Raine Square Perth",
-          "suburb": "Perth",
-          "date": "2026-12-10",
-          "time": "00:00",
-          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=600&session=165295",
           "tags": []
         },
         {
@@ -44058,16 +43639,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-10",
-          "time": "10:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198750/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Joondalup",
           "suburb": "Joondalup",
           "date": "2026-12-10",
@@ -44099,26 +43670,6 @@
             "Infra-Red Hearing",
             "No Free Tickets",
             "Open caption (subtitles)"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-10",
-          "time": "10:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49934/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-10",
-          "time": "11:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198744/HO00004609",
-          "tags": [
-            "Gold"
           ]
         },
         {
@@ -44177,16 +43728,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-10",
-          "time": "12:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49929/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Karrinyup",
           "suburb": "Karrinyup",
           "date": "2026-12-10",
@@ -44201,16 +43742,6 @@
           "time": "13:00",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=JOOCIN&sessionId=46325",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-10",
-          "time": "13:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198753/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Event Cinemas Innaloo",
@@ -44340,16 +43871,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-10",
-          "time": "15:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198752/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Southlands",
           "suburb": "Willetton",
           "date": "2026-12-10",
@@ -44390,16 +43911,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-10",
-          "time": "17:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198751/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Currambine",
           "suburb": "Currambine",
           "date": "2026-12-10",
@@ -44414,16 +43925,6 @@
           "time": "18:00",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=JOOCIN&sessionId=46338",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-10",
-          "time": "18:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49930/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Garden City",
@@ -44571,16 +44072,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-11",
-          "time": "10:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49949/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Karrinyup",
           "suburb": "Karrinyup",
           "date": "2026-12-11",
@@ -44607,16 +44098,6 @@
           "time": "10:15",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=SOUTHL&sessionId=296725",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-11",
-          "time": "10:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198888/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Joondalup",
@@ -44701,16 +44182,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-11",
-          "time": "12:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198894/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Karrinyup",
           "suburb": "Karrinyup",
           "date": "2026-12-11",
@@ -44729,16 +44200,6 @@
             "FAMILY SAVER",
             "Infra-Red Hearing",
             "No Free Tickets"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-11",
-          "time": "12:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49944/HO00004609",
-          "tags": [
-            "Standard"
           ]
         },
         {
@@ -44824,16 +44285,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-11",
-          "time": "15:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49943/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Garden City",
           "suburb": "Booragoon",
           "date": "2026-12-11",
@@ -44911,16 +44362,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-11",
-          "time": "15:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198891/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Carousel",
           "suburb": "Cannington",
           "date": "2026-12-11",
@@ -44951,16 +44392,6 @@
           "time": "16:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WARCIN&sessionId=65475",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-11",
-          "time": "17:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198887/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Currambine",
@@ -45096,16 +44527,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-12",
-          "time": "10:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49969/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Warwick",
           "suburb": "Warwick",
           "date": "2026-12-12",
@@ -45131,16 +44552,6 @@
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=ROKCIN&sessionId=13403",
           "tags": [
             "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-12",
-          "time": "10:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198903/HO00004609",
-          "tags": [
-            "Standard"
           ]
         },
         {
@@ -45190,16 +44601,6 @@
             "FAMILY SAVER",
             "Infra-Red Hearing",
             "No Free Tickets"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-12",
-          "time": "11:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198780/HO00004609",
-          "tags": [
-            "Gold"
           ]
         },
         {
@@ -45270,16 +44671,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-12",
-          "time": "12:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49959/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Joondalup",
           "suburb": "Joondalup",
           "date": "2026-12-12",
@@ -45303,16 +44694,6 @@
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WARCIN&sessionId=65503",
           "tags": [
             "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-12",
-          "time": "13:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198906/HO00004609",
-          "tags": [
-            "Standard"
           ]
         },
         {
@@ -45392,16 +44773,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-12",
-          "time": "15:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49960/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Joondalup",
           "suburb": "Joondalup",
           "date": "2026-12-12",
@@ -45444,16 +44815,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-12",
-          "time": "15:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198912/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Southlands",
           "suburb": "Willetton",
           "date": "2026-12-12",
@@ -45492,16 +44853,6 @@
           "time": "16:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CURCIN&sessionId=62975",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-12",
-          "time": "17:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198909/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Currambine",
@@ -45637,16 +44988,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-13",
-          "time": "10:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50039/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Southlands",
           "suburb": "Willetton",
           "date": "2026-12-13",
@@ -45695,16 +45036,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-13",
-          "time": "10:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198930/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Joondalup",
           "suburb": "Joondalup",
           "date": "2026-12-13",
@@ -45744,16 +45075,6 @@
             "FAMILY SAVER",
             "Infra-Red Hearing",
             "No Free Tickets"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-13",
-          "time": "11:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198791/HO00004609",
-          "tags": [
-            "Gold"
           ]
         },
         {
@@ -45823,16 +45144,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-13",
-          "time": "12:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50035/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Joondalup",
           "suburb": "Joondalup",
           "date": "2026-12-13",
@@ -45865,16 +45176,6 @@
           "time": "13:00",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=SOUTHL&sessionId=296915",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-13",
-          "time": "13:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198927/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Event Cinemas Innaloo",
@@ -45944,16 +45245,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-13",
-          "time": "15:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50046/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Joondalup",
           "suburb": "Joondalup",
           "date": "2026-12-13",
@@ -46009,16 +45300,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-13",
-          "time": "15:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198939/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Southlands",
           "suburb": "Willetton",
           "date": "2026-12-13",
@@ -46057,16 +45338,6 @@
           "time": "16:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CURCIN&sessionId=63020",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-13",
-          "time": "17:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/199003/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Currambine",
@@ -46250,16 +45521,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-14",
-          "time": "10:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198940/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Joondalup",
           "suburb": "Joondalup",
           "date": "2026-12-14",
@@ -46290,16 +45551,6 @@
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=MIDCIN&sessionId=67586",
           "tags": [
             "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-14",
-          "time": "10:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50006/HO00004609",
-          "tags": [
-            "Standard"
           ]
         },
         {
@@ -46373,16 +45624,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-14",
-          "time": "13:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198943/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Currambine",
           "suburb": "Currambine",
           "date": "2026-12-14",
@@ -46405,16 +45646,6 @@
           "time": "13:15",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539671",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-14",
-          "time": "13:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49990/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Rockingham",
@@ -46523,16 +45754,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-14",
-          "time": "15:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198948/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Carousel",
           "suburb": "Cannington",
           "date": "2026-12-14",
@@ -46563,16 +45784,6 @@
           "time": "16:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WARCIN&sessionId=65391",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-14",
-          "time": "17:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/199006/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Currambine",
@@ -46619,16 +45830,6 @@
           "time": "18:15",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=MIDCIN&sessionId=67768",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-14",
-          "time": "18:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50005/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Rockingham",
@@ -46753,16 +45954,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-15",
-          "time": "10:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/196389/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Rockingham",
           "suburb": "Rockingham",
           "date": "2026-12-15",
@@ -46770,16 +45961,6 @@
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=ROKCIN&sessionId=13529",
           "tags": [
             "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-15",
-          "time": "10:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198967/HO00004609",
-          "tags": [
-            "Standard"
           ]
         },
         {
@@ -46823,26 +46004,6 @@
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=MIDCIN&sessionId=67736",
           "tags": [
             "Xtremescreen"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-15",
-          "time": "10:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50014/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-15",
-          "time": "11:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198818/HO00004609",
-          "tags": [
-            "Gold"
           ]
         },
         {
@@ -46922,16 +46083,6 @@
           ]
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-15",
-          "time": "13:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198964/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Currambine",
           "suburb": "Currambine",
           "date": "2026-12-15",
@@ -46954,16 +46105,6 @@
           "time": "13:15",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539736",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-15",
-          "time": "13:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50013/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Rockingham",
@@ -47072,16 +46213,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-15",
-          "time": "15:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198959/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Carousel",
           "suburb": "Cannington",
           "date": "2026-12-15",
@@ -47112,16 +46243,6 @@
           "time": "16:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=WARCIN&sessionId=65433",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-15",
-          "time": "17:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/199011/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Currambine",
@@ -47171,16 +46292,6 @@
           "time": "18:15",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=MIDCIN&sessionId=67769",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-15",
-          "time": "18:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50015/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Southlands",
@@ -47333,16 +46444,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-16",
-          "time": "10:15",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198988/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Hoyts Garden City",
           "suburb": "Booragoon",
           "date": "2026-12-16",
@@ -47430,16 +46531,6 @@
           "tags": []
         },
         {
-          "cinema": "Reading Cinemas Armadale",
-          "suburb": "Armadale",
-          "date": "2026-12-16",
-          "time": "14:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50028/HO00004609",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
           "cinema": "Event Cinemas Whitford",
           "suburb": "Hillarys",
           "date": "2026-12-16",
@@ -47498,16 +46589,6 @@
           "time": "15:30",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=SOUTHL&sessionId=296889",
           "tags": []
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-16",
-          "time": "15:30",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198994/HO00004609",
-          "tags": [
-            "Standard"
-          ]
         },
         {
           "cinema": "Hoyts Garden City",
@@ -48007,7 +47088,7 @@
     {
       "id": "paw-patrol-the-dino-movie",
       "title": "PAW Patrol: The Dino Movie",
-      "year": 2026,
+      "year": null,
       "director": "Cal Brunker",
       "runtime": 88,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/7/1/9/6/9/1071969-paw-patrol-the-dino-movie-0-600-0-900-crop.jpg?v=d334907f1f",
@@ -48096,7 +47177,7 @@
       "synopsis": "Andrew Garfield stars as the legendary leader of a ferocious rebellion against the tyranny of King Richard II. As war burns across England, he forms an army of the people to face the King’s might in a fight for justice and survival.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/H6WCVhHqljo",
       "letterboxdRating": 2.82,
-      "letterboxdRatingsCount": 81418,
+      "letterboxdRatingsCount": 81426,
       "letterboxdUrl": "https://letterboxd.com/film/the-uprising-2026/",
       "tags": [
         "Original",
@@ -49705,7 +48786,7 @@
       "synopsis": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen overrunning the town's mall.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/pu0eo60zPQQ",
       "letterboxdRating": 2.79,
-      "letterboxdRatingsCount": 18334,
+      "letterboxdRatingsCount": 18372,
       "letterboxdUrl": "https://letterboxd.com/film/violent-night-2/",
       "tags": [
         "OPEN CAPTION",
@@ -55433,7 +54514,7 @@
       "synopsis": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/EEz5xbzYPKI?rel=0&wmode=transparent",
       "letterboxdRating": 2.63,
-      "letterboxdRatingsCount": 186931,
+      "letterboxdRatingsCount": 186938,
       "letterboxdUrl": "https://letterboxd.com/film/moana/",
       "tags": [],
       "cinemas": [
@@ -56162,25 +55243,29 @@
       ]
     },
     {
-      "id": "shed",
+      "id": "shed::2026",
       "title": "The Shed",
-      "year": null,
+      "year": 2026,
       "director": "Frank Sabatella",
-      "runtime": 98,
+      "runtime": 85,
       "poster": "https://a.ltrbxd.com/resized/film-poster/4/8/0/7/3/8/480738-the-shed-0-600-0-900-crop.jpg?v=1e1770569a",
       "genres": [
         "Thriller",
         "Horror"
       ],
       "tagline": "Beware the evil within.",
-      "synopsis": "The story of Stan, an orphaned teenager stuck living with his abusive grandfather and tasked with routinely protecting his best friend from high school bullies. When Stan discovers a murderous creature has taken refuge inside the tool shed in his backyard, he tries to secretly battle the demon alone until his bullied friend discovers the creature and has a far more sinister plan in mind.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/DisPpGUI1UM?rel=0&wmode=transparent",
+      "synopsis": "On Christmas Eve, 10-year-old Mia is accidentally locked inside a farm shed just as a violent stranger descends on the property. Trapped in isolation and unable to make sense of the horror unfolding around her, she must endure hunger, fear, and the growing realization that something terrible has happened to her family. Hidden only a few metres away from the killer, Mia is forced into a brutal battle of patience, instinct, and survival.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/0mtJPwemdOQ?si=7uqQbtfjNiK08F3N",
       "letterboxdRating": 2.43,
       "letterboxdRatingsCount": 5064,
       "letterboxdUrl": "https://letterboxd.com/film/the-shed-2019/",
-      "tags": [],
+      "tags": [
+        "Standard",
+        "Q&A"
+      ],
       "cinemas": [
-        "Luna Leederville"
+        "Luna Leederville",
+        "Reading Cinemas Belmont"
       ],
       "sessions": [
         {
@@ -56192,6 +55277,17 @@
           "tags": []
         },
         {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-10",
+          "time": "18:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/197117/HO00004698",
+          "tags": [
+            "Q&A",
+            "Standard"
+          ]
+        },
+        {
           "cinema": "Luna Leederville",
           "suburb": "Leederville",
           "date": "2026-12-10",
@@ -56200,12 +55296,32 @@
           "tags": []
         },
         {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-13",
+          "time": "15:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/197119/HO00004699",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
           "cinema": "Luna Leederville",
           "suburb": "Leederville",
           "date": "2026-12-13",
           "time": "21:00",
           "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=LEEDER&sessionIndex=87753",
           "tags": []
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-15",
+          "time": "18:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/197121/HO00004699",
+          "tags": [
+            "Standard"
+          ]
         },
         {
           "cinema": "Luna Leederville",
@@ -58094,7 +57210,7 @@
       "synopsis": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/j82upurVQBE",
       "letterboxdRating": 2.22,
-      "letterboxdRatingsCount": 65565,
+      "letterboxdRatingsCount": 65561,
       "letterboxdUrl": "https://letterboxd.com/film/her-private-hell-2026/",
       "tags": [],
       "cinemas": [
@@ -72473,11 +71589,7 @@
         "Luna Outdoor",
         "Palace Raine Square Perth",
         "Reading Cinemas Armadale",
-        "Reading Cinemas Belmont",
-        "Telethon Community Cinemas Bassendean",
-        "Telethon Community Cinemas Burswood",
-        "Telethon Community Cinemas Joondalup",
-        "Telethon Community Cinemas Murdoch"
+        "Reading Cinemas Belmont"
       ],
       "sessions": [
         {
@@ -81471,62 +80583,724 @@
           "time": "20:00",
           "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=LEEDER&sessionIndex=86158",
           "tags": []
+        }
+      ]
+    },
+    {
+      "id": "hexed::2026",
+      "title": "Disney’s Hexed",
+      "year": 2026,
+      "director": "Jason Hand, Josie Trinidad",
+      "runtime": 105,
+      "poster": "https://d2apwscfoijj3f.cloudfront.net/wpdata/images/115489-l.jpg",
+      "genres": [],
+      "tagline": null,
+      "synopsis": "An awkward teen and her Type-A mother learn her peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=T3o9J8kC-MY&t=1s",
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [
+        "Standard",
+        "Gold"
+      ],
+      "cinemas": [
+        "Palace Raine Square Perth",
+        "Reading Cinemas Armadale",
+        "Reading Cinemas Belmont"
+      ],
+      "sessions": [
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-08",
+          "time": "10:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198492/HO00004609",
+          "tags": [
+            "Standard"
+          ]
         },
         {
-          "cinema": "Telethon Community Cinemas Burswood",
-          "suburb": "Burswood",
-          "date": "2027-01-15",
-          "time": "19:45",
-          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-burswood-on-2027-01-15t194500/",
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-08",
+          "time": "10:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49859/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-08",
+          "time": "12:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198493/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-08",
+          "time": "13:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49891/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-08",
+          "time": "14:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49854/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-08",
+          "time": "15:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198494/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-08",
+          "time": "17:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49867/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-08",
+          "time": "17:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198663/HO00004609",
+          "tags": [
+            "Gold"
+          ]
+        },
+        {
+          "cinema": "Palace Raine Square Perth",
+          "suburb": "Perth",
+          "date": "2026-12-08",
+          "time": "21:45",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=600&session=165259",
           "tags": []
         },
         {
-          "cinema": "Telethon Community Cinemas Joondalup",
-          "suburb": "Joondalup",
-          "date": "2027-01-16",
-          "time": "19:45",
-          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-joondalup-on-2027-01-16t194500/",
+          "cinema": "Palace Raine Square Perth",
+          "suburb": "Perth",
+          "date": "2026-12-09",
+          "time": "00:15",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=600&session=165220",
           "tags": []
         },
         {
-          "cinema": "Telethon Community Cinemas Murdoch",
-          "suburb": "Murdoch",
-          "date": "2027-01-16",
-          "time": "19:45",
-          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-murdoch-on-2027-01-16t194500/",
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-09",
+          "time": "10:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198451/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-09",
+          "time": "10:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49876/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-09",
+          "time": "12:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198450/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-09",
+          "time": "13:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49893/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-09",
+          "time": "14:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49871/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-09",
+          "time": "15:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198449/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-09",
+          "time": "17:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49884/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-09",
+          "time": "17:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198674/HO00004609",
+          "tags": [
+            "Gold"
+          ]
+        },
+        {
+          "cinema": "Palace Raine Square Perth",
+          "suburb": "Perth",
+          "date": "2026-12-09",
+          "time": "21:30",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=600&session=165287",
           "tags": []
         },
         {
-          "cinema": "Telethon Community Cinemas Burswood",
-          "suburb": "Burswood",
-          "date": "2027-01-21",
-          "time": "19:45",
-          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-burswood-on-2027-01-21t194500/",
+          "cinema": "Palace Raine Square Perth",
+          "suburb": "Perth",
+          "date": "2026-12-10",
+          "time": "00:00",
+          "bookingUrl": "https://buy.palacecinemas.com.au/?cinema=600&session=165295",
           "tags": []
         },
         {
-          "cinema": "Telethon Community Cinemas Bassendean",
-          "suburb": "Bassendean",
-          "date": "2027-01-23",
-          "time": "19:45",
-          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-bassendean-on-2027-01-23t194500/",
-          "tags": []
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-10",
+          "time": "10:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198750/HO00004609",
+          "tags": [
+            "Standard"
+          ]
         },
         {
-          "cinema": "Telethon Community Cinemas Bassendean",
-          "suburb": "Bassendean",
-          "date": "2027-01-28",
-          "time": "19:45",
-          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-bassendean-on-2027-01-28t194500/",
-          "tags": []
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-10",
+          "time": "10:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49934/HO00004609",
+          "tags": [
+            "Standard"
+          ]
         },
         {
-          "cinema": "Telethon Community Cinemas Murdoch",
-          "suburb": "Murdoch",
-          "date": "2027-01-28",
-          "time": "19:45",
-          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-murdoch-on-2027-01-28t194500/",
-          "tags": []
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-10",
+          "time": "11:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198744/HO00004609",
+          "tags": [
+            "Gold"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-10",
+          "time": "12:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49929/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-10",
+          "time": "13:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198753/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-10",
+          "time": "15:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198752/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-10",
+          "time": "17:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198751/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-10",
+          "time": "18:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49930/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-11",
+          "time": "10:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49949/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-11",
+          "time": "10:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198888/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-11",
+          "time": "12:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198894/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-11",
+          "time": "12:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49944/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-11",
+          "time": "15:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49943/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-11",
+          "time": "15:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198891/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-11",
+          "time": "17:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198887/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-12",
+          "time": "10:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49969/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-12",
+          "time": "10:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198903/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-12",
+          "time": "11:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198780/HO00004609",
+          "tags": [
+            "Gold"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-12",
+          "time": "12:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49959/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-12",
+          "time": "13:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198906/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-12",
+          "time": "15:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49960/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-12",
+          "time": "15:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198912/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-12",
+          "time": "17:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198909/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-13",
+          "time": "10:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50039/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-13",
+          "time": "10:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198930/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-13",
+          "time": "11:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198791/HO00004609",
+          "tags": [
+            "Gold"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-13",
+          "time": "12:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50035/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-13",
+          "time": "13:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198927/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-13",
+          "time": "15:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50046/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-13",
+          "time": "15:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198939/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-13",
+          "time": "17:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/199003/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-14",
+          "time": "10:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198940/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-14",
+          "time": "10:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50006/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-14",
+          "time": "13:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198943/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-14",
+          "time": "13:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/49990/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-14",
+          "time": "15:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198948/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-14",
+          "time": "17:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/199006/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-14",
+          "time": "18:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50005/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-15",
+          "time": "10:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/196389/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-15",
+          "time": "10:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198967/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-15",
+          "time": "10:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50014/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-15",
+          "time": "11:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198818/HO00004609",
+          "tags": [
+            "Gold"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-15",
+          "time": "13:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198964/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-15",
+          "time": "13:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50013/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-15",
+          "time": "15:45",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198959/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-15",
+          "time": "17:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/199011/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-15",
+          "time": "18:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50015/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-16",
+          "time": "10:15",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198988/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Armadale",
+          "suburb": "Armadale",
+          "date": "2026-12-16",
+          "time": "14:00",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/armadale/sessions/50028/HO00004609",
+          "tags": [
+            "Standard"
+          ]
+        },
+        {
+          "cinema": "Reading Cinemas Belmont",
+          "suburb": "Cloverdale",
+          "date": "2026-12-16",
+          "time": "15:30",
+          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198994/HO00004609",
+          "tags": [
+            "Standard"
+          ]
         }
       ]
     },
@@ -81547,8 +81321,17 @@
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": "https://letterboxd.com/film/festive-fun-with-peppa/",
-      "tags": [],
+      "tags": [
+        "Original",
+        "Little Kids",
+        "Alternate Content",
+        "Infra-Red Hearing",
+        "Recliner",
+        "FAMILY SAVER"
+      ],
       "cinemas": [
+        "Event Cinemas Innaloo",
+        "Event Cinemas Whitford",
         "Hoyts Carousel",
         "Hoyts Currambine",
         "Hoyts Southlands",
@@ -81562,6 +81345,19 @@
           "time": "10:00",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=SOUTHL&sessionId=296432",
           "tags": []
+        },
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-08",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15796261",
+          "tags": [
+            "Original",
+            "Little Kids",
+            "Alternate Content",
+            "Infra-Red Hearing"
+          ]
         },
         {
           "cinema": "Hoyts Carousel",
@@ -81612,6 +81408,19 @@
           "tags": []
         },
         {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-10",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810488",
+          "tags": [
+            "Original",
+            "Little Kids",
+            "Alternate Content",
+            "Infra-Red Hearing"
+          ]
+        },
+        {
           "cinema": "Hoyts Warwick",
           "suburb": "Warwick",
           "date": "2026-12-10",
@@ -81626,6 +81435,32 @@
           "time": "10:45",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CAROUS&sessionId=539413",
           "tags": []
+        },
+        {
+          "cinema": "Event Cinemas Whitford",
+          "suburb": "Hillarys",
+          "date": "2026-12-11",
+          "time": "09:50",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15807213",
+          "tags": [
+            "Original",
+            "Alternate Content",
+            "FAMILY SAVER"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-11",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810589",
+          "tags": [
+            "Original",
+            "Little Kids",
+            "Recliner",
+            "Alternate Content",
+            "Infra-Red Hearing"
+          ]
         },
         {
           "cinema": "Hoyts Warwick",
@@ -81660,6 +81495,18 @@
           "tags": []
         },
         {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-12",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810454",
+          "tags": [
+            "Original",
+            "Alternate Content",
+            "Infra-Red Hearing"
+          ]
+        },
+        {
           "cinema": "Hoyts Carousel",
           "suburb": "Cannington",
           "date": "2026-12-12",
@@ -81692,6 +81539,18 @@
           "tags": []
         },
         {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-13",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810343",
+          "tags": [
+            "Original",
+            "Alternate Content",
+            "Infra-Red Hearing"
+          ]
+        },
+        {
           "cinema": "Hoyts Carousel",
           "suburb": "Cannington",
           "date": "2026-12-13",
@@ -81706,6 +81565,19 @@
           "time": "10:45",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=CURCIN&sessionId=63005",
           "tags": []
+        },
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-14",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810605",
+          "tags": [
+            "Original",
+            "Little Kids",
+            "Alternate Content",
+            "Infra-Red Hearing"
+          ]
         },
         {
           "cinema": "Hoyts Warwick",
@@ -81730,6 +81602,19 @@
           "time": "13:00",
           "bookingUrl": "https://www.hoyts.com.au/orders/tickets?cinemaId=SOUTHL&sessionId=296833",
           "tags": []
+        },
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-15",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810663",
+          "tags": [
+            "Original",
+            "Little Kids",
+            "Alternate Content",
+            "Infra-Red Hearing"
+          ]
         },
         {
           "cinema": "Hoyts Warwick",
@@ -82315,20 +82200,18 @@
     },
     {
       "id": "2-aile-arasinda-turkish-eng-sub",
-      "title": "Between 2 Families",
+      "title": "2 Aile Arasinda (Turkish, Eng Sub)",
       "year": null,
-      "director": "Ozan Açıktan",
+      "director": null,
       "runtime": 142,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/3/1/0/3/1183103-in-the-two-family-0-600-0-900-crop.jpg?v=8d56c88df0",
-      "genres": [
-        "Comedy"
-      ],
+      "poster": "https://imgix.hoyts.com.au/mx/posters/au/2ailearasindaau.avif",
+      "genres": [],
       "tagline": null,
       "synopsis": "Fikret (Fiko) and Solmaz have become a real family after the events of the first film. ",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/BB6yWKimoYA?rel=0&wmode=transparent",
+      "trailerEmbed": null,
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
-      "letterboxdUrl": "https://letterboxd.com/film/between-2-families/",
+      "letterboxdUrl": null,
       "tags": [],
       "cinemas": [
         "Hoyts Carousel"
@@ -83383,7 +83266,7 @@
       "year": 2026,
       "director": null,
       "runtime": 135,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/5/7/0/6/845706-godzilla-minus-one-0-600-0-900-crop.jpg?v=77a601d6de",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/6/6/8/4/1266684-godzilla-minus-zero-0-600-0-900-crop.jpg?v=38989be61d",
       "genres": [],
       "tagline": null,
       "synopsis": "GODZILLA MINUS ZERO picks up in 1949, two years after the tumultuous events of Godzilla Minus One, and continues the story of the Shikishima family. ",
@@ -84256,6 +84139,165 @@
       ]
     },
     {
+      "id": "mr-bhaarath",
+      "title": "Mr. Bhaarath",
+      "year": 2026,
+      "director": "Niranjan Niranch",
+      "runtime": 131,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/7/5/4/5/1287545-mr-bhaarath-0-600-0-900-crop.jpg?v=409dedad75",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "tagline": null,
+      "synopsis": "A naive young man with a childlike view unwittingly disrupts his older brother's efforts to honor a family tradition before marriage. An unexpected romance emerges as his sincerity helps others gain new perspective.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/FYC3FA3v11E?rel=0&wmode=transparent",
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": "https://letterboxd.com/film/mr-bhaarath/",
+      "tags": [
+        "Original",
+        "Recliner",
+        "Cinema India",
+        "English Subtitles",
+        "No Free Tickets",
+        "TAMIL",
+        "Half-Price"
+      ],
+      "cinemas": [
+        "Event Cinemas Innaloo",
+        "Event Cinemas Whitford"
+      ],
+      "sessions": [
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-10",
+          "time": "21:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810516",
+          "tags": [
+            "Original",
+            "Recliner",
+            "Cinema India",
+            "English Subtitles",
+            "No Free Tickets",
+            "TAMIL"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Whitford",
+          "suburb": "Hillarys",
+          "date": "2026-12-11",
+          "time": "21:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15807166",
+          "tags": [
+            "Original",
+            "Cinema India",
+            "English Subtitles",
+            "TAMIL"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-11",
+          "time": "21:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810554",
+          "tags": [
+            "Original",
+            "Recliner",
+            "Cinema India",
+            "English Subtitles",
+            "TAMIL"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-12",
+          "time": "21:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810447",
+          "tags": [
+            "Original",
+            "Recliner",
+            "Cinema India",
+            "English Subtitles",
+            "TAMIL"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Whitford",
+          "suburb": "Hillarys",
+          "date": "2026-12-12",
+          "time": "21:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15807167",
+          "tags": [
+            "Original",
+            "Cinema India",
+            "English Subtitles",
+            "TAMIL"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-13",
+          "time": "21:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810369",
+          "tags": [
+            "Original",
+            "Recliner",
+            "Cinema India",
+            "English Subtitles",
+            "TAMIL"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-14",
+          "time": "21:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810636",
+          "tags": [
+            "Original",
+            "Recliner",
+            "Cinema India",
+            "English Subtitles",
+            "TAMIL"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Whitford",
+          "suburb": "Hillarys",
+          "date": "2026-12-15",
+          "time": "21:10",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15807202",
+          "tags": [
+            "Original",
+            "Half-Price",
+            "Cinema India",
+            "English Subtitles",
+            "TAMIL"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-15",
+          "time": "21:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810692",
+          "tags": [
+            "Original",
+            "Half-Price",
+            "Recliner",
+            "Cinema India",
+            "English Subtitles",
+            "TAMIL"
+          ]
+        }
+      ]
+    },
+    {
       "id": "little-monsters-2::2026",
       "title": "Little Monsters 2",
       "year": 2026,
@@ -84354,137 +84396,6 @@
           "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/198966/HO00004727",
           "tags": [
             "Standard"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "festive-fun-with-peppa",
-      "title": "Festive Fun With Peppa",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://cdn.eventcinemas.com.au/cdn/resources/movies/21290/images/largeposter.jpg",
-      "genres": [],
-      "tagline": null,
-      "synopsis": "Join Peppa Pig and her family at the cinema for a festive big-screen experience as they celebrate Evie’s first Christmas!",
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "Original",
-        "Little Kids",
-        "Alternate Content",
-        "Infra-Red Hearing",
-        "Recliner",
-        "FAMILY SAVER"
-      ],
-      "cinemas": [
-        "Event Cinemas Innaloo",
-        "Event Cinemas Whitford"
-      ],
-      "sessions": [
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15796261",
-          "tags": [
-            "Original",
-            "Little Kids",
-            "Alternate Content",
-            "Infra-Red Hearing"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-10",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810488",
-          "tags": [
-            "Original",
-            "Little Kids",
-            "Alternate Content",
-            "Infra-Red Hearing"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Whitford",
-          "suburb": "Hillarys",
-          "date": "2026-12-11",
-          "time": "09:50",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15807213",
-          "tags": [
-            "Original",
-            "Alternate Content",
-            "FAMILY SAVER"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-11",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810589",
-          "tags": [
-            "Original",
-            "Little Kids",
-            "Recliner",
-            "Alternate Content",
-            "Infra-Red Hearing"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-12",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810454",
-          "tags": [
-            "Original",
-            "Alternate Content",
-            "Infra-Red Hearing"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-13",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810343",
-          "tags": [
-            "Original",
-            "Alternate Content",
-            "Infra-Red Hearing"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-14",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810605",
-          "tags": [
-            "Original",
-            "Little Kids",
-            "Alternate Content",
-            "Infra-Red Hearing"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Innaloo",
-          "suburb": "Innaloo",
-          "date": "2026-12-15",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810663",
-          "tags": [
-            "Original",
-            "Little Kids",
-            "Alternate Content",
-            "Infra-Red Hearing"
           ]
         }
       ]
@@ -84867,9 +84778,89 @@
       ]
     },
     {
+      "id": "dune-part-3",
+      "title": "Dune: Part 3",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": "https://tix.communitycinemas.com.au/img/organiser/488b4bcd65f44934bafd3ac40d26e160/item/poster/DUNE_%20PART%203.jpg",
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [],
+      "cinemas": [
+        "Telethon Community Cinemas Bassendean",
+        "Telethon Community Cinemas Burswood",
+        "Telethon Community Cinemas Joondalup",
+        "Telethon Community Cinemas Murdoch"
+      ],
+      "sessions": [
+        {
+          "cinema": "Telethon Community Cinemas Burswood",
+          "suburb": "Burswood",
+          "date": "2027-01-15",
+          "time": "19:45",
+          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-burswood-on-2027-01-15t194500/",
+          "tags": []
+        },
+        {
+          "cinema": "Telethon Community Cinemas Joondalup",
+          "suburb": "Joondalup",
+          "date": "2027-01-16",
+          "time": "19:45",
+          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-joondalup-on-2027-01-16t194500/",
+          "tags": []
+        },
+        {
+          "cinema": "Telethon Community Cinemas Murdoch",
+          "suburb": "Murdoch",
+          "date": "2027-01-16",
+          "time": "19:45",
+          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-murdoch-on-2027-01-16t194500/",
+          "tags": []
+        },
+        {
+          "cinema": "Telethon Community Cinemas Burswood",
+          "suburb": "Burswood",
+          "date": "2027-01-21",
+          "time": "19:45",
+          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-burswood-on-2027-01-21t194500/",
+          "tags": []
+        },
+        {
+          "cinema": "Telethon Community Cinemas Bassendean",
+          "suburb": "Bassendean",
+          "date": "2027-01-23",
+          "time": "19:45",
+          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-bassendean-on-2027-01-23t194500/",
+          "tags": []
+        },
+        {
+          "cinema": "Telethon Community Cinemas Bassendean",
+          "suburb": "Bassendean",
+          "date": "2027-01-28",
+          "time": "19:45",
+          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-bassendean-on-2027-01-28t194500/",
+          "tags": []
+        },
+        {
+          "cinema": "Telethon Community Cinemas Murdoch",
+          "suburb": "Murdoch",
+          "date": "2027-01-28",
+          "time": "19:45",
+          "bookingUrl": "https://communitycinemas.com.au/session/dune-part-3-at-murdoch-on-2027-01-28t194500/",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "arivu",
       "title": "Arivu",
-      "year": 2026,
+      "year": null,
       "director": "Sathyasiva",
       "runtime": null,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/1/2/5/1/9/1512519-arivu-2026-0-600-0-900-crop.jpg?v=53b5cecf7f",
@@ -85128,71 +85119,12 @@
       ]
     },
     {
-      "id": "shed::2026",
-      "title": "SHED",
-      "year": 2026,
-      "director": "Mila Vilaplana",
-      "runtime": 85,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/9/0/5/3/1/1590531-shed-4-0-600-0-900-crop.jpg?v=c4ffb09406",
-      "genres": [
-        "Horror",
-        "Drama",
-        "Thriller"
-      ],
-      "tagline": null,
-      "synopsis": "On Christmas Eve, 10-year-old Mia is accidentally locked inside a farm shed just as a violent stranger descends on the property. Trapped in isolation and unable to make sense of the horror unfolding around her, she must endure hunger, fear, and the growing realization that something terrible has happened to her family. Hidden only a few metres away from the killer, Mia is forced into a brutal battle of patience, instinct, and survival.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/0mtJPwemdOQ?si=7uqQbtfjNiK08F3N",
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": "https://letterboxd.com/film/shed-2026-1/",
-      "tags": [
-        "Standard",
-        "Q&A"
-      ],
-      "cinemas": [
-        "Reading Cinemas Belmont"
-      ],
-      "sessions": [
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-10",
-          "time": "18:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/197117/HO00004698",
-          "tags": [
-            "Q&A",
-            "Standard"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-13",
-          "time": "15:45",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/197119/HO00004699",
-          "tags": [
-            "Standard"
-          ]
-        },
-        {
-          "cinema": "Reading Cinemas Belmont",
-          "suburb": "Cloverdale",
-          "date": "2026-12-15",
-          "time": "18:00",
-          "bookingUrl": "https://readingcinemas.com.au/cinemas/belmont/sessions/197121/HO00004699",
-          "tags": [
-            "Standard"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "eos27-renoir-and-love",
-      "title": "Eos27: Renoir & Love",
+      "id": "dune-double-feature",
+      "title": "Dune - Double Feature",
       "year": null,
       "director": null,
       "runtime": null,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/3/7/6/3/103763-renoir-0-600-0-900-crop.jpg?v=092b682229",
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751",
       "genres": [],
       "tagline": null,
       "synopsis": null,
@@ -85200,6 +85132,93 @@
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
       "letterboxdUrl": null,
+      "tags": [
+        "Double Feature",
+        "IMAX",
+        "Recliner",
+        "Infra-Red Hearing",
+        "Special Event",
+        "V-Max",
+        "Audio Description"
+      ],
+      "cinemas": [
+        "Event Cinemas Innaloo",
+        "Event Cinemas Whitford"
+      ],
+      "sessions": [
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-08",
+          "time": "11:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15795909",
+          "tags": [
+            "Double Feature",
+            "IMAX",
+            "Recliner",
+            "Infra-Red Hearing",
+            "Special Event"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15795906",
+          "tags": [
+            "Double Feature",
+            "IMAX",
+            "Recliner",
+            "Infra-Red Hearing",
+            "Special Event"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Innaloo",
+          "suburb": "Innaloo",
+          "date": "2026-12-15",
+          "time": "17:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15810393",
+          "tags": [
+            "Double Feature",
+            "IMAX",
+            "Recliner",
+            "Infra-Red Hearing",
+            "Special Event"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Whitford",
+          "suburb": "Hillarys",
+          "date": "2026-12-15",
+          "time": "17:45",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets#sessionId=15802016",
+          "tags": [
+            "Double Feature",
+            "V-Max",
+            "Audio Description",
+            "Special Event"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eos27-renoir-and-love",
+      "title": "Renoir & Love",
+      "year": 2027,
+      "director": "Ali Ray",
+      "runtime": 90,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/1/2/8/2/0/1612820-renoir-love-0-600-0-900-crop.jpg?v=afa5dfdf3c",
+      "genres": [
+        "Documentary"
+      ],
+      "tagline": null,
+      "synopsis": "Pierre-Auguste Renoir is one of the world’s favourite artists, a founding member of the Impressionist movement and a constantly evolving artist. With exclusive access to the National Gallery’s new exciting show of the same name (3 October 2026 – 31 January 2027), Exhibition on Screen will bring Renoir’s world class works to cinema audiences. Be transported back to a Parisian summer of love through the eyes of a true visionary. An unmissable opportunity to fall in love with Renoir this winter.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/eP653O5gvOU?rel=0&wmode=transparent",
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": "https://letterboxd.com/film/renoir-love/",
       "tags": [],
       "cinemas": [
         "Windsor Cinema, Nedlands"
@@ -85358,20 +85377,18 @@
     },
     {
       "id": "corners-of-the-earth-kuril-islands-q-and-a",
-      "title": "Corners of the Earth: Kamchatka",
-      "year": 2023,
-      "director": "Guy Williment, Spencer Frost",
-      "runtime": 90,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/5/6/2/5/975625-corners-of-the-earth-kamchatka-0-600-0-900-crop.jpg?v=f7bef51eb6",
-      "genres": [
-        "Documentary"
-      ],
+      "title": "Corners of the Earth Kuril Islands Q&a",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": "https://production-luna-cms-minio-gateway-54ejbplwcq-ts.a.run.app/production-luna-cms-storage-bucket/K009C0063_260430_76QR.jpg",
+      "genres": [],
       "tagline": null,
-      "synopsis": "In February 2022, filmmakers Spencer Frost and Guy Williment, and pro surfers Letty Mortensen and Fraser Dovell started a journey to the unexplored Kamchatka Peninsula in far eastern Russia. After two years of planning, their adventure almost ended before it even started, when Russia invaded Ukraine an hour before their scheduled flight to Moscow. They went anyway.",
+      "synopsis": null,
       "trailerEmbed": null,
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
-      "letterboxdUrl": "https://letterboxd.com/film/corners-of-the-earth-kamchatka/",
+      "letterboxdUrl": null,
       "tags": [
         "Q&A"
       ],
@@ -85583,6 +85600,35 @@
       ]
     },
     {
+      "id": "a-world-of-dark-comedy-7",
+      "title": "A World of Dark Comedy 7",
+      "year": null,
+      "director": null,
+      "runtime": null,
+      "poster": "https://production-luna-cms-minio-gateway-54ejbplwcq-ts.a.run.app/production-luna-cms-storage-bucket/artwork.jpg",
+      "genres": [],
+      "tagline": null,
+      "synopsis": null,
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [],
+      "cinemas": [
+        "Luna On SX, Fremantle"
+      ],
+      "sessions": [
+        {
+          "cinema": "Luna On SX, Fremantle",
+          "suburb": "Fremantle",
+          "date": "2026-12-11",
+          "time": "18:30",
+          "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=LUNASX&sessionIndex=41041",
+          "tags": []
+        }
+      ]
+    },
+    {
       "id": "beyond-borders-patagonia",
       "title": "Beyond Borders Patagonia",
       "year": null,
@@ -85726,64 +85772,6 @@
           "date": "2026-12-24",
           "time": "18:30",
           "bookingUrl": "https://www.movietkts.com.au/selecttickets.php?siteCode=LUNASX&sessionIndex=39201",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "classic-cartoons::rep",
-      "title": "Classic Cartoons",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://www.therevivalhouseperth.com.au/images/ClassicCartoons_V3.jpg",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "The Revival House"
-      ],
-      "sessions": [
-        {
-          "cinema": "The Revival House",
-          "suburb": "Como",
-          "date": "2027-01-10",
-          "time": "13:00",
-          "bookingUrl": "https://tickets.oztix.com.au/outlet/event/369c21e3-1900-4f47-a4a7-3923ec6294cc",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "id": "sat-s-sexploitation-selections-r-18::rep",
-      "title": "Sat's Sexploitation Selections (R 18+)",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://www.therevivalhouseperth.com.au/images/SatsSexploitationSelectionsJan2027.jpg",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [],
-      "cinemas": [
-        "The Revival House"
-      ],
-      "sessions": [
-        {
-          "cinema": "The Revival House",
-          "suburb": "Como",
-          "date": "2027-01-13",
-          "time": "19:00",
-          "bookingUrl": "https://tickets.oztix.com.au/outlet/event/5d8486c8-f823-4597-a02a-661adbdce86b",
           "tags": []
         }
       ]

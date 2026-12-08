@@ -7,7 +7,7 @@
     "lat": -42.8821,
     "lon": 147.3272
   },
-  "updatedAt": "2026-12-08T01:32:33.676Z",
+  "updatedAt": "2026-12-08T01:38:15.935Z",
   "today": "2026-12-08",
   "totalFilms": 61,
   "totalSessions": 1299,
@@ -58,144 +58,144 @@
   ],
   "sources": [
     {
+      "name": "HOYTS Cinemas AU",
+      "ok": true,
+      "sessions": 15458,
+      "invalid": 0,
+      "ms": 1259
+    },
+    {
       "name": "Sun Theatre",
       "ok": true,
-      "sessions": 105,
+      "sessions": 104,
       "invalid": 0,
-      "ms": 242
+      "ms": 1764
     },
     {
       "name": "Eclipse Cinema",
       "ok": true,
       "sessions": 130,
       "invalid": 0,
-      "ms": 303
-    },
-    {
-      "name": "HOYTS Cinemas AU",
-      "ok": true,
-      "sessions": 15458,
-      "invalid": 0,
-      "ms": 1247
+      "ms": 1795
     },
     {
       "name": "Thornbury Picture House",
       "ok": true,
       "sessions": 43,
       "invalid": 0,
-      "ms": 2091
+      "ms": 1887
     },
     {
       "name": "Canberra Indies",
       "ok": true,
-      "sessions": 350,
+      "sessions": 349,
       "invalid": 0,
-      "ms": 2363
+      "ms": 2413
     },
     {
       "name": "The Astor Theatre",
       "ok": true,
       "sessions": 34,
       "invalid": 0,
-      "ms": 3455
-    },
-    {
-      "name": "Darwin Cinemas",
-      "ok": true,
-      "sessions": 164,
-      "invalid": 0,
-      "ms": 3600
+      "ms": 3349
     },
     {
       "name": "Hobart Cinemas",
       "ok": true,
       "sessions": 1314,
       "invalid": 0,
-      "ms": 3945
-    },
-    {
-      "name": "Reading Cinemas AU",
-      "ok": true,
-      "sessions": 3499,
-      "invalid": 0,
-      "ms": 4584
+      "ms": 3558
     },
     {
       "name": "Lido / Classic / Cameo",
       "ok": true,
       "sessions": 804,
       "invalid": 0,
-      "ms": 4569
+      "ms": 3720
+    },
+    {
+      "name": "Darwin Cinemas",
+      "ok": true,
+      "sessions": 164,
+      "invalid": 0,
+      "ms": 3793
     },
     {
       "name": "Sydney Indies",
       "ok": true,
       "sessions": 1211,
       "invalid": 0,
-      "ms": 5888
+      "ms": 4537
     },
     {
-      "name": "Event / BCC Cinemas AU",
+      "name": "Reading Cinemas AU",
       "ok": true,
-      "sessions": 15073,
+      "sessions": 3499,
       "invalid": 0,
-      "ms": 7133
+      "ms": 5419
     },
     {
       "name": "Dendy Cinemas AU",
       "ok": true,
       "sessions": 3346,
       "invalid": 0,
-      "ms": 7420
+      "ms": 6113
+    },
+    {
+      "name": "Event / BCC Cinemas AU",
+      "ok": true,
+      "sessions": 15226,
+      "invalid": 0,
+      "ms": 7046
     },
     {
       "name": "ACMI",
       "ok": true,
       "sessions": 26,
       "invalid": 0,
-      "ms": 8956
-    },
-    {
-      "name": "Palace Cinemas AU",
-      "ok": true,
-      "sessions": 5898,
-      "invalid": 0,
-      "ms": 9673
+      "ms": 9268
     },
     {
       "name": "Cinema Nova",
       "ok": true,
       "sessions": 519,
       "invalid": 0,
-      "ms": 9754
+      "ms": 9391
+    },
+    {
+      "name": "Palace Cinemas AU",
+      "ok": true,
+      "sessions": 5896,
+      "invalid": 0,
+      "ms": 9925
     },
     {
       "name": "Perth Indies",
       "ok": true,
       "sessions": 1160,
       "invalid": 0,
-      "ms": 10990
+      "ms": 10509
     },
     {
       "name": "Brisbane Indies",
       "ok": true,
       "sessions": 2089,
       "invalid": 0,
-      "ms": 28599
+      "ms": 25033
     },
     {
       "name": "Adelaide Indies",
       "ok": true,
-      "sessions": 2522,
+      "sessions": 2552,
       "invalid": 0,
-      "ms": 69599
+      "ms": 59007
     },
     {
       "name": "Melbourne Extras",
       "ok": true,
       "sessions": 3525,
       "invalid": 0,
-      "ms": 156983
+      "ms": 155419
     }
   ],
   "films": [
@@ -213,7 +213,7 @@
       "synopsis": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=HvW_N5p1q44",
       "letterboxdRating": 4.6,
-      "letterboxdRatingsCount": 1411736,
+      "letterboxdRatingsCount": 1412207,
       "letterboxdUrl": "https://letterboxd.com/film/you-can-see-everything/",
       "tags": [
         "Wheelchair",
@@ -581,7 +581,7 @@
       "synopsis": "From the makers of Coraline, Wildwood is a sweeping, darkly magical adventure about a young girl who ventures into a dangerous hidden forest to rescue her brother.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Q26nSA8EMR0",
       "letterboxdRating": 4.36,
-      "letterboxdRatingsCount": 695089,
+      "letterboxdRatingsCount": 695145,
       "letterboxdUrl": "https://letterboxd.com/film/wildwood-2026/",
       "tags": [],
       "cinemas": [
@@ -693,7 +693,7 @@
       "synopsis": "Palme d’Or-winning director Koreeda Hirokazu ('Shoplifters', 'Like Father Like Son', 'The Truth') brings his signature humanism to LOOK BACK, a deeply moving adaptation of Tatsuki Fujimoto’s acclaimed 'one-shot' manga about the wild emotional swings of childhood friendship, and the process of finding your voice through art. Nikaho City, northern Japan. Fourth-grader Fujino enjoys the admiration of her classmates, who delight in the four-panel comics she publishes in the school newspaper. But her confidence is shaken when Kyōmoto. – a reclusive classmate whose social anxiety keeps her from attending school - begins submitting work of extraordinary and superior skill. What starts as quiet rivalry soon evolves into a profound creative partnership, bound by a shared devotion to illustration. As they grow together - and eventually apart - their journey traces the fragile interplay of connection, ambition and regret... First published on Shonen Jump+ in 2021, Look Back sparked immediate buzz, recording 2.5 million views on its first day. It has sold over 900,000 copies in Japan and has been published in 37 countries worldwide with more than 750,000 copies sold internationally. Koreeda’s adaptation follows Oshiyama Kiyotaka’s 2024 animated feature adaptation of the same name, a critical and box office success that earned a Japan Academy Film Prize for Best Animated Feature, and a nomination for Best Animated Feature (Independent) at the Annie Awards.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=SMaT_21Frh0",
       "letterboxdRating": 4.28,
-      "letterboxdRatingsCount": 560497,
+      "letterboxdRatingsCount": 560499,
       "letterboxdUrl": "https://letterboxd.com/film/look-back-2024/",
       "tags": [
         "Standard",
@@ -1090,7 +1090,7 @@
       "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter Island by their bureau chief, MJ (Steve Buscemi). Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students (Mariana di Girolamo and Ailín Salas) threatens to send everyone’s trip to this remote paradise sideways.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/U3aeVKrTpeU?si=EYl-2hy6_Zj92841",
       "letterboxdRating": 4.14,
-      "letterboxdRatingsCount": 409876,
+      "letterboxdRatingsCount": 409957,
       "letterboxdUrl": "https://letterboxd.com/film/wild-horse-nine/",
       "tags": [
         "Wheelchair",
@@ -1532,7 +1532,7 @@
       "synopsis": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/Tt5F0DQoWJA?si=YOYPGjk87i6C7HF1",
       "letterboxdRating": 4.02,
-      "letterboxdRatingsCount": 4982020,
+      "letterboxdRatingsCount": 4982335,
       "letterboxdUrl": "https://letterboxd.com/film/spider-man-brand-new-day/",
       "tags": [],
       "cinemas": [
@@ -3117,7 +3117,7 @@
     {
       "id": "dune",
       "title": "Dune",
-      "year": 2021,
+      "year": null,
       "director": "Denis Villeneuve",
       "runtime": 155,
       "poster": "https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751",
@@ -3129,7 +3129,7 @@
       "synopsis": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence-a commodity capable of unlocking humanity's greatest potential-only those who can conquer their fear will survive.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Cltyas8Lt2A?rel=0&wmode=transparent",
       "letterboxdRating": 3.9,
-      "letterboxdRatingsCount": 4757573,
+      "letterboxdRatingsCount": 4757452,
       "letterboxdUrl": "https://letterboxd.com/film/dune-2021/",
       "tags": [],
       "cinemas": [
@@ -3243,7 +3243,7 @@
     {
       "id": "i-play-rocky::2027",
       "title": "I Play Rocky",
-      "year": 2027,
+      "year": 2026,
       "director": "Peter Farrelly",
       "runtime": 128,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/7/0/2/2/8/1170228-i-play-rocky-0-600-0-900-crop.jpg?v=d568ec1f72",
@@ -3255,7 +3255,7 @@
       "synopsis": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role. The movie becomes the biggest box office hit of 1976, notching ten Oscar nominations and winning Best Picture. The true story of the making of the iconic movie Rocky.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/hnhS5zvuzGM?si=LuVGKWdLDOPHo9LJ",
       "letterboxdRating": 3.84,
-      "letterboxdRatingsCount": 136235,
+      "letterboxdRatingsCount": 136278,
       "letterboxdUrl": "https://letterboxd.com/film/i-play-rocky/",
       "tags": [
         "Wheelchair"
@@ -3509,7 +3509,7 @@
       "synopsis": "Follows Raymund Gunn, the last human private detective, in a futuristic world inhabited by humans and aliens.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Lo0DJm3tTz0",
       "letterboxdRating": 3.74,
-      "letterboxdRatingsCount": 10804,
+      "letterboxdRatingsCount": 10835,
       "letterboxdUrl": "https://letterboxd.com/film/ray-gunn/",
       "tags": [],
       "cinemas": [
@@ -3646,7 +3646,7 @@
       "synopsis": "On an Orkney isle, siblings Isla and Sandy hunt birds and talk to mythical beings while fighting off outsiders. Their lives change when Daniel, an awkward official, arrives to relocate them.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/iIwWrsIJUfI?si=BTtiXHZYezv4FmiJ",
       "letterboxdRating": 3.71,
-      "letterboxdRatingsCount": 22235,
+      "letterboxdRatingsCount": 22236,
       "letterboxdUrl": "https://letterboxd.com/film/the-incomer/",
       "tags": [
         "Standard",
@@ -3923,7 +3923,7 @@
       "synopsis": "Nick (JAI COURTNEY), affable heir to a wealthy rural landowner, discovers his fiancée, Kori (EMILY BROWNING), is cheating on him and wants nothing more than to just fix the problem. One night, he captures a rogue Fox (OLIVIA COLMAN), and she offers him a trade-off: if Nick lets her live, the Fox will help him save his relationship. All he has to do is push Kori into a magic hole with the power to change her into the perfect partner. Nick follows the Fox’s advice and the Kori who re-emerges seems to be everything he ever wanted. Until her strange new quirks make him question his decision.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=_XEZHlWlZ_o",
       "letterboxdRating": 3.68,
-      "letterboxdRatingsCount": 6938,
+      "letterboxdRatingsCount": 6939,
       "letterboxdUrl": "https://letterboxd.com/film/the-fox-2025/",
       "tags": [
         "Wheelchair"
@@ -4430,7 +4430,7 @@
       "synopsis": "FATHERLAND centres on the relationship between the Nobel Prize-winning writer Thomas Mann (Hanns Zischler) and his daughter Erika (Sandra Hüller) - actress, writer and rally driver. In the summer of 1949, at the height of the Cold War, father and daughter embark on a challenging and emotional road trip in a black Buick taking them across a Germany in ruins - from US dominated Frankfurt to Soviet controlled Weimar. Returning home after sixteen years of exile in the US, Thomas Mann has to face not only a divided fatherland, but also a deep fracture within his own family. With FATHERLAND, Pawlikowski picks up where he left off with his award-winning Ida and Cold War, exploring – in his elliptic, distilled style - the themes of identity, family, love and guilt amid the turmoil and confusion of post-war Europe.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=k6Gt4BZGK5c",
       "letterboxdRating": 3.66,
-      "letterboxdRatingsCount": 73053,
+      "letterboxdRatingsCount": 73076,
       "letterboxdUrl": "https://letterboxd.com/film/fatherland-2026/",
       "tags": [
         "Wheelchair",
@@ -4578,7 +4578,7 @@
       "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbors, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/3FqCH-Q_3TM?si=jOD-vGrcsCe9o5UE",
       "letterboxdRating": 3.65,
-      "letterboxdRatingsCount": 289006,
+      "letterboxdRatingsCount": 289063,
       "letterboxdUrl": "https://letterboxd.com/film/wicker/",
       "tags": [
         "Standard",
@@ -5607,7 +5607,7 @@
       "synopsis": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/khQznzqhegE?si=YBkETDwgrWVzzKAU",
       "letterboxdRating": 3.5,
-      "letterboxdRatingsCount": 52758,
+      "letterboxdRatingsCount": 52950,
       "letterboxdUrl": "https://letterboxd.com/film/behemoth-2026/",
       "tags": [
         "Wheelchair",
@@ -6075,7 +6075,7 @@
       "synopsis": "Bitter Christmas tells two alternating stories, one starring Elsa, an advertising director, in 2004, during a long weekend in December. The second takes place in 2026 and stars Raúl, a screenwriter and director who is writing a script that we soon discover is the story of Elsa, her boyfriend Bonifacio, and her friends Patricia and Natalia. Mixed with fiction, Elsa is, in a way, Raúl's alter ego, who resorts to autofiction as a solution to a long period of creative drought. He looks inside himself, and he can't help but also look at the people who make up his most intimate universe: his partner and his assistant.\n\nThe film narrates the close relationship between reality and fiction, between inspiration and life, raising the debate about the limits of autofiction.\n\nSpanish language with English subtitles.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/R-9dlnkY448",
       "letterboxdRating": 3.14,
-      "letterboxdRatingsCount": 73404,
+      "letterboxdRatingsCount": 73407,
       "letterboxdUrl": "https://letterboxd.com/film/bitter-christmas/",
       "tags": [
         "Wheelchair",
@@ -7970,7 +7970,7 @@
       "synopsis": "An awkward teen and her Type-A mother learn her peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://www.youtube.com/watch?v=T3o9J8kC-MY&t=1s",
       "letterboxdRating": 3.03,
-      "letterboxdRatingsCount": 49471,
+      "letterboxdRatingsCount": 49527,
       "letterboxdUrl": "https://letterboxd.com/film/hexed-2026/",
       "tags": [
         "Standard",
@@ -8932,7 +8932,7 @@
       "synopsis": "Andrew Garfield stars as the legendary leader of a ferocious rebellion against the tyranny of King Richard II. As war burns across England, he forms an army of the people to face the King’s might in a fight for justice and survival.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/H6WCVhHqljo?si=SEEToTzdeG7qt3Eb",
       "letterboxdRating": 2.82,
-      "letterboxdRatingsCount": 81418,
+      "letterboxdRatingsCount": 81426,
       "letterboxdUrl": "https://letterboxd.com/film/the-uprising-2026/",
       "tags": [
         "Standard",
@@ -9292,7 +9292,7 @@
       "synopsis": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen. ",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/pu0eo60zPQQ",
       "letterboxdRating": 2.79,
-      "letterboxdRatingsCount": 18334,
+      "letterboxdRatingsCount": 18372,
       "letterboxdUrl": "https://letterboxd.com/film/violent-night-2/",
       "tags": [],
       "cinemas": [
@@ -9524,7 +9524,7 @@
       "synopsis": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/HWylPDpJqxk",
       "letterboxdRating": 2.71,
-      "letterboxdRatingsCount": 625,
+      "letterboxdRatingsCount": 631,
       "letterboxdUrl": "https://letterboxd.com/film/zero-ad-the-birth-of-christ/",
       "tags": [],
       "cinemas": [
@@ -9708,7 +9708,7 @@
       "synopsis": "A trio of astronauts survive a destructive re-entry to Earth and find that they are cut off from the world.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/T9hlzHwn_h0",
       "letterboxdRating": 2.25,
-      "letterboxdRatingsCount": 1394,
+      "letterboxdRatingsCount": 1400,
       "letterboxdUrl": "https://letterboxd.com/film/above-the-below/",
       "tags": [],
       "cinemas": [
@@ -12753,7 +12753,7 @@
       "year": 2026,
       "director": null,
       "runtime": 135,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/6/6/8/4/1266684-godzilla-minus-zero-0-600-0-900-crop.jpg?v=38989be61d",
+      "poster": "https://images.ctfassets.net/0scfp84lysj4/1sHL3FQm1DkLQ2IKdV4Pcr/de33d23d70fd47bd3974f6faecb9e962/uxt6n2_GMZ_KV-2_WEB_2025x3000_SUGOI-EN-NoIMAX_01A_500px.jpg",
       "genres": [],
       "tagline": null,
       "synopsis": "GODZILLA MINUS ZERO picks up in 1949, two years after the tumultuous events of Godzilla Minus One, and continues the story of the Shikishima family. ",
