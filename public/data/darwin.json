@@ -7,17 +7,17 @@
     "lat": -12.4634,
     "lon": 130.8456
   },
-  "updatedAt": "2026-12-06T23:49:30.965Z",
-  "today": "2026-12-07",
+  "updatedAt": "2026-12-08T01:09:50.082Z",
+  "today": "2026-12-08",
   "totalFilms": 41,
-  "totalSessions": 165,
-  "ratedFilms": 19,
+  "totalSessions": 162,
+  "ratedFilms": 26,
   "cinemas": [
     {
       "name": "BCC Cinemas Casuarina",
       "suburb": "Casuarina",
       "tier": "chain",
-      "sessions": 69
+      "sessions": 67
     },
     {
       "name": "Darwin Film Society at MAGNT",
@@ -35,149 +35,149 @@
       "name": "Event Cinemas Palmerston",
       "suburb": "Yarrawonga",
       "tier": "chain",
-      "sessions": 53
+      "sessions": 52
     }
   ],
   "sources": [
     {
-      "name": "Eclipse Cinema",
-      "ok": true,
-      "sessions": 128,
-      "invalid": 0,
-      "ms": 256
-    },
-    {
       "name": "Sun Theatre",
       "ok": true,
-      "sessions": 157,
+      "sessions": 105,
       "invalid": 0,
-      "ms": 314
+      "ms": 207
+    },
+    {
+      "name": "Eclipse Cinema",
+      "ok": true,
+      "sessions": 130,
+      "invalid": 0,
+      "ms": 332
     },
     {
       "name": "HOYTS Cinemas AU",
       "ok": true,
-      "sessions": 8342,
+      "sessions": 15460,
       "invalid": 0,
-      "ms": 1004
+      "ms": 1537
     },
     {
       "name": "Thornbury Picture House",
       "ok": true,
-      "sessions": 30,
+      "sessions": 43,
       "invalid": 0,
-      "ms": 1744
+      "ms": 2436
     },
     {
       "name": "Canberra Indies",
       "ok": true,
-      "sessions": 368,
+      "sessions": 353,
       "invalid": 0,
-      "ms": 2055
+      "ms": 2886
     },
     {
       "name": "Darwin Cinemas",
       "ok": true,
-      "sessions": 165,
+      "sessions": 162,
       "invalid": 0,
-      "ms": 2973
-    },
-    {
-      "name": "The Astor Theatre",
-      "ok": true,
-      "sessions": 32,
-      "invalid": 0,
-      "ms": 3481
-    },
-    {
-      "name": "Hobart Cinemas",
-      "ok": true,
-      "sessions": 683,
-      "invalid": 0,
-      "ms": 3667
-    },
-    {
-      "name": "Event / BCC Cinemas AU",
-      "ok": true,
-      "sessions": 9085,
-      "invalid": 0,
-      "ms": 3920
-    },
-    {
-      "name": "Reading Cinemas AU",
-      "ok": true,
-      "sessions": 1851,
-      "invalid": 0,
-      "ms": 4189
+      "ms": 3302
     },
     {
       "name": "Lido / Classic / Cameo",
       "ok": true,
-      "sessions": 408,
+      "sessions": 805,
       "invalid": 0,
-      "ms": 4189
+      "ms": 3895
+    },
+    {
+      "name": "The Astor Theatre",
+      "ok": true,
+      "sessions": 34,
+      "invalid": 0,
+      "ms": 3944
     },
     {
       "name": "Sydney Indies",
       "ok": true,
-      "sessions": 806,
+      "sessions": 1213,
       "invalid": 0,
-      "ms": 5225
+      "ms": 4793
+    },
+    {
+      "name": "Event / BCC Cinemas AU",
+      "ok": true,
+      "sessions": 15050,
+      "invalid": 0,
+      "ms": 5334
+    },
+    {
+      "name": "Reading Cinemas AU",
+      "ok": true,
+      "sessions": 3264,
+      "invalid": 0,
+      "ms": 5642
     },
     {
       "name": "Dendy Cinemas AU",
       "ok": true,
-      "sessions": 2303,
+      "sessions": 3353,
       "invalid": 0,
-      "ms": 5787
-    },
-    {
-      "name": "ACMI",
-      "ok": true,
-      "sessions": 22,
-      "invalid": 0,
-      "ms": 6965
-    },
-    {
-      "name": "Palace Cinemas AU",
-      "ok": true,
-      "sessions": 2426,
-      "invalid": 0,
-      "ms": 8260
+      "ms": 6782
     },
     {
       "name": "Cinema Nova",
       "ok": true,
-      "sessions": 924,
+      "sessions": 527,
       "invalid": 0,
-      "ms": 9765
+      "ms": 9308
+    },
+    {
+      "name": "Palace Cinemas AU",
+      "ok": true,
+      "sessions": 5916,
+      "invalid": 0,
+      "ms": 12254
+    },
+    {
+      "name": "ACMI",
+      "ok": true,
+      "sessions": 26,
+      "invalid": 0,
+      "ms": 12279
     },
     {
       "name": "Perth Indies",
       "ok": true,
-      "sessions": 770,
+      "sessions": 1160,
       "invalid": 0,
-      "ms": 14898
+      "ms": 14290
     },
     {
-      "name": "Adelaide Indies",
+      "name": "Hobart Cinemas",
       "ok": true,
-      "sessions": 1143,
+      "sessions": 1306,
       "invalid": 0,
-      "ms": 72620
+      "ms": 19716
     },
     {
       "name": "Brisbane Indies",
       "ok": true,
-      "sessions": 1979,
+      "sessions": 2097,
       "invalid": 0,
-      "ms": 125011
+      "ms": 32545
+    },
+    {
+      "name": "Adelaide Indies",
+      "ok": true,
+      "sessions": 2512,
+      "invalid": 0,
+      "ms": 95513
     },
     {
       "name": "Melbourne Extras",
       "ok": true,
-      "sessions": 3152,
+      "sessions": 3525,
       "invalid": 0,
-      "ms": 175183
+      "ms": 159638
     }
   ],
   "films": [
@@ -194,8 +194,8 @@
       "tagline": null,
       "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/HvW_N5p1q44",
-      "letterboxdRating": 4.61,
-      "letterboxdRatingsCount": 1384067,
+      "letterboxdRating": 4.6,
+      "letterboxdRatingsCount": 1411736,
       "letterboxdUrl": "https://letterboxd.com/film/you-can-see-everything/",
       "tags": [
         "Original",
@@ -206,26 +206,6 @@
         "Darwin Film Society at MAGNT"
       ],
       "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "12:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794765&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "20:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794794&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
@@ -242,6 +222,26 @@
           "date": "2026-12-08",
           "time": "20:20",
           "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794829&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "14:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794834&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "20:20",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794861&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -271,7 +271,7 @@
     {
       "id": "la-bola-negra",
       "title": "La Bola Negra",
-      "year": 2026,
+      "year": null,
       "director": "Javier Ambrossi, Javier Calvo",
       "runtime": 159,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/0/3/0/1302030-la-bola-negra-0-600-0-900-crop.jpg?v=d8dd544a16",
@@ -283,7 +283,7 @@
       "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/lBVxKt0gKDY?rel=0&wmode=transparent",
       "letterboxdRating": 4.46,
-      "letterboxdRatingsCount": 439569,
+      "letterboxdRatingsCount": 447968,
       "letterboxdUrl": "https://letterboxd.com/film/la-bola-negra/",
       "tags": [
         "MAGNT"
@@ -320,7 +320,7 @@
       "synopsis": "Rated MA15+\n\nShortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter island by their bureau chief, MJ (Steve Buscemi). Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students (Mariana di Girolamo and Ailín Salas) threatens to send everyone’s trip to this remote paradise sideways.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/U3aeVKrTpeU",
       "letterboxdRating": 4.14,
-      "letterboxdRatingsCount": 405445,
+      "letterboxdRatingsCount": 409876,
       "letterboxdUrl": "https://letterboxd.com/film/wild-horse-nine/",
       "tags": [
         "MAGNT"
@@ -375,9 +375,9 @@
       ],
       "tagline": "A brand new day starts now.",
       "synopsis": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him -- and the pressure of seeing his old friends move on without him -- sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.\r\n\r\nThe world may have forgotten Peter Parker, but he hasn't forgotten them",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/P3uI5sLosKU?rel=0&wmode=transparent",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/Tt5F0DQoWJA?si=YOYPGjk87i6C7HF1",
       "letterboxdRating": 4.02,
-      "letterboxdRatingsCount": 4967643,
+      "letterboxdRatingsCount": 4982020,
       "letterboxdUrl": "https://letterboxd.com/film/spider-man-brand-new-day/",
       "tags": [
         "Original"
@@ -387,26 +387,6 @@
         "Event Cinemas Palmerston"
       ],
       "sessions": [
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "12:45",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790385&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "14:50",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794779&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
         {
           "cinema": "Event Cinemas Palmerston",
           "suburb": "Yarrawonga",
@@ -423,6 +403,26 @@
           "date": "2026-12-08",
           "time": "14:50",
           "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794814&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "12:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790435&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "14:50",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794846&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -444,8 +444,8 @@
       "tagline": "Welcome to the Second Quarter Quell.",
       "synopsis": "The Hunger Games: Sunrise on the Reaping will revisit the world of Panem twenty-four years before the events of The Hunger Games, starting on the morning of the reaping of the Fiftieth Hunger Games, also known as the Second Quarter Quell.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/hY6NjsnjRTw",
-      "letterboxdRating": 3.92,
-      "letterboxdRatingsCount": 1771107,
+      "letterboxdRating": 3.91,
+      "letterboxdRatingsCount": 1811273,
       "letterboxdUrl": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "tags": [
         "Original",
@@ -456,146 +456,6 @@
         "Event Cinemas Palmerston"
       ],
       "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794768&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790374&bookingSource=aiagent",
-          "tags": [
-            "V-Max"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "12:10",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790370&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "13:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790383&bookingSource=aiagent",
-          "tags": [
-            "V-Max"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "14:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794782&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "16:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794775&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "17:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790395&bookingSource=aiagent",
-          "tags": [
-            "V-Max"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794792&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790393&bookingSource=aiagent",
-          "tags": [
-            "V-Max"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "19:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794790&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "20:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790389&bookingSource=aiagent",
-          "tags": [
-            "V-Max"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "20:40",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794787&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794803&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790400&bookingSource=aiagent",
-          "tags": [
-            "V-Max"
-          ]
-        },
         {
           "cinema": "Event Cinemas Palmerston",
           "suburb": "Yarrawonga",
@@ -695,13 +555,133 @@
           "tags": [
             "Original"
           ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "09:45",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790429&bookingSource=aiagent",
+          "tags": [
+            "V-Max"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "12:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794837&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "13:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790437&bookingSource=aiagent",
+          "tags": [
+            "V-Max"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "14:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794849&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "16:40",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794842&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "16:40",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790446&bookingSource=aiagent",
+          "tags": [
+            "V-Max"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794859&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790448&bookingSource=aiagent",
+          "tags": [
+            "V-Max"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "19:45",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794857&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "20:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790433&bookingSource=aiagent",
+          "tags": [
+            "V-Max"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "20:40",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794854&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-10",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15812259&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
         }
       ]
     },
     {
       "id": "elsinore",
       "title": "Elsinore",
-      "year": 2026,
+      "year": null,
       "director": "Simon Stone",
       "runtime": 111,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95",
@@ -712,7 +692,7 @@
       "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/SzopCeFAWF0?rel=0&wmode=transparent",
       "letterboxdRating": 3.91,
-      "letterboxdRatingsCount": 28610,
+      "letterboxdRatingsCount": 30661,
       "letterboxdUrl": "https://letterboxd.com/film/elsinore/",
       "tags": [
         "MAGNT"
@@ -754,6 +734,162 @@
       ]
     },
     {
+      "id": "sundays",
+      "title": "Sundays",
+      "year": null,
+      "director": "Alauda Ruiz de Azúa",
+      "runtime": 112,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/2/1/0/7/7/1321077-sundays-2025-0-600-0-900-crop.jpg?v=491bb1cc41",
+      "genres": [
+        "Drama"
+      ],
+      "tagline": null,
+      "synopsis": "17-year-old Ainara is a student at a Catholic secondary school, and is about to take her final year exams and choose her future university course. To everyone’s surprise, this brilliant young girl announces to her family that she wants to take part in an induction period at a convent in order to embrace the religious life. Nobody was expecting this. While her father seems to be won over by his daughter’s aspirations, for Maite, Ainara’s aunt, this unexpected vocation is the manifestation of a deeper problem.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/wZheAzHOLcM?rel=0&wmode=transparent",
+      "letterboxdRating": 3.79,
+      "letterboxdRatingsCount": 74935,
+      "letterboxdUrl": "https://letterboxd.com/film/sundays-2025/",
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-03-07",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3752?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-03-13",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3755?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tony",
+      "title": "Tony",
+      "year": null,
+      "director": "Matt Johnson",
+      "runtime": 107,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/0/9/0/0/1/1209001-tony-2026-0-600-0-900-crop.jpg?v=63ce7b9234",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "tagline": "\"I was — to be frank — a spoiled, miserable, narcissistic, self-destructive and thoughtless young lout, and badly in need of a good ass-kicking.\"",
+      "synopsis": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/k1MVnzd2aVc?rel=0&wmode=transparent",
+      "letterboxdRating": 3.77,
+      "letterboxdRatingsCount": 515815,
+      "letterboxdUrl": "https://letterboxd.com/film/tony-2026/",
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-07",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3741?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-14",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3744?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-28",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3749?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fjord",
+      "title": "Fjord",
+      "year": null,
+      "director": "Cristian Mungiu",
+      "runtime": 147,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/5/1/6/8/1285168-fjord-2026-0-600-0-900-crop.jpg?v=12a10d5226",
+      "genres": [
+        "Drama"
+      ],
+      "tagline": null,
+      "synopsis": "After the deaths of Mihai's parents, Mihai and Lisbeth Gheorghiu leave everything behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbeth's family. There, they grow close to their neighbors, the Halbergs, whose warmth offers the promise of a fresh start. But the fragile peace begins to unravel when the Gheorghius' young daughter, Elia, arrives at school covered in bruises.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/frg59VOungA?rel=0&wmode=transparent",
+      "letterboxdRating": 3.71,
+      "letterboxdRatingsCount": 168423,
+      "letterboxdUrl": "https://letterboxd.com/film/fjord-2026/",
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-06",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3738?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-14",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3745?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-27",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3746?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        }
+      ]
+    },
+    {
       "id": "the-fox",
       "title": "The Fox",
       "year": 2026,
@@ -768,7 +904,7 @@
       "synopsis": "An affable fox hunter encounters a shape-shifting fox who offers him an opportunity to transform his partner into the perfect woman and in doing so take control.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/_XEZHlWlZ_o",
       "letterboxdRating": 3.68,
-      "letterboxdRatingsCount": 6684,
+      "letterboxdRatingsCount": 6938,
       "letterboxdUrl": "https://letterboxd.com/film/the-fox-2025/",
       "tags": [
         "Original"
@@ -778,36 +914,6 @@
         "Event Cinemas Palmerston"
       ],
       "sessions": [
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "12:10",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790371&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "12:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794766&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "14:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790381&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
@@ -827,6 +933,26 @@
           "tags": [
             "Original"
           ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "12:20",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794835&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "14:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790439&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
         }
       ]
     },
@@ -835,7 +961,7 @@
       "title": "Wicker",
       "year": 2026,
       "director": "Alex Huston Fischer, Eleanor Wilson",
-      "runtime": 106,
+      "runtime": 105,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/0/8/9/2/1080892-wicker-0-600-0-900-crop.jpg?v=7bc9498e8b",
       "genres": [
         "Fantasy",
@@ -846,7 +972,7 @@
       "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbors, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/3FqCH-Q_3TM",
       "letterboxdRating": 3.65,
-      "letterboxdRatingsCount": 286043,
+      "letterboxdRatingsCount": 289006,
       "letterboxdUrl": "https://letterboxd.com/film/wicker/",
       "tags": [
         "Original"
@@ -858,9 +984,9 @@
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "time": "11:40",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794797&bookingSource=aiagent",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794831&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -868,9 +994,9 @@
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "11:40",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794831&bookingSource=aiagent",
+          "date": "2026-12-09",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794863&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -878,9 +1004,46 @@
       ]
     },
     {
+      "id": "primavera",
+      "title": "Primavera",
+      "year": null,
+      "director": "Damiano Michieletto",
+      "runtime": 111,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/5/3/4/7/6/1253476-primavera-2025-0-600-0-900-crop.jpg?v=f2a734a649",
+      "genres": [
+        "Music",
+        "History",
+        "Drama"
+      ],
+      "tagline": null,
+      "synopsis": "A talented violinist, Cecilia, confined in an orphanage, meets Vivaldi who becomes her teacher. Under his mentorship and through his music, she gains courage to break free from the life she was destined for and pursue her passion.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/J-fEjuVy5cQ?rel=0&wmode=transparent",
+      "letterboxdRating": 3.59,
+      "letterboxdRatingsCount": 11312,
+      "letterboxdUrl": "https://letterboxd.com/film/primavera-2025/",
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2026-12-20",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3719?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        }
+      ]
+    },
+    {
       "id": "sweet-milk-lake",
       "title": "Sweet Milk Lake",
-      "year": 2026,
+      "year": null,
       "director": "Harvey Zielinski",
       "runtime": 94,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/2/1/8/5/8/1321858-sweet-milk-lake-0-600-0-900-crop.jpg?v=547aeff12d",
@@ -933,6 +1096,52 @@
       ]
     },
     {
+      "id": "the-great-arch",
+      "title": "The Great Arch",
+      "year": null,
+      "director": "Stéphane Demoustier",
+      "runtime": 104,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/7/3/4/8/6/1173486-the-great-arch-2025-0-600-0-900-crop.jpg?v=b25e202783",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "tagline": null,
+      "synopsis": "France, 1983. The biggest architectural competition in history is launched by the new socialist president, François Mitterrand. Coveted by all the biggest international architectural firms, the open-call competition is surprisingly won by an unknown: Johan Otto von Spreckelsen, an architecture teacher from Copenhagen. Until then, the fifty-year-old Dane had built only four buildings: his home, and three small chapels.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/FhtqB5aq1t8?rel=0&wmode=transparent",
+      "letterboxdRating": 3.55,
+      "letterboxdRatingsCount": 32527,
+      "letterboxdUrl": "https://letterboxd.com/film/the-great-arch-2025/",
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-01-10",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3724?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-01-23",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3731?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        }
+      ]
+    },
+    {
       "id": "boss-cat",
       "title": "Boss Cat",
       "year": 2026,
@@ -947,7 +1156,7 @@
       "synopsis": "After her mother dies, a woman with Trisomy 21 (Down Syndrome) must campaign against the plans of her estranged grandmother to sell the family home and send her away.  To gain the support she needs, she must first channel an explosive temper into something more positive…Krump dance.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/z26BEUxKWOY",
       "letterboxdRating": 3.53,
-      "letterboxdRatingsCount": 215,
+      "letterboxdRatingsCount": 226,
       "letterboxdUrl": "https://letterboxd.com/film/boss-cat/",
       "tags": [
         "Original"
@@ -959,39 +1168,39 @@
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "10:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794763&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "12:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794767&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
           "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794798&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "15:40",
+          "time": "15:35",
           "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794802&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "10:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794832&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "12:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794836&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-10",
+          "time": "10:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15812049&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -1013,7 +1222,7 @@
       "synopsis": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road.\r\n\r\nMusic, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/I6tMFYT9s7E",
       "letterboxdRating": 3.5,
-      "letterboxdRatingsCount": 43281,
+      "letterboxdRatingsCount": 52758,
       "letterboxdUrl": "https://letterboxd.com/film/behemoth-2026/",
       "tags": [
         "Original"
@@ -1022,46 +1231,6 @@
         "BCC Cinemas Casuarina"
       ],
       "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794772&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "15:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794780&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794774&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794807&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
@@ -1081,41 +1250,91 @@
           "tags": [
             "Original"
           ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794840&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "15:20",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794847&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794841&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-10",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15812042&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
         }
       ]
     },
     {
-      "id": "ebenezer",
-      "title": "Ebenezer",
-      "year": 2026,
-      "director": "Ti West",
-      "runtime": 116,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/4/0/0/5/2/1440052-ebenezer-2026-0-600-0-900-crop.jpg?v=f9a47d0baf",
+      "id": "the-weight",
+      "title": "The Weight",
+      "year": null,
+      "director": "Padraic McKinley",
+      "runtime": 114,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/5c/wi/1f/au/weight-0-600-0-900-crop.jpg?v=558a8cef6a",
       "genres": [
-        "Comedy",
-        "Fantasy"
+        "Drama",
+        "Thriller"
       ],
-      "tagline": "Before he was Scrooge, he was…",
-      "synopsis": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/lFG4AoncKIU?si=kISSmQ7MR5MSEIYL",
-      "letterboxdRating": 3.2,
-      "letterboxdRatingsCount": 148347,
-      "letterboxdUrl": "https://letterboxd.com/film/ebenezer-2026/",
+      "tagline": "A tale of good and evil.",
+      "synopsis": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/7YpuMymmiJ8?rel=0&wmode=transparent",
+      "letterboxdRating": 3.45,
+      "letterboxdRatingsCount": 45039,
+      "letterboxdUrl": "https://letterboxd.com/film/the-weight-2026/",
       "tags": [
-        "Original"
+        "MAGNT"
       ],
       "cinemas": [
-        "BCC Cinemas Casuarina"
+        "Darwin Film Society at MAGNT"
       ],
       "sessions": [
         {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "15:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794796&bookingSource=aiagent",
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-07",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3740?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
           "tags": [
-            "Original"
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-02-13",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3743?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
           ]
         }
       ]
@@ -1135,7 +1354,7 @@
       "synopsis": "Two-time Academy Award-winning filmmaker Pedro Almodóvar (Pain and Glory, Talk to Her) returns to Spanish-language cinema with BITTER CHRISTMAS, a visually sumptuous, wickedly witty and intricately layered tragicomedy that blurs the boundaries between life, art and fiction.\n\nWhen advertising director Elsa (Bárbara Lennie) loses her mother, she buries herself in work rather than confronting her grief. Pushed to breaking point, she escapes Madrid for the volcanic landscapes of Lanzarote with her friend Patricia (Victoria Luengo), where personal heartbreak and creative inspiration begin to intertwine. Meanwhile, acclaimed filmmaker Raúl (Leonardo Sbaraglia), struggling with a creative crisis, begins writing a screenplay inspired by the tragedy of a close collaborator, imagining a woman whose life increasingly mirrors his own.\n\nAs their parallel stories fold into one another, intimate relationships become artistic material, exposing the uncomfortable consequences of turning real lives into fiction. Featuring an acclaimed ensemble including Aitana Sánchez-Gijón, Patrick Criado, Milena Smit and Quim Gutiérrez, BITTER CHRISTMAS is Almodóvar at his most playful and provocative, a dazzling exploration of grief, desire and the irresistible urge to transform life into art.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/R-9dlnkY448",
       "letterboxdRating": 3.14,
-      "letterboxdRatingsCount": 73225,
+      "letterboxdRatingsCount": 73404,
       "letterboxdUrl": "https://letterboxd.com/film/bitter-christmas/",
       "tags": [
         "MAGNT"
@@ -1192,7 +1411,7 @@
       "synopsis": "Set inside a children’s television show gone horribly wrong.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/48KzWN78pXw",
       "letterboxdRating": 3.07,
-      "letterboxdRatingsCount": 462917,
+      "letterboxdRatingsCount": 465322,
       "letterboxdUrl": "https://letterboxd.com/film/buddy-2026/",
       "tags": [
         "Original"
@@ -1204,9 +1423,9 @@
         {
           "cinema": "Event Cinemas Palmerston",
           "suburb": "Yarrawonga",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "time": "21:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790397&bookingSource=aiagent",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790424&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -1214,9 +1433,9 @@
         {
           "cinema": "Event Cinemas Palmerston",
           "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "21:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790424&bookingSource=aiagent",
+          "date": "2026-12-09",
+          "time": "21:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790440&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -1238,7 +1457,7 @@
       "synopsis": "This November, comedy icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Niro reunite, joined by Grammy winner and Oscar® nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet the Parents franchise.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/Sd7M-9B_40I",
       "letterboxdRating": 3.04,
-      "letterboxdRatingsCount": 134706,
+      "letterboxdRatingsCount": 142082,
       "letterboxdUrl": "https://letterboxd.com/film/focker-in-law/",
       "tags": [
         "Original",
@@ -1249,126 +1468,6 @@
         "Event Cinemas Palmerston"
       ],
       "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "10:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794771&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "10:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790372&bookingSource=aiagent",
-          "tags": [
-            "V-Max"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "12:40",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794764&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "13:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790384&bookingSource=aiagent",
-          "tags": [
-            "V-Max"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "15:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794778&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "15:45",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790378&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794795&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "18:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790391&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "20:45",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790387&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "21:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794784&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "10:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794806&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "10:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790398&bookingSource=aiagent",
-          "tags": [
-            "V-Max"
-          ]
-        },
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
@@ -1448,43 +1547,13 @@
           "tags": [
             "Original"
           ]
-        }
-      ]
-    },
-    {
-      "id": "hexed",
-      "title": "Disney's Hexed",
-      "year": 2026,
-      "director": "Jason Hand, Josie Trinidad",
-      "runtime": 109,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/1/3/2/3/5/1413235-hexed-2026-0-600-0-900-crop.jpg?v=89ca8f7bf6",
-      "genres": [
-        "Family",
-        "Animation",
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "tagline": "Something is happening to Billie...",
-      "synopsis": "An unconventional teenage girl discovers secret magical abilities which, once unleashed, hurtle her into a vast witch realm called Hexe. Teaming up with her mother, they uncover family mysteries that could change the world of witches forever.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/T3o9J8kC-MY",
-      "letterboxdRating": 3.03,
-      "letterboxdRatingsCount": 47238,
-      "letterboxdUrl": "https://letterboxd.com/film/hexed-2026/",
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "BCC Cinemas Casuarina",
-        "Event Cinemas Palmerston"
-      ],
-      "sessions": [
+        },
         {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794773&bookingSource=aiagent",
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "09:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790430&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -1492,9 +1561,19 @@
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "14:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794781&bookingSource=aiagent",
+          "date": "2026-12-09",
+          "time": "10:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794839&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "12:40",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794833&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -1502,9 +1581,29 @@
         {
           "cinema": "Event Cinemas Palmerston",
           "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "15:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790379&bookingSource=aiagent",
+          "date": "2026-12-09",
+          "time": "13:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790436&bookingSource=aiagent",
+          "tags": [
+            "V-Max"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "15:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794845&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "16:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790427&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -1512,9 +1611,9 @@
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
-          "date": "2026-12-07",
+          "date": "2026-12-09",
           "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794777&bookingSource=aiagent",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794862&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -1522,9 +1621,19 @@
         {
           "cinema": "Event Cinemas Palmerston",
           "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790394&bookingSource=aiagent",
+          "date": "2026-12-09",
+          "time": "18:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790431&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "21:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790441&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -1532,19 +1641,9 @@
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794808&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "10:05",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790399&bookingSource=aiagent",
+          "date": "2026-12-09",
+          "time": "21:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794851&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -1552,9 +1651,9 @@
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "14:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794816&bookingSource=aiagent",
+          "date": "2026-12-10",
+          "time": "10:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15812048&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -1562,31 +1661,11 @@
         {
           "cinema": "Event Cinemas Palmerston",
           "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "15:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790403&bookingSource=aiagent",
+          "date": "2026-12-10",
+          "time": "10:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15806845&bookingSource=aiagent",
           "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794812&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "18:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790417&bookingSource=aiagent",
-          "tags": [
-            "Original"
+            "V-Max"
           ]
         }
       ]
@@ -1607,7 +1686,7 @@
       "synopsis": "Andrew Garfield stars as the legendary leader of a ferocious rebellion against the tyranny of King Richard II. As war burns across England, he forms an army of the people to face the King's might in a fight for justice and survival.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/H6WCVhHqljo",
       "letterboxdRating": 2.82,
-      "letterboxdRatingsCount": 81053,
+      "letterboxdRatingsCount": 81418,
       "letterboxdUrl": "https://letterboxd.com/film/the-uprising-2026/",
       "tags": [
         "Original"
@@ -1616,26 +1695,6 @@
         "Event Cinemas Palmerston"
       ],
       "sessions": [
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "16:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790377&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "20:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790392&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
         {
           "cinema": "Event Cinemas Palmerston",
           "suburb": "Yarrawonga",
@@ -1655,6 +1714,83 @@
           "tags": [
             "Original"
           ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "15:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790444&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "20:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790449&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pickpockets",
+      "title": "Pickpockets",
+      "year": null,
+      "director": "Peter Webber",
+      "runtime": 100,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/4/7/3/8/2/447382-pickpockets-0-600-0-900-crop.jpg?v=e356e2ba0b",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Crime"
+      ],
+      "tagline": "Masters in stealing",
+      "synopsis": "An aspiring teen thieves learn what it takes to be successful pickpockets on the streets of Bogotá",
+      "trailerEmbed": null,
+      "letterboxdRating": 2.8,
+      "letterboxdRatingsCount": 1226,
+      "letterboxdUrl": "https://letterboxd.com/film/pickpockets/",
+      "tags": [
+        "MAGNT"
+      ],
+      "cinemas": [
+        "Darwin Film Society at MAGNT"
+      ],
+      "sessions": [
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-01-09",
+          "time": "14:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3723?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-01-17",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3728?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
+        },
+        {
+          "cinema": "Darwin Film Society at MAGNT",
+          "suburb": "The Gardens",
+          "date": "2027-01-30",
+          "time": "11:00",
+          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3734?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "tags": [
+            "MAGNT"
+          ]
         }
       ]
     },
@@ -1672,8 +1808,8 @@
       "tagline": "...and to all a good fight.",
       "synopsis": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/pu0eo60zPQQ",
-      "letterboxdRating": 2.81,
-      "letterboxdRatingsCount": 14713,
+      "letterboxdRating": 2.79,
+      "letterboxdRatingsCount": 18334,
       "letterboxdUrl": "https://letterboxd.com/film/violent-night-2/",
       "tags": [
         "Original",
@@ -1684,66 +1820,6 @@
         "Event Cinemas Palmerston"
       ],
       "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "13:10",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794785&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "15:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790380&bookingSource=aiagent",
-          "tags": [
-            "V-Max"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "15:50",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794776&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "18:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794791&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "18:45",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790390&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "21:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790396&bookingSource=aiagent",
-          "tags": [
-            "V-Max"
-          ]
-        },
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
@@ -1803,6 +1879,112 @@
           "tags": [
             "V-Max"
           ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "14:20",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794852&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "15:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790425&bookingSource=aiagent",
+          "tags": [
+            "V-Max"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "15:50",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794843&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "18:20",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794858&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "18:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790432&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "21:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790443&bookingSource=aiagent",
+          "tags": [
+            "V-Max"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zero-a-d-the-birth-of-christ",
+      "title": "ZERO A.D.: The Birth of Christ",
+      "year": 2026,
+      "director": "Alejandro Monteverde",
+      "runtime": 115,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/9/0/8/7/3/1290873-zero-ad-0-600-0-900-crop.jpg?v=9c270713a4",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "tagline": "The beginning was nearly the end.",
+      "synopsis": "An empire in decay. A ruler consumed by fear. A star rising over Bethlehem. When Christ is born, Herod's terror erupts into the slaughter of the innocents, and Mary must protect the child promised to save the world. As violence spreads and hope flickers, the true battle begins—not for a throne, but for the soul of mankind.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/mSBwJWdRYuI?si=6dYgc50AT54eGutf",
+      "letterboxdRating": 2.71,
+      "letterboxdRatingsCount": 625,
+      "letterboxdUrl": "https://letterboxd.com/film/zero-ad-the-birth-of-christ/",
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "BCC Cinemas Casuarina"
+      ],
+      "sessions": [
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "12:50",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794818&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "12:50",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794850&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
         }
       ]
     },
@@ -1820,8 +2002,8 @@
       "tagline": "Heaven sent. Hell to pay.",
       "synopsis": "In the action-thriller Ghost Soldier, Jim Caviezel stars as Henry \"Fitz\" Fitzgerald, a solitary man with a mysterious past, living a quiet life off the grid in his hometown. But when a powerful foreign corporation descends on his community determined to seize his and his neighbours' land for a massive payday, Fitz takes action—he's actually aformer Special Forces soldier and advanced weapons developer. Armed with weapons no one has ever seen, a lifetime of lethal military training, and an unwavering code of justice, Fitz becomes the one thing his enemies never anticipated: a one-man war they can't win.",
       "trailerEmbed": "https://www.youtube-nocookie.com/embed/UKaWzMf9Ybc?rel=0&wmode=transparent",
-      "letterboxdRating": 2.59,
-      "letterboxdRatingsCount": 6224,
+      "letterboxdRating": 2.58,
+      "letterboxdRatingsCount": 6277,
       "letterboxdUrl": "https://letterboxd.com/film/ghost-soldier/",
       "tags": [
         "Original"
@@ -1830,16 +2012,6 @@
         "Event Cinemas Palmerston"
       ],
       "sessions": [
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "20:50",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790386&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
         {
           "cinema": "Event Cinemas Palmerston",
           "suburb": "Yarrawonga",
@@ -1856,6 +2028,226 @@
           "date": "2026-12-08",
           "time": "20:50",
           "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790422&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "13:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790438&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "21:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790442&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "above-the-below",
+      "title": "Above the Below",
+      "year": 2026,
+      "director": "Idris Elba, Martin Owen",
+      "runtime": 86,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/3/8/2/4/1083824-above-the-below-0-600-0-900-crop.jpg?v=0c3208054c",
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "tagline": "Rise to survive.",
+      "synopsis": "A trio of astronauts survive a destructive re-entry to Earth and find that they are cut off from the world.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/T9hlzHwn_h0",
+      "letterboxdRating": 2.25,
+      "letterboxdRatingsCount": 1394,
+      "letterboxdUrl": "https://letterboxd.com/film/above-the-below/",
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "Event Cinemas Palmerston"
+      ],
+      "sessions": [
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-08",
+          "time": "16:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790419&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-08",
+          "time": "18:40",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790411&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "16:40",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790445&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "18:50",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790434&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-10",
+          "time": "10:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15806849&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hexed",
+      "title": "Disney's Hexed",
+      "year": 2026,
+      "director": "Jason Hand, Josie Trinidad",
+      "runtime": 109,
+      "poster": "https://cdn.eventcinemas.com.au/cdn/resources/movies/20461/images/largeposter.jpg",
+      "genres": [],
+      "tagline": null,
+      "synopsis": "An unconventional teenage girl discovers secret magical abilities which, once unleashed, hurtle her into a vast witch realm called Hexe. Teaming up with her mother, they uncover family mysteries that could change the world of witches forever.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/T3o9J8kC-MY",
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": null,
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "BCC Cinemas Casuarina",
+        "Event Cinemas Palmerston"
+      ],
+      "sessions": [
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "14:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794816&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-08",
+          "time": "15:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790403&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-08",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794812&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-08",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790417&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "12:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794848&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "16:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790426&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794844&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-09",
+          "time": "18:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790447&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-10",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15812050&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-10",
+          "time": "10:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15806847&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -1885,11 +2277,31 @@
       ],
       "sessions": [
         {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "10:00",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794838&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
           "cinema": "Event Cinemas Palmerston",
           "suburb": "Yarrawonga",
-          "date": "2026-12-07",
+          "date": "2026-12-09",
+          "time": "12:20",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790428&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "Event Cinemas Palmerston",
+          "suburb": "Yarrawonga",
+          "date": "2026-12-10",
           "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790375&bookingSource=aiagent",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15806848&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -1897,151 +2309,11 @@
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "10:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794769&bookingSource=aiagent",
+          "date": "2026-12-10",
+          "time": "10:35",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15812047&bookingSource=aiagent",
           "tags": [
             "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790401&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "10:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794804&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "above-the-below",
-      "title": "Above the Below",
-      "year": 2026,
-      "director": "Idris Elba, Martin Owen",
-      "runtime": 86,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/3/8/2/4/1083824-above-the-below-0-600-0-900-crop.jpg?v=0c3208054c",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Thriller"
-      ],
-      "tagline": "Rise to survive.",
-      "synopsis": "A trio of astronauts survive a destructive re-entry to Earth and find that they are cut off from the world.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/T9hlzHwn_h0",
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": "https://letterboxd.com/film/above-the-below/",
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "Event Cinemas Palmerston"
-      ],
-      "sessions": [
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "16:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790376&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-07",
-          "time": "18:40",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790388&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "16:30",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790419&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "Event Cinemas Palmerston",
-          "suburb": "Yarrawonga",
-          "date": "2026-12-08",
-          "time": "18:40",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15790411&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pickpockets",
-      "title": "Pickpockets",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795491569637_Pickpockets.png",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "MAGNT"
-      ],
-      "cinemas": [
-        "Darwin Film Society at MAGNT"
-      ],
-      "sessions": [
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-01-09",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3723?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-01-17",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3728?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-01-30",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3734?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
           ]
         }
       ]
@@ -2050,16 +2322,16 @@
       "id": "holy-cannoli",
       "title": "Holy Cannoli",
       "year": null,
-      "director": null,
-      "runtime": null,
+      "director": "Andrew Theodore Balasia, Roman Koval",
+      "runtime": 10,
       "poster": "https://cdn.vwassets.com/flixinthewet.com/1795491441436_HolyCannoli.png",
       "genres": [],
       "tagline": null,
-      "synopsis": null,
+      "synopsis": "After a day of shoveling hay, a spiritual dilettante tries to project his beliefs onto an uninterested co-worker.",
       "trailerEmbed": null,
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
+      "letterboxdUrl": "https://letterboxd.com/film/holy-cannoli/",
       "tags": [
         "MAGNT"
       ],
@@ -2100,62 +2372,9 @@
       ]
     },
     {
-      "id": "fjord",
-      "title": "Fjord",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795491400581_Fjord.png",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "MAGNT"
-      ],
-      "cinemas": [
-        "Darwin Film Society at MAGNT"
-      ],
-      "sessions": [
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-06",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3738?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-14",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3745?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-27",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3746?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        }
-      ]
-    },
-    {
       "id": "agata-the-writer",
       "title": "Agata The Writer",
-      "year": 2026,
+      "year": null,
       "director": "Kuba Dorabialski",
       "runtime": 95,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/0/2/3/9/6/1602396-agata-the-writer-0-600-0-900-crop.jpg?v=d9b96c255e",
@@ -2206,166 +2425,19 @@
       ]
     },
     {
-      "id": "tony",
-      "title": "Tony",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795749493509_Tony.png",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "MAGNT"
-      ],
-      "cinemas": [
-        "Darwin Film Society at MAGNT"
-      ],
-      "sessions": [
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-07",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3741?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-14",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3744?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-28",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3749?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "festive-fun-with-peppa",
-      "title": "Festive Fun With Peppa",
-      "year": 2026,
-      "director": null,
-      "runtime": 60,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/4/0/8/8/7/1640887-festive-fun-with-peppa-0-600-0-900-crop.jpg?v=796f5ded80",
-      "genres": [
-        "Family",
-        "Animation"
-      ],
-      "tagline": null,
-      "synopsis": "Join Peppa Pig and her family at the cinema for a festive big-screen experience as they celebrate Evie’s first Christmas!",
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": "https://letterboxd.com/film/festive-fun-with-peppa/",
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "BCC Cinemas Casuarina"
-      ],
-      "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794770&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "10:00",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794805&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zero-a-d-the-birth-of-christ",
-      "title": "ZERO A.D.: The Birth of Christ",
-      "year": 2026,
-      "director": "Alejandro Monteverde",
-      "runtime": 115,
-      "poster": "https://cdn.eventcinemas.com.au/cdn/resources/movies/21708/images/largeposter.jpg",
-      "genres": [],
-      "tagline": null,
-      "synopsis": "An empire in decay. A ruler consumed by fear. A star rising over Bethlehem. When Christ is born, Herod's terror erupts into the slaughter of the innocents, and Mary must protect the child promised to save the world. As violence spreads and hope flickers, the true battle begins—not for a throne, but for the soul of mankind.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/https://youtu.be/mSBwJWdRYuI?si=6dYgc50AT54eGutf",
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "BCC Cinemas Casuarina"
-      ],
-      "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "12:50",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794783&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-08",
-          "time": "12:50",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794818&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
       "id": "mayan-chapter-1-beyond-the-shadows",
       "title": "Mayan Chapter 1 - Beyond the Shadows",
-      "year": 2026,
+      "year": null,
       "director": "Jithin K. Jose",
-      "runtime": 138,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/1/8/4/2/9/1518429-mayan-chapter-1-0-600-0-900-crop.jpg?v=f54291cfd6",
-      "genres": [
-        "Mystery",
-        "Thriller",
-        "Horror",
-        "Fantasy"
-      ],
-      "tagline": "Beyond the Shadows",
+      "runtime": null,
+      "poster": "https://cdn.eventcinemas.com.au/cdn/resources/movies/21751/images/largeposter.jpg",
+      "genres": [],
+      "tagline": null,
       "synopsis": "Haunted by the locollidesis daughter, a dedicated police officer investigates chilling mysteries in a mist-covered rural landscape, uncovering a world where folklore horror and explosive action collide in a gripping supernatural thriller.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/Y488C2KfdmQ?rel=0&wmode=transparent",
+      "trailerEmbed": null,
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
-      "letterboxdUrl": "https://letterboxd.com/film/mayan-chapter-1/",
+      "letterboxdUrl": null,
       "tags": [
         "Original"
       ],
@@ -2373,22 +2445,22 @@
         "BCC Cinemas Casuarina"
       ],
       "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "17:20",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794793&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        },
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
           "date": "2026-12-08",
           "time": "17:20",
           "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794828&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        },
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "17:20",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794860&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -2421,9 +2493,9 @@
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "20:25",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794789&bookingSource=aiagent",
+          "date": "2026-12-08",
+          "time": "20:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794824&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -2431,9 +2503,9 @@
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "time": "20:25",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794824&bookingSource=aiagent",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794856&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -2468,9 +2540,9 @@
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "time": "20:40",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794786&bookingSource=aiagent",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794821&bookingSource=aiagent",
           "tags": [
             "Original"
           ]
@@ -2478,140 +2550,11 @@
         {
           "cinema": "BCC Cinemas Casuarina",
           "suburb": "Casuarina",
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "time": "20:40",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794821&bookingSource=aiagent",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794853&bookingSource=aiagent",
           "tags": [
             "Original"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "the-great-arch",
-      "title": "The Great Arch",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795491478583_TheGreatArch.png",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "MAGNT"
-      ],
-      "cinemas": [
-        "Darwin Film Society at MAGNT"
-      ],
-      "sessions": [
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-01-10",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3724?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-01-23",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3731?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "the-weight",
-      "title": "The Weight",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795491288777_TheWeight.png",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "MAGNT"
-      ],
-      "cinemas": [
-        "Darwin Film Society at MAGNT"
-      ],
-      "sessions": [
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-07",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3740?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-02-13",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3743?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sundays",
-      "title": "Sundays",
-      "year": null,
-      "director": null,
-      "runtime": null,
-      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795491252041_Sundays.png",
-      "genres": [],
-      "tagline": null,
-      "synopsis": null,
-      "trailerEmbed": null,
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
-      "tags": [
-        "MAGNT"
-      ],
-      "cinemas": [
-        "Darwin Film Society at MAGNT"
-      ],
-      "sessions": [
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-03-07",
-          "time": "11:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3752?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
-          ]
-        },
-        {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2027-03-13",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3755?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
-          "tags": [
-            "MAGNT"
           ]
         }
       ]
@@ -2691,46 +2634,9 @@
       ]
     },
     {
-      "id": "train",
-      "title": "Train",
-      "year": 2026,
-      "director": "Mysskin",
-      "runtime": 146,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/9/7/4/8/5/1097485-train-3-0-600-0-900-crop.jpg?v=1101476bf7",
-      "genres": [
-        "Thriller",
-        "Mystery",
-        "Action"
-      ],
-      "tagline": null,
-      "synopsis": "Follows a man who fights against armed personnel on a moving train in an attempt to rescue hostages.",
-      "trailerEmbed": "https://www.youtube-nocookie.com/embed/7ztrak8Q4sc",
-      "letterboxdRating": null,
-      "letterboxdRatingsCount": 0,
-      "letterboxdUrl": "https://letterboxd.com/film/train-2026/",
-      "tags": [
-        "Original"
-      ],
-      "cinemas": [
-        "BCC Cinemas Casuarina"
-      ],
-      "sessions": [
-        {
-          "cinema": "BCC Cinemas Casuarina",
-          "suburb": "Casuarina",
-          "date": "2026-12-07",
-          "time": "20:15",
-          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794788&bookingSource=aiagent",
-          "tags": [
-            "Original"
-          ]
-        }
-      ]
-    },
-    {
       "id": "vrushakarma",
       "title": "Vrushakarma",
-      "year": 2026,
+      "year": null,
       "director": "Karthik Varma Dandu",
       "runtime": 175,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/7/9/7/7/2/1279772-vrushakarma-0-600-0-900-crop.jpg?v=be3bd9672c",
@@ -2765,34 +2671,107 @@
       ]
     },
     {
-      "id": "primavera",
-      "title": "Primavera",
+      "id": "andre-rieu-s-2026-christmas-concert-let-it-snow",
+      "title": "André Rieu's 2026 Christmas Concert - Let It Snow",
       "year": null,
       "director": null,
-      "runtime": null,
-      "poster": "https://cdn.vwassets.com/flixinthewet.com/1795492722052_PRIMAVERA.png",
+      "runtime": 165,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/7/5/9/9/5/1575995-andre-rieus-2026-christmas-concert-let-it-0-600-0-900-crop.jpg?v=17b75db78e",
       "genres": [],
       "tagline": null,
-      "synopsis": null,
+      "synopsis": "This holiday season, celebrate the most wonderful time of the year on the big screen with André Rieu's 2026 Christmas Concert – Let It Snow.",
       "trailerEmbed": null,
       "letterboxdRating": null,
       "letterboxdRatingsCount": 0,
-      "letterboxdUrl": null,
+      "letterboxdUrl": "https://letterboxd.com/film/andre-rieus-2026-christmas-concert-let-it/",
       "tags": [
-        "MAGNT"
+        "Original"
       ],
       "cinemas": [
-        "Darwin Film Society at MAGNT"
+        "BCC Cinemas Casuarina"
       ],
       "sessions": [
         {
-          "cinema": "Darwin Film Society at MAGNT",
-          "suburb": "The Gardens",
-          "date": "2026-12-20",
-          "time": "14:00",
-          "bookingUrl": "https://ticketing.oz.veezi.com/purchase/3719?siteToken=apk8pc95yqj95hjbgpbwt8hc7m",
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "10:30",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15749693&bookingSource=aiagent",
           "tags": [
-            "MAGNT"
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "title": "Train",
+      "year": 2026,
+      "director": "Mysskin",
+      "runtime": 146,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/9/7/4/8/5/1097485-train-3-0-600-0-900-crop.jpg?v=1101476bf7",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Action"
+      ],
+      "tagline": null,
+      "synopsis": "Follows a man who fights against armed personnel on a moving train in an attempt to rescue hostages.",
+      "trailerEmbed": "https://www.youtube-nocookie.com/embed/7ztrak8Q4sc",
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": "https://letterboxd.com/film/train-2026/",
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "BCC Cinemas Casuarina"
+      ],
+      "sessions": [
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-09",
+          "time": "20:15",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15794855&bookingSource=aiagent",
+          "tags": [
+            "Original"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "festive-fun-with-peppa",
+      "title": "Festive Fun With Peppa",
+      "year": null,
+      "director": null,
+      "runtime": 60,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/4/0/8/8/7/1640887-festive-fun-with-peppa-0-600-0-900-crop.jpg?v=796f5ded80",
+      "genres": [
+        "Family",
+        "Animation"
+      ],
+      "tagline": null,
+      "synopsis": "Join Peppa Pig and her family at the cinema for a festive big-screen experience as they celebrate Evie’s first Christmas!",
+      "trailerEmbed": null,
+      "letterboxdRating": null,
+      "letterboxdRatingsCount": 0,
+      "letterboxdUrl": "https://letterboxd.com/film/festive-fun-with-peppa/",
+      "tags": [
+        "Original"
+      ],
+      "cinemas": [
+        "BCC Cinemas Casuarina"
+      ],
+      "sessions": [
+        {
+          "cinema": "BCC Cinemas Casuarina",
+          "suburb": "Casuarina",
+          "date": "2026-12-10",
+          "time": "10:10",
+          "bookingUrl": "https://www.eventcinemas.com.au/orders/tickets?sessionId=15812041&bookingSource=aiagent",
+          "tags": [
+            "Original"
           ]
         }
       ]
@@ -2800,7 +2779,7 @@
     {
       "id": "kumarangk-sacred-women-s-business",
       "title": "KUMARANGK: Sacred Women's Business",
-      "year": 2026,
+      "year": null,
       "director": "Tracey Rigney",
       "runtime": 91,
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/1/1/8/0/1/1611801-kumarangk-sacred-womens-business-0-600-0-900-crop.jpg?v=0d5dfb051e",
