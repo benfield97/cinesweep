@@ -171,41 +171,20 @@
       border-bottom-color: var(--cobalt);
     }
 
-    /* Architectural Date Jump Strip + pinned active filter flag */
-    .strip {
+    /* Architectural Date Jump Strip */
+    .date-strip {
       position: sticky;
       top: 0;
       z-index: 20;
       display: flex;
+      overflow-x: auto;
       background: var(--bg);
+      padding-left: 15px;
       border-top: 1px solid var(--rule-soft);
       border-bottom: 3px solid var(--rule);
-    }
-    .date-strip {
-      flex: 1;
-      min-width: 0;
-      display: flex;
-      overflow-x: auto;
-      padding-left: 15px;
       scrollbar-width: none;
     }
     .date-strip::-webkit-scrollbar { display: none; }
-
-    .filter-flag, .filter-clear {
-      flex: 0 0 auto;
-      border: 0;
-      border-left: 1px solid var(--rule);
-      padding: 7px 13px;
-      font-family: var(--font-display);
-      font-size: 12px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-      cursor: pointer;
-    }
-    .filter-flag { background: var(--cobalt); color: #fff; max-width: 320px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .filter-clear { background: var(--bg); color: var(--ink); }
-    .filter-flag[hidden], .filter-clear[hidden] { display: none; }
 
     .date-btn {
       flex: 0 0 auto;
@@ -399,6 +378,18 @@
       color: var(--ink-2);
     }
     .day-count.filtered { color: var(--cobalt); font-weight: 600; }
+    .day-clear {
+      display: block;
+      margin-top: 4px;
+      padding: 2px 0;
+      border: 0;
+      background: none;
+      font: inherit;
+      font-size: 11px;
+      color: var(--cobalt);
+      text-decoration: underline;
+      cursor: pointer;
+    }
 
     .poster-grid {
       padding: 28px 28px 40px;
@@ -804,7 +795,7 @@
     }
 
     @media (max-width: 720px) {
-      .strip { position: static; }
+      .date-strip { position: static; }
       .city-strip, .date-strip { padding-left: 3px; }
       .masthead-top { padding: 18px 16px 14px; }
       .brand h1 { font-size: 19px; }
@@ -839,7 +830,8 @@
       }
       .day-num { font-size: 20px; line-height: 1; }
       .day-label { font-size: 11px; margin-top: 0; }
-      .day-count { font-size: 11px; margin-top: 0; }
+      .day-count { font-size: 11px; margin-top: 0; white-space: nowrap; }
+      .day-clear { display: inline; margin: 0 0 0 8px; padding: 6px 0; }
       .poster-grid {
         padding: 18px 16px 36px;
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -919,11 +911,7 @@
     </div>
   </header>
 
-  <div class="strip" id="strip">
-    <div class="date-strip" id="dateStrip" role="group" aria-label="Filter by date"></div>
-    <button class="filter-flag" id="filterFlag" title="Jump to filters" hidden></button>
-    <button class="filter-clear" id="filterClear" hidden>Clear</button>
-  </div>
+  <div class="date-strip" id="dateStrip" role="group" aria-label="Filter by date"></div>
 
   <main id="wall"></main>
 
@@ -1269,12 +1257,9 @@
         cBtn.classList.add("has-filter");
       }
 
-      // Pinned filter flag on the right end of the day strip
       const flags = activeFilters();
       const hasFlags = flags.length > 0;
-      $("filterFlag").hidden = !hasFlags;
-      $("filterClear").hidden = !hasFlags;
-      if (hasFlags) $("filterFlag").textContent = flags.join(" · ");
+      const filterTitle = flags.join(" · ");
 
       if (!items.length) {
         const msg = state.nearMe && state.userCoords
@@ -1348,7 +1333,7 @@
                     <div class="day-num">${p.num}</div>
                     <div class="day-label">${p.label}</div>
                   </div>
-                  <div class="day-count${narrowed ? " filtered" : ""}">${countText}</div>
+                  <div class="day-count${narrowed ? " filtered" : ""}"${narrowed ? ` title="${esc(filterTitle)}"` : ""}>${countText}${narrowed ? '<button class="day-clear" type="button">Clear</button>' : ""}</div>
                 </div>
               </div>
               <div class="poster-grid">
@@ -1490,7 +1475,7 @@
       $("sheet").scrollTop = 0;
       lockBodyScroll();
       document.querySelector(".masthead").inert = true;
-      $("strip").inert = true;
+      $("dateStrip").inert = true;
       $("wall").inert = true;
       $("sheet").inert = false;
       $("sheet").classList.add("open");
@@ -1507,7 +1492,7 @@
       if (state.data) document.title = `cinesweep | ${cityMeta().name} cinema screenings`;
       $("sheet").inert = true;
       document.querySelector(".masthead").inert = false;
-      $("strip").inert = false;
+      $("dateStrip").inert = false;
       $("wall").inert = false;
       sheetOpener?.focus({ preventScroll: true });
       $("sheet").classList.remove("open");
@@ -1571,16 +1556,10 @@
       syncControls();
       render();
       // If the strip is pinned, jump back to the top of the films for the new day.
-      const stripHeight = $("strip").offsetHeight;
+      const stripHeight = $("dateStrip").offsetHeight;
       const wallTop = $("wall").getBoundingClientRect().top;
       if (wallTop < stripHeight) window.scrollBy(0, wallTop - stripHeight);
     });
-
-    $("filterFlag").addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-
-    $("filterClear").addEventListener("click", resetFilters);
 
     function nearestCitySlug(lat, lon) {
       let best = state.city || "melbourne";
@@ -1678,6 +1657,10 @@
     });
 
     $("wall").addEventListener("click", (e) => {
+      if (e.target.closest(".day-clear")) {
+        resetFilters();
+        return;
+      }
       const card = e.target.closest("[data-film-id]");
       if (!card) return;
       openSheet(card.dataset.filmId);
@@ -1851,10 +1834,10 @@
       const button = e.target.closest("button[data-city]");
       if (button) loadCity(button.dataset.city, true);
     });
-    const strip = $("strip");
+    const dateStrip = $("dateStrip");
     new ResizeObserver(() => {
-      document.documentElement.style.setProperty("--date-strip-height", `${strip.offsetHeight}px`);
-    }).observe(strip);
+      document.documentElement.style.setProperty("--date-strip-height", `${dateStrip.offsetHeight}px`);
+    }).observe(dateStrip);
     initialCity().then((slug) => {
       if (!cityRequest) loadCity(slug, false);
     });
