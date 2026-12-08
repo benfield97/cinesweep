@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { pickMovie, searchQueries } from "../lib/film-lookup.mjs";
+import { pickMovie } from "../lib/film-lookup.mjs";
 
 const movie = (id, title, year, popularity) => ({ id, title, original_title: title, release_date: `${year}-06-01`, popularity });
 
@@ -25,7 +25,7 @@ test("a bare title can match the title plus a subtitle, but never an unrelated f
   assert.equal(pickMovie("Klaus", null, [movie(1, "Santa Klaus Returns", 2010, 50)]), null);
 });
 
-test("festival prefixes are searched without the prefix too", () => {
-  assert.deepEqual(searchQueries("Jodofest: El Topo"), ["Jodofest: El Topo", "El Topo"]);
-  assert.deepEqual(searchQueries("Klaus"), ["Klaus"]);
+test("a spelling difference still matches when the year agrees exactly", () => {
+  assert.equal(pickMovie("Three Colours: Blue", 1993, [movie(1, "Three Colors: Blue", 1993, 20)]).id, 1);
+  assert.equal(pickMovie("Three Colours: Blue", null, [movie(1, "Three Colors: Blue", 1993, 20)]), null);
 });

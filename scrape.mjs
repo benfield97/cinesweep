@@ -260,7 +260,7 @@ function finalizeCityPayload(cityId, rawFilms, sourceStats, startedAt) {
   const cinemaMeta = new Map();
   let dedupedSessionCount = 0;
 
-  const outputFilms = mergeCityFilms(rawFilms).map((f) => {
+  const outputFilms = mergeCityFilms(rawFilms.filter((f) => !f.hidden)).map((f) => {
     f.sessions.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
     dedupedSessionCount += f.sessions.length;
     for (const s of f.sessions) {
