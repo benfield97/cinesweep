@@ -100,39 +100,36 @@
     }
 
     button, input { border-radius: 0; }
+    :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
     .city-strip {
       display: flex;
       max-width: 100%;
       overflow-x: auto;
+      padding-left: 15px;
       border-bottom: 1px solid var(--rule);
     }
-    .city-strip .date-btn.active, .cinema-toggle[aria-pressed="true"] {
-      background: var(--cobalt);
-      color: white;
+    .city-strip .date-btn.active {
+      background: var(--ink);
+      color: #fff;
     }
-    .venue-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .venue-controls { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
 
-    /* Filter rail: clean vertical stack with breathing room */
+    /* Filter rail: calm single row of text controls, cobalt only when narrowed */
     .rail {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      padding: 18px 28px 20px;
-    }
-
-    .rail-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      justify-content: space-between;
-      gap: 12px 20px;
+      gap: 10px 26px;
+      padding: 12px 28px;
     }
 
-    .sort-group {
+    .filter-group, .sort-group {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 6px;
     }
+
+    .sort-group { margin-left: auto; }
 
     .sort-label {
       font-family: var(--font-mono);
@@ -144,64 +141,71 @@
 
     .seg {
       display: inline-flex;
-      border: 1px solid var(--rule);
+      gap: 2px;
     }
 
-    .seg button {
+    .seg button, .cinema-toggle {
       border: 0;
-      border-right: 1px solid var(--rule);
-      background: var(--bg);
+      border-bottom: 2px solid transparent;
+      background: transparent;
       color: var(--ink);
-      padding: 6px 11px;
+      padding: 6px 8px;
       font-family: var(--font-display);
       font-size: 12px;
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.03em;
       cursor: pointer;
-      transition: background-color 140ms var(--ease-enter), color 140ms var(--ease-enter), transform 120ms var(--ease-press);
+      transition: background-color 140ms var(--ease-enter), color 140ms var(--ease-enter), border-color 140ms var(--ease-enter), transform 120ms var(--ease-press);
     }
 
-    .seg button:last-child { border-right: 0; }
-    .seg button:active { transform: scale(0.96); transition-duration: 0ms; }
-    .seg button.active {
+    .seg button:active, .cinema-toggle:active { transform: scale(0.96); transition-duration: 0ms; }
+    .seg button.active[data-default], #sortSeg button.active, #chainsToggle[aria-pressed="true"] {
+      background: none;
+      color: var(--ink);
+      border-bottom-color: var(--ink);
+    }
+    .seg button.active:not([data-default]), .cinema-toggle.has-filter {
       background: var(--cobalt);
       color: #fff;
+      border-bottom-color: var(--cobalt);
     }
 
-    .cinema-toggle {
-      border: 1px solid var(--rule);
-      background: var(--bg);
-      color: var(--ink);
-      padding: 6px 11px;
-      font-family: var(--font-display);
-      font-size: 12px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-      cursor: pointer;
-      transition: background-color 140ms var(--ease-enter), color 140ms var(--ease-enter), transform 120ms var(--ease-press);
-    }
-
-    .cinema-toggle:active { transform: scale(0.96); transition-duration: 0ms; }
-    .cinema-toggle.has-filter {
-      background: var(--ink);
-      color: #fff;
-    }
-
-    /* Architectural Date Jump Strip */
-    .date-strip {
+    /* Architectural Date Jump Strip + pinned active filter flag */
+    .strip {
       position: sticky;
       top: 0;
       z-index: 20;
       display: flex;
-      overflow-x: auto;
       background: var(--bg);
       border-top: 1px solid var(--rule-soft);
       border-bottom: 3px solid var(--rule);
+    }
+    .date-strip {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      overflow-x: auto;
+      padding-left: 15px;
       scrollbar-width: none;
     }
     .date-strip::-webkit-scrollbar { display: none; }
+
+    .filter-flag, .filter-clear {
+      flex: 0 0 auto;
+      border: 0;
+      border-left: 1px solid var(--rule);
+      padding: 7px 13px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+    }
+    .filter-flag { background: var(--cobalt); color: #fff; max-width: 320px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .filter-clear { background: var(--bg); color: var(--ink); }
+    .filter-flag[hidden], .filter-clear[hidden] { display: none; }
 
     .date-btn {
       flex: 0 0 auto;
@@ -236,18 +240,24 @@
 
     .date-btn:active { transform: scale(0.96); transition-duration: 0ms; }
     .date-btn.active {
-      background: var(--ink);
+      background: var(--cobalt);
       color: #fff;
     }
-    .date-btn.active .d-wk { color: #9eb2ff; }
+    .date-btn.active .d-wk { color: #c7d4ff; }
+    .date-btn[data-date="all"].active {
+      background: none;
+      color: var(--ink);
+      box-shadow: inset 0 -2px 0 var(--ink);
+    }
 
     .search-box {
       display: flex;
       align-items: center;
       border-bottom: 1px solid var(--rule);
       width: 100%;
-      max-width: 420px;
+      max-width: 340px;
     }
+    .search-box:focus-within { border-bottom: 2px solid var(--cobalt); }
 
     .search-box input {
       width: 100%;
@@ -267,26 +277,26 @@
       display: grid;
       grid-template-rows: 0fr;
       opacity: 0;
-      border-top: 0 solid var(--rule);
-      background: var(--paper);
+      border-top: 0 solid var(--rule-soft);
+      background: var(--bg);
       transition: grid-template-rows 160ms var(--ease-enter), opacity 140ms var(--ease-enter);
     }
 
     .cinema-drawer.open {
       grid-template-rows: 1fr;
       opacity: 1;
-      border-top: 1px solid var(--rule);
+      border-top: 1px solid var(--rule-soft);
       transition: grid-template-rows 240ms var(--ease-enter), opacity 200ms var(--ease-enter);
     }
 
     .cinema-drawer-inner {
       overflow: hidden;
-      padding: 0 24px;
+      padding: 0 28px;
       transition: padding 220ms var(--ease-enter);
     }
 
     .cinema-drawer.open .cinema-drawer-inner {
-      padding: 14px 24px 16px;
+      padding: 14px 28px 16px;
     }
 
     .cinema-drawer-head {
@@ -316,10 +326,10 @@
     }
 
     .cin-btn {
-      border: 1px solid var(--rule);
+      border: 1px solid transparent;
       background: var(--bg);
       color: var(--ink);
-      padding: 5px 9px;
+      padding: 5px 9px 5px 0;
       font-family: var(--font-body);
       font-size: 12px;
       font-weight: 500;
@@ -339,6 +349,7 @@
       background: var(--cobalt);
       border-color: var(--cobalt);
       color: #fff;
+      padding-left: 9px;
     }
 
     .cin-btn.selected span { color: #c7d4ff; }
@@ -353,7 +364,7 @@
     }
 
     .day-col {
-      padding: 28px 22px;
+      padding: 28px;
       border-right: 1px solid var(--rule);
     }
 
@@ -387,6 +398,7 @@
       font-size: 11px;
       color: var(--ink-2);
     }
+    .day-count.filtered { color: var(--cobalt); font-weight: 600; }
 
     .poster-grid {
       padding: 28px 28px 40px;
@@ -792,13 +804,12 @@
     }
 
     @media (max-width: 720px) {
-      .date-strip { position: static; }
+      .strip { position: static; }
+      .city-strip, .date-strip { padding-left: 3px; }
       .masthead-top { padding: 18px 16px 14px; }
       .brand h1 { font-size: 19px; }
-      .rail { padding: 16px 16px 18px; gap: 16px; }
-      .rail-row { gap: 12px; }
-      #eraSeg { width: 100%; display: grid; grid-template-columns: repeat(4, 1fr); }
-      #eraSeg button { padding: 8px 4px; font-size: 11px; text-align: center; }
+      .rail { padding: 12px 16px; gap: 8px 16px; }
+      .sort-group { margin-left: 0; }
       .search-box { max-width: none; }
       /* On mobile: full-width posters + thin sticky top day bar that swaps organically on scroll */
       .day-row {
@@ -855,43 +866,45 @@
         <h1>cinesweep</h1>
         <span class="brand-meta" id="citySubtitle" role="status">Australian screenings</span>
       </div>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="Search title, director, genre..." />
+      </div>
     </div>
 
     <div class="city-strip" id="cityStrip" role="group" aria-label="Choose city"></div>
 
     <div class="rail">
-      <div class="rail-row">
+      <div class="filter-group">
+        <span class="sort-label">Era</span>
         <div class="seg" id="eraSeg" role="group" aria-label="Era">
-          <button data-era="all" class="active">All</button>
+          <button data-era="all" data-default class="active">All</button>
           <button data-era="classic">Older &lt; 2020</button>
           <button data-era="pre2000">Pre-2000</button>
           <button data-era="new">New 2025+</button>
         </div>
+      </div>
 
-        <div class="search-box">
-          <input id="searchInput" type="search" placeholder="Search title, director, genre..." />
+      <div class="filter-group">
+        <span class="sort-label" id="nearLabel">Near me</span>
+        <div class="seg" id="radiusSeg" role="group" aria-label="Distance radius">
+          <button data-km="0" data-default class="active">Off</button>
+          <button data-km="2">2</button>
+          <button data-km="5">5</button>
+          <button data-km="10">10</button>
+          <button data-km="25">25 km</button>
         </div>
       </div>
 
-      <div class="rail-row">
-        <div class="sort-group">
-          <span class="sort-label">Sort by</span>
-          <div class="seg" id="sortSeg" role="group" aria-label="Sort by">
-            <button data-sort="rating" class="active">Rating</button>
-            <button data-sort="time">Time</button>
-          </div>
-        </div>
+      <div class="venue-controls">
+        <button class="cinema-toggle" id="cinemaToggle" aria-controls="cinemaDrawer" aria-expanded="false">Cinemas</button>
+        <button class="cinema-toggle" id="chainsToggle" aria-pressed="false" hidden>+ chains</button>
+      </div>
 
-        <div class="venue-controls">
-          <button class="cinema-toggle" id="nearToggle" aria-pressed="false">Near me</button>
-          <div class="seg" id="radiusSeg" role="group" aria-label="Distance radius" hidden>
-            <button data-km="2">2 km</button>
-            <button data-km="5" class="active">5 km</button>
-            <button data-km="10">10 km</button>
-            <button data-km="25">25 km</button>
-          </div>
-          <button class="cinema-toggle" id="cinemaToggle" aria-controls="cinemaDrawer" aria-expanded="false">Cinemas</button>
-          <button class="cinema-toggle" id="chainsToggle" aria-pressed="false" hidden>Include chains</button>
+      <div class="sort-group">
+        <span class="sort-label">Sort</span>
+        <div class="seg" id="sortSeg" role="group" aria-label="Sort by">
+          <button data-sort="rating" data-default class="active">Rating</button>
+          <button data-sort="time">Time</button>
         </div>
       </div>
     </div>
@@ -907,7 +920,11 @@
     </div>
   </header>
 
-  <div class="date-strip" id="dateStrip" role="group" aria-label="Filter by date"></div>
+  <div class="strip" id="strip">
+    <div class="date-strip" id="dateStrip" role="group" aria-label="Filter by date"></div>
+    <button class="filter-flag" id="filterFlag" title="Jump to filters" hidden></button>
+    <button class="filter-clear" id="filterClear" hidden>Clear</button>
+  </div>
 
   <main id="wall"></main>
 
@@ -1213,6 +1230,31 @@
       `;
     }
 
+    function activeFilters() {
+      const labels = [];
+      if (state.nearMe && state.userCoords) labels.push(`${state.radiusKm} km`);
+      if (state.era === "classic") labels.push("Older < 2020");
+      else if (state.era === "pre2000") labels.push("Pre-2000");
+      else if (state.era === "new") labels.push("New 2025+");
+      if (state.cinemas.size === 1) labels.push([...state.cinemas][0]);
+      else if (state.cinemas.size > 1) labels.push(`${state.cinemas.size} cinemas`);
+      if (state.search.trim()) labels.push(`"${state.search.trim()}"`);
+      return labels;
+    }
+
+    function resetFilters() {
+      state.era = "all";
+      state.date = "all";
+      state.sort = "rating";
+      state.cinemas.clear();
+      state.nearMe = false;
+      clearTimeout(searchTimer);
+      trackFilter("reset", "all");
+      state.search = "";
+      $("searchInput").value = "";
+      refreshListings();
+    }
+
     function render() {
       if (!state.data) return;
       const items = filterFilms();
@@ -1220,34 +1262,31 @@
 
       // Update cinema toggle button label
       const cBtn = $("cinemaToggle");
+      const availCount = visibleCinemas().length;
       if (state.cinemas.size === 0) {
-        cBtn.textContent = `Cinemas (All ${visibleCinemas().length})`;
+        cBtn.textContent = state.nearMe && state.userCoords ? `Cinemas (${availCount})` : "Cinemas";
         cBtn.classList.remove("has-filter");
       } else if (state.cinemas.size === 1) {
         cBtn.textContent = [...state.cinemas][0];
         cBtn.classList.add("has-filter");
       } else {
-        cBtn.textContent = `Cinemas (${state.cinemas.size})`;
+        cBtn.textContent = `${state.cinemas.size} of ${availCount} cinemas`;
         cBtn.classList.add("has-filter");
       }
+
+      // Pinned filter flag on the right end of the day strip
+      const flags = activeFilters();
+      const hasFlags = flags.length > 0;
+      $("filterFlag").hidden = !hasFlags;
+      $("filterClear").hidden = !hasFlags;
+      if (hasFlags) $("filterFlag").textContent = flags.join(" · ");
 
       if (!items.length) {
         const msg = state.nearMe && state.userCoords
           ? `No screenings within ${state.radiusKm} km of your location.`
           : "No screenings match those filters.";
         wall.innerHTML = `<div class="empty-state">${msg}<br><button id="resetBtn">Reset filters</button></div>`;
-        $("resetBtn").addEventListener("click", () => {
-          state.era = "all";
-          state.date = "all";
-          state.sort = "rating";
-          state.cinemas.clear();
-          state.nearMe = false;
-          clearTimeout(searchTimer);
-          trackFilter("reset", "all");
-          state.search = "";
-          $("searchInput").value = "";
-          refreshListings();
-        });
+        $("resetBtn").addEventListener("click", resetFilters);
         return;
       }
 
@@ -1280,12 +1319,32 @@
         }
       }
 
+      // Unfiltered film count per day (same chains setting) so narrowed days read "5 of 41 films"
+      const baseCounts = new Map();
+      if (hasFlags) {
+        const cutoff = cityCutoff(cityMeta().timeZone);
+        for (const f of state.data.films) {
+          const seenDays = new Set();
+          for (const s of f.sessions) {
+            if ((state.includeChains || !state.chainNames.has(s.cinema)) && isUpcomingSession(s, cutoff)) {
+              seenDays.add(s.date);
+            }
+          }
+          for (const d of seenDays) baseCounts.set(d, (baseCounts.get(d) || 0) + 1);
+        }
+      }
+
       const today = cityToday(cityMeta().timeZone);
       const sortedDates = [...byDate.keys()].sort();
       wall.innerHTML = sortedDates
         .map((d) => {
           const list = sortList(byDate.get(d), d);
           const p = dayParts(d, today);
+          const base = baseCounts.get(d);
+          const narrowed = hasFlags && base && base > list.length;
+          const countText = narrowed
+            ? `${list.length} of ${base} films`
+            : `${list.length} film${list.length === 1 ? "" : "s"}`;
           return `
             <section class="day-row">
               <div class="day-col">
@@ -1294,7 +1353,7 @@
                     <div class="day-num">${p.num}</div>
                     <div class="day-label">${p.label}</div>
                   </div>
-                  <div class="day-count">${list.length} film${list.length === 1 ? "" : "s"}</div>
+                  <div class="day-count${narrowed ? " filtered" : ""}">${countText}</div>
                 </div>
               </div>
               <div class="poster-grid">
@@ -1436,7 +1495,7 @@
       $("sheet").scrollTop = 0;
       lockBodyScroll();
       document.querySelector(".masthead").inert = true;
-      $("dateStrip").inert = true;
+      $("strip").inert = true;
       $("wall").inert = true;
       $("sheet").inert = false;
       $("sheet").classList.add("open");
@@ -1453,7 +1512,7 @@
       if (state.data) document.title = `cinesweep | ${cityMeta().name} cinema screenings`;
       $("sheet").inert = true;
       document.querySelector(".masthead").inert = false;
-      $("dateStrip").inert = false;
+      $("strip").inert = false;
       $("wall").inert = false;
       sheetOpener?.focus({ preventScroll: true });
       $("sheet").classList.remove("open");
@@ -1481,13 +1540,9 @@
       for (const b of $("cinemaGrid").querySelectorAll("button")) {
         b.classList.toggle("selected", state.cinemas.has(b.dataset.cinema));
       }
-      const nearBtn = $("nearToggle");
-      nearBtn.classList.toggle("has-filter", state.nearMe);
-      nearBtn.setAttribute("aria-pressed", String(state.nearMe));
-      if (!nearBtn.disabled) nearBtn.textContent = "Near me";
-      $("radiusSeg").hidden = !state.nearMe;
+      const activeKm = state.nearMe && state.userCoords ? state.radiusKm : 0;
       for (const b of $("radiusSeg").querySelectorAll("button")) {
-        b.classList.toggle("active", Number(b.dataset.km) === state.radiusKm);
+        b.classList.toggle("active", Number(b.dataset.km) === activeKm);
       }
     }
 
@@ -1521,10 +1576,16 @@
       syncControls();
       render();
       // If the strip is pinned, jump back to the top of the films for the new day.
-      const stripHeight = $("dateStrip").offsetHeight;
+      const stripHeight = $("strip").offsetHeight;
       const wallTop = $("wall").getBoundingClientRect().top;
       if (wallTop < stripHeight) window.scrollBy(0, wallTop - stripHeight);
     });
+
+    $("filterFlag").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    $("filterClear").addEventListener("click", resetFilters);
 
     function nearestCitySlug(lat, lon) {
       let best = state.city || "melbourne";
@@ -1536,33 +1597,41 @@
       return { slug: best, km: bestKm };
     }
 
-    $("nearToggle").addEventListener("click", () => {
-      if (state.nearMe) {
+    let locatingGps = false;
+    $("radiusSeg").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-km]");
+      if (!btn || locatingGps) return;
+      const km = Number(btn.dataset.km);
+      if (km === 0) {
+        if (!state.nearMe) return;
         state.nearMe = false;
         trackFilter("near", "off");
         refreshListings();
         return;
       }
       if (state.userCoords) {
+        if (state.nearMe && state.radiusKm === km) return;
+        state.radiusKm = km;
         state.nearMe = true;
-        trackFilter("near", `${state.radiusKm}km`);
+        trackFilter("near", `${km}km`);
         refreshListings();
         return;
       }
       if (!navigator.geolocation) {
-        $("nearToggle").textContent = "No GPS";
-        setTimeout(() => { if (!state.nearMe) $("nearToggle").textContent = "Near me"; }, 2500);
+        $("nearLabel").textContent = "No GPS";
+        setTimeout(() => { $("nearLabel").textContent = "Near me"; }, 2500);
         return;
       }
-      const btn = $("nearToggle");
-      btn.disabled = true;
-      btn.textContent = "Locating...";
+      locatingGps = true;
+      $("nearLabel").textContent = "Locating...";
       navigator.geolocation.getCurrentPosition(
         (pos) => {
-          btn.disabled = false;
+          locatingGps = false;
+          $("nearLabel").textContent = "Near me";
           state.userCoords = { lat: pos.coords.latitude, lon: pos.coords.longitude };
+          state.radiusKm = km;
           state.nearMe = true;
-          trackFilter("near", `${state.radiusKm}km`);
+          trackFilter("near", `${km}km`);
           const nearest = nearestCitySlug(state.userCoords.lat, state.userCoords.lon);
           const cur = cities[state.city];
           if (cur && nearest.slug !== state.city && haversineKm(state.userCoords.lat, state.userCoords.lon, cur.lat, cur.lon) > 100) {
@@ -1572,22 +1641,12 @@
           }
         },
         (err) => {
-          btn.disabled = false;
-          btn.textContent = err.code === 1 ? "Location blocked" : "GPS unavailable";
-          setTimeout(() => { if (!state.nearMe) btn.textContent = "Near me"; }, 3000);
+          locatingGps = false;
+          $("nearLabel").textContent = err.code === 1 ? "Blocked" : "No GPS";
+          setTimeout(() => { $("nearLabel").textContent = "Near me"; }, 3000);
         },
         { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 }
       );
-    });
-
-    $("radiusSeg").addEventListener("click", (e) => {
-      const btn = e.target.closest("button[data-km]");
-      if (!btn) return;
-      const km = Number(btn.dataset.km);
-      if (state.radiusKm === km) return;
-      state.radiusKm = km;
-      trackFilter("near", `${km}km`);
-      refreshListings();
     });
 
     $("cinemaToggle").addEventListener("click", () => {
@@ -1701,7 +1760,7 @@
       const cinemas = visibleCinemas();
       $("citySubtitle").textContent = `${name} screenings`;
       $("chainsToggle").hidden = !state.chainNames.size;
-      $("chainsToggle").textContent = `Include chains (${state.chainNames.size})`;
+      $("chainsToggle").textContent = `+ ${state.chainNames.size} chains`;
       $("chainsToggle").setAttribute("aria-pressed", String(state.includeChains));
       $("cinemaGrid").innerHTML = cinemas.map((c) => {
         const km = state.userCoords ? state.cinemaDistances.get(c.name) : undefined;
@@ -1811,10 +1870,10 @@
       const button = e.target.closest("button[data-city]");
       if (button) loadCity(button.dataset.city, true);
     });
-    const dateStrip = $("dateStrip");
+    const strip = $("strip");
     new ResizeObserver(() => {
-      document.documentElement.style.setProperty("--date-strip-height", `${dateStrip.offsetHeight}px`);
-    }).observe(dateStrip);
+      document.documentElement.style.setProperty("--date-strip-height", `${strip.offsetHeight}px`);
+    }).observe(strip);
     initialCity().then((slug) => {
       if (!cityRequest) loadCity(slug, false);
     });
