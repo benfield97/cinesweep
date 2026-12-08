@@ -110,7 +110,7 @@
       background: var(--cobalt);
       color: white;
     }
-    .venue-controls { display: flex; flex-wrap: wrap; gap: 6px; }
+    .venue-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 
     /* Filter rail: clean vertical stack with breathing room */
     .rail {
@@ -883,6 +883,13 @@
         </div>
 
         <div class="venue-controls">
+          <button class="cinema-toggle" id="nearToggle" aria-pressed="false">Near me</button>
+          <div class="seg" id="radiusSeg" role="group" aria-label="Distance radius" hidden>
+            <button data-km="2">2 km</button>
+            <button data-km="5" class="active">5 km</button>
+            <button data-km="10">10 km</button>
+            <button data-km="25">25 km</button>
+          </div>
           <button class="cinema-toggle" id="cinemaToggle" aria-controls="cinemaDrawer" aria-expanded="false">Cinemas</button>
           <button class="cinema-toggle" id="chainsToggle" aria-pressed="false" hidden>Include chains</button>
         </div>
@@ -919,14 +926,14 @@
 
   <script>
     const cities = {
-      melbourne: { name: "Melbourne", state: "VIC", timeZone: "Australia/Melbourne" },
-      sydney: { name: "Sydney", state: "NSW", timeZone: "Australia/Sydney" },
-      brisbane: { name: "Brisbane", state: "QLD", timeZone: "Australia/Brisbane" },
-      perth: { name: "Perth", state: "WA", timeZone: "Australia/Perth" },
-      adelaide: { name: "Adelaide", state: "SA", timeZone: "Australia/Adelaide" },
-      canberra: { name: "Canberra", state: "ACT", timeZone: "Australia/Sydney" },
-      hobart: { name: "Hobart", state: "TAS", timeZone: "Australia/Hobart" },
-      darwin: { name: "Darwin", state: "NT", timeZone: "Australia/Darwin" },
+      melbourne: { name: "Melbourne", state: "VIC", timeZone: "Australia/Melbourne", lat: -37.8136, lon: 144.9631 },
+      sydney: { name: "Sydney", state: "NSW", timeZone: "Australia/Sydney", lat: -33.8688, lon: 151.2093 },
+      brisbane: { name: "Brisbane", state: "QLD", timeZone: "Australia/Brisbane", lat: -27.4698, lon: 153.0251 },
+      perth: { name: "Perth", state: "WA", timeZone: "Australia/Perth", lat: -31.9505, lon: 115.8605 },
+      adelaide: { name: "Adelaide", state: "SA", timeZone: "Australia/Adelaide", lat: -34.9285, lon: 138.6007 },
+      canberra: { name: "Canberra", state: "ACT", timeZone: "Australia/Sydney", lat: -35.2809, lon: 149.13 },
+      hobart: { name: "Hobart", state: "TAS", timeZone: "Australia/Hobart", lat: -42.8821, lon: 147.3272 },
+      darwin: { name: "Darwin", state: "NT", timeZone: "Australia/Darwin", lat: -12.4634, lon: 130.8456 },
     };
     const cityCache = new Map();
     let activeFilm = null;
@@ -943,6 +950,10 @@
       date: "all",
       cinemas: new Set(),
       search: "",
+      nearMe: false,
+      radiusKm: 5,
+      userCoords: null,
+      cinemaDistances: new Map(),
     };
 
     function trackEvent(event, props = {}) {
@@ -1028,12 +1039,46 @@
       return s.time >= cutoff.time;
     }
 
+    function haversineKm(lat1, lon1, lat2, lon2) {
+      const toRad = (deg) => (deg * Math.PI) / 180;
+      const dLat = toRad(lat2 - lat1);
+      const dLon = toRad(lon2 - lon1);
+      const a = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
+      return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    }
+
+    function fmtKm(km) {
+      return km < 10 ? `${km.toFixed(1)} km` : `${Math.round(km)} km`;
+    }
+
+    function updateCinemaDistances() {
+      state.cinemaDistances = new Map();
+      if (!state.data || !state.userCoords) return;
+      for (const c of state.data.cinemas) {
+        if (Number.isFinite(c.lat) && Number.isFinite(c.lon)) {
+          state.cinemaDistances.set(c.name, haversineKm(state.userCoords.lat, state.userCoords.lon, c.lat, c.lon));
+        }
+      }
+    }
+
+    function withinRadius(cinemaName) {
+      if (!state.nearMe || !state.userCoords) return true;
+      const km = state.cinemaDistances.get(cinemaName);
+      return km !== undefined && km <= state.radiusKm;
+    }
+
     function visibleSession(s, cutoff) {
-      return (state.includeChains || !state.chainNames.has(s.cinema)) && isUpcomingSession(s, cutoff);
+      return (state.includeChains || !state.chainNames.has(s.cinema)) &&
+        withinRadius(s.cinema) &&
+        isUpcomingSession(s, cutoff);
     }
 
     function visibleCinemas() {
-      return state.data.cinemas.filter((c) => state.includeChains || c.tier !== "chain");
+      const list = state.data.cinemas.filter((c) => (state.includeChains || c.tier !== "chain") && withinRadius(c.name));
+      if (state.userCoords) {
+        return [...list].sort((a, b) => (state.cinemaDistances.get(a.name) ?? 9999) - (state.cinemaDistances.get(b.name) ?? 9999));
+      }
+      return list;
     }
 
     const $ = (id) => document.getElementById(id);
@@ -1187,18 +1232,21 @@
       }
 
       if (!items.length) {
-        wall.innerHTML = `<div class="empty-state">No screenings match those filters.<br><button id="resetBtn">Reset filters</button></div>`;
+        const msg = state.nearMe && state.userCoords
+          ? `No screenings within ${state.radiusKm} km of your location.`
+          : "No screenings match those filters.";
+        wall.innerHTML = `<div class="empty-state">${msg}<br><button id="resetBtn">Reset filters</button></div>`;
         $("resetBtn").addEventListener("click", () => {
           state.era = "all";
           state.date = "all";
           state.sort = "rating";
           state.cinemas.clear();
+          state.nearMe = false;
           clearTimeout(searchTimer);
           trackFilter("reset", "all");
           state.search = "";
           $("searchInput").value = "";
-          syncControls();
-          render();
+          refreshListings();
         });
         return;
       }
@@ -1433,6 +1481,14 @@
       for (const b of $("cinemaGrid").querySelectorAll("button")) {
         b.classList.toggle("selected", state.cinemas.has(b.dataset.cinema));
       }
+      const nearBtn = $("nearToggle");
+      nearBtn.classList.toggle("has-filter", state.nearMe);
+      nearBtn.setAttribute("aria-pressed", String(state.nearMe));
+      if (!nearBtn.disabled) nearBtn.textContent = "Near me";
+      $("radiusSeg").hidden = !state.nearMe;
+      for (const b of $("radiusSeg").querySelectorAll("button")) {
+        b.classList.toggle("active", Number(b.dataset.km) === state.radiusKm);
+      }
     }
 
     // Event wiring
@@ -1468,6 +1524,70 @@
       const stripHeight = $("dateStrip").offsetHeight;
       const wallTop = $("wall").getBoundingClientRect().top;
       if (wallTop < stripHeight) window.scrollBy(0, wallTop - stripHeight);
+    });
+
+    function nearestCitySlug(lat, lon) {
+      let best = state.city || "melbourne";
+      let bestKm = Infinity;
+      for (const [slug, c] of Object.entries(cities)) {
+        const km = haversineKm(lat, lon, c.lat, c.lon);
+        if (km < bestKm) { bestKm = km; best = slug; }
+      }
+      return { slug: best, km: bestKm };
+    }
+
+    $("nearToggle").addEventListener("click", () => {
+      if (state.nearMe) {
+        state.nearMe = false;
+        trackFilter("near", "off");
+        refreshListings();
+        return;
+      }
+      if (state.userCoords) {
+        state.nearMe = true;
+        trackFilter("near", `${state.radiusKm}km`);
+        refreshListings();
+        return;
+      }
+      if (!navigator.geolocation) {
+        $("nearToggle").textContent = "No GPS";
+        setTimeout(() => { if (!state.nearMe) $("nearToggle").textContent = "Near me"; }, 2500);
+        return;
+      }
+      const btn = $("nearToggle");
+      btn.disabled = true;
+      btn.textContent = "Locating...";
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          btn.disabled = false;
+          state.userCoords = { lat: pos.coords.latitude, lon: pos.coords.longitude };
+          state.nearMe = true;
+          trackFilter("near", `${state.radiusKm}km`);
+          const nearest = nearestCitySlug(state.userCoords.lat, state.userCoords.lon);
+          const cur = cities[state.city];
+          if (cur && nearest.slug !== state.city && haversineKm(state.userCoords.lat, state.userCoords.lon, cur.lat, cur.lon) > 100) {
+            loadCity(nearest.slug, true);
+          } else {
+            refreshListings();
+          }
+        },
+        (err) => {
+          btn.disabled = false;
+          btn.textContent = err.code === 1 ? "Location blocked" : "GPS unavailable";
+          setTimeout(() => { if (!state.nearMe) btn.textContent = "Near me"; }, 3000);
+        },
+        { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 }
+      );
+    });
+
+    $("radiusSeg").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-km]");
+      if (!btn) return;
+      const km = Number(btn.dataset.km);
+      if (state.radiusKm === km) return;
+      state.radiusKm = km;
+      trackFilter("near", `${km}km`);
+      refreshListings();
     });
 
     $("cinemaToggle").addEventListener("click", () => {
@@ -1567,6 +1687,7 @@
       const data = state.data;
       const { name, timeZone } = cityMeta();
       const cutoff = cityCutoff(timeZone);
+      updateCinemaDistances();
       const today = cityToday(timeZone);
       const dates = new Set();
       let filmCount = 0;
@@ -1582,9 +1703,11 @@
       $("chainsToggle").hidden = !state.chainNames.size;
       $("chainsToggle").textContent = `Include chains (${state.chainNames.size})`;
       $("chainsToggle").setAttribute("aria-pressed", String(state.includeChains));
-      $("cinemaGrid").innerHTML = cinemas.map((c) =>
-        `<button class="cin-btn" data-cinema="${esc(c.name)}">${esc(c.name)}<span>${esc(c.suburb)}</span></button>`
-      ).join("");
+      $("cinemaGrid").innerHTML = cinemas.map((c) => {
+        const km = state.userCoords ? state.cinemaDistances.get(c.name) : undefined;
+        const meta = km !== undefined ? `${c.suburb ? `${c.suburb} · ` : ""}${fmtKm(km)}` : c.suburb;
+        return `<button class="cin-btn" data-cinema="${esc(c.name)}">${esc(c.name)}<span>${esc(meta)}</span></button>`;
+      }).join("");
       if (!dates.has(state.date)) state.date = "all";
       $("dateStrip").innerHTML = '<button class="date-btn" data-date="all">All Days</button>' +
         [...dates].sort().map((d) => {

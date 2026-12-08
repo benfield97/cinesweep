@@ -3,6 +3,7 @@ import path from "node:path";
 import { CITIES, CITY_IDS } from "./lib/cities.mjs";
 import { cleanFilmTitle, stripStudioPrefix, filmKey, cityToday, directorNames, isRepertoryScreening } from "./lib/utils.mjs";
 import { enrichFilms, splitDoubleBills } from "./lib/film-lookup.mjs";
+import { enrichCinemaCoords } from "./lib/cinema-coords.mjs";
 
 // Existing Melbourne core scrapers (default city = "melbourne")
 import * as astor from "./scrapers/astor.mjs";
@@ -383,6 +384,7 @@ async function main() {
 
   for (const [cityId, rawFilms] of cityFilms) {
     const payload = finalizeCityPayload(cityId, rawFilms, sourceStats, startedAt);
+    await enrichCinemaCoords(cityId, payload.cinemas);
     await fs.writeFile(path.join(outDir, `${cityId}.json`), JSON.stringify(payload, null, 2));
 
     grandCinemas += payload.cinemas.length;

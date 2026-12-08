@@ -1,0 +1,802 @@
+{
+  "adelaide::Capri Theatre": {
+    "lat": -34.9529,
+    "lon": 138.59012
+  },
+  "adelaide::Event Cinemas Marion": {
+    "lat": -35.01648,
+    "lon": 138.54575
+  },
+  "adelaide::Gawler Cinema": {
+    "lat": -34.60378,
+    "lon": 138.74971
+  },
+  "adelaide::Hoyts Arndale": {
+    "lat": -34.87561,
+    "lon": 138.5511
+  },
+  "adelaide::Hoyts Norwood": {
+    "lat": -34.9212,
+    "lon": 138.63179
+  },
+  "adelaide::Hoyts Salisbury": {
+    "lat": -34.76171,
+    "lon": 138.64381
+  },
+  "adelaide::Hoyts Tea Tree Plaza": {
+    "lat": -34.83124,
+    "lon": 138.69019
+  },
+  "adelaide::Moonlight Cinema Adelaide": {
+    "lat": -34.91599,
+    "lon": 138.6096
+  },
+  "adelaide::Odeon Star Semaphore": {
+    "lat": -34.83943,
+    "lon": 138.48387
+  },
+  "adelaide::Palace Nova Eastend": {
+    "lat": -34.9257,
+    "lon": 138.59615
+  },
+  "adelaide::Palace Nova Prospect": {
+    "lat": -34.88849,
+    "lon": 138.59377
+  },
+  "adelaide::Reading Cinemas Elizabeth": {
+    "lat": -34.7196,
+    "lon": 138.66836
+  },
+  "adelaide::Reading Cinemas West Lakes": {
+    "lat": -34.87943,
+    "lon": 138.4914
+  },
+  "adelaide::The Mercury": {
+    "lat": -34.92169,
+    "lon": 138.59674
+  },
+  "adelaide::Wallis Glenelg": {
+    "lat": -34.97981,
+    "lon": 138.51353
+  },
+  "adelaide::Wallis Mitcham": {
+    "lat": -34.97512,
+    "lon": 138.61035
+  },
+  "adelaide::Wallis Mt Barker": {
+    "lat": -35.06667,
+    "lon": 138.86667
+  },
+  "adelaide::Wallis Noarlunga": {
+    "lat": -35.14251,
+    "lon": 138.49582
+  },
+  "adelaide::Wallis Piccadilly": {
+    "lat": -34.98361,
+    "lon": 138.59279
+  },
+  "brisbane::Angelika Film Centre": {
+    "lat": -27.48855,
+    "lon": 153.03655
+  },
+  "brisbane::BCC Cinemas Capalaba": {
+    "lat": -27.52849,
+    "lon": 153.1951
+  },
+  "brisbane::BCC Cinemas Chermside": {
+    "lat": -27.38624,
+    "lon": 153.03112
+  },
+  "brisbane::BCC Cinemas Garden City": {
+    "lat": -27.55581,
+    "lon": 153.08264
+  },
+  "brisbane::BCC Cinemas Indooroopilly": {
+    "lat": -27.501,
+    "lon": 152.9726
+  },
+  "brisbane::BCC Cinemas Strathpine": {
+    "lat": -27.3069,
+    "lon": 152.9915
+  },
+  "brisbane::Cinebar Rosalie Village": {
+    "lat": -27.46642,
+    "lon": 152.99701
+  },
+  "brisbane::Cineplex Balmoral": {
+    "lat": -27.4513,
+    "lon": 153.05977
+  },
+  "brisbane::Cineplex Hawthorne": {
+    "lat": -27.4624,
+    "lon": 153.06062
+  },
+  "brisbane::Cineplex Hawthorne Deluxe": {
+    "lat": -27.4624,
+    "lon": 153.06062
+  },
+  "brisbane::Cineplex Nerang": {
+    "lat": -27.99241,
+    "lon": 153.33536
+  },
+  "brisbane::Cineplex Redbank": {
+    "lat": -27.6063,
+    "lon": 152.8673
+  },
+  "brisbane::Cineplex South Bank": {
+    "lat": -27.47879,
+    "lon": 153.02151
+  },
+  "brisbane::Cineplex Victoria Point": {
+    "lat": -27.58531,
+    "lon": 153.27928
+  },
+  "brisbane::Dendy Coorparoo": {
+    "lat": -27.49685,
+    "lon": 153.05918
+  },
+  "brisbane::Dendy Portside": {
+    "lat": -27.44058,
+    "lon": 153.06929
+  },
+  "brisbane::Elizabeth Picture Theatre": {
+    "lat": -27.46979,
+    "lon": 153.027
+  },
+  "brisbane::Event Cinemas Brisbane City": {
+    "lat": -27.47052,
+    "lon": 153.02514
+  },
+  "brisbane::Event Cinemas Carindale": {
+    "lat": -27.5036,
+    "lon": 153.1029
+  },
+  "brisbane::Event Cinemas Loganholme": {
+    "lat": -27.67982,
+    "lon": 153.18535
+  },
+  "brisbane::Event Cinemas North Lakes": {
+    "lat": -27.22361,
+    "lon": 153.01273
+  },
+  "brisbane::Event Cinemas Springfield": {
+    "lat": -27.6779,
+    "lon": 152.90148
+  },
+  "brisbane::GOMA Australian Cinémathèque": {
+    "lat": -27.4708,
+    "lon": 153.0168
+  },
+  "brisbane::Hoyts Ipswich": {
+    "lat": -27.61376,
+    "lon": 152.75843
+  },
+  "brisbane::Hoyts Redcliffe": {
+    "lat": -27.22718,
+    "lon": 153.09241
+  },
+  "brisbane::Hoyts Stafford": {
+    "lat": -27.4127,
+    "lon": 153.0119
+  },
+  "brisbane::Hoyts Sunnybank": {
+    "lat": -27.57597,
+    "lon": 153.0623
+  },
+  "brisbane::New Farm Cinemas": {
+    "lat": -27.46485,
+    "lon": 153.04261
+  },
+  "brisbane::Palace Barracks Brisbane": {
+    "lat": -27.46215,
+    "lon": 153.01315
+  },
+  "brisbane::Palace James St Cinema": {
+    "lat": -27.45592,
+    "lon": 153.03884
+  },
+  "brisbane::Reading Cinemas Jindalee": {
+    "lat": -27.5312,
+    "lon": 152.94744
+  },
+  "brisbane::Reading Cinemas Newmarket": {
+    "lat": -27.43717,
+    "lon": 153.00806
+  },
+  "brisbane::Red Hill Cinemas": {
+    "lat": -27.45301,
+    "lon": 153.00432
+  },
+  "brisbane::Regal Twin Cinema": {
+    "lat": -27.52205,
+    "lon": 152.98104
+  },
+  "brisbane::United Cinemas Eldorado": {
+    "lat": -27.5032,
+    "lon": 152.9749
+  },
+  "brisbane::Yatala Drive-In": {
+    "lat": -27.73166,
+    "lon": 153.23832
+  },
+  "canberra::ANU Film Group": {
+    "lat": -35.28224,
+    "lon": 149.11963
+  },
+  "canberra::Dendy Canberra": {
+    "lat": -35.2776,
+    "lon": 149.13305
+  },
+  "canberra::Hoyts Belconnen": {
+    "lat": -35.2387,
+    "lon": 149.0655
+  },
+  "canberra::Hoyts Woden": {
+    "lat": -35.34717,
+    "lon": 149.08703
+  },
+  "canberra::Limelight Cinemas Tuggeranong": {
+    "lat": -35.4163,
+    "lon": 149.0679
+  },
+  "canberra::NFSA Arc Cinema": {
+    "lat": -35.28298,
+    "lon": 149.12116
+  },
+  "canberra::Palace Electric Cinema Canberra": {
+    "lat": -35.28499,
+    "lon": 149.12308
+  },
+  "darwin::BCC Cinemas Casuarina": {
+    "lat": -12.37581,
+    "lon": 130.88215
+  },
+  "darwin::Darwin Film Society at MAGNT": {
+    "lat": -12.45923,
+    "lon": 130.84056
+  },
+  "darwin::Deckchair Cinema": {
+    "lat": -12.46764,
+    "lon": 130.84239
+  },
+  "darwin::Event Cinemas Palmerston": {
+    "lat": -12.47634,
+    "lon": 130.99085
+  },
+  "hobart::MyState Bank Arena Outdoor Cinema": {
+    "lat": -42.82424,
+    "lon": 147.28281
+  },
+  "hobart::Rewind Cinema at Kingborough Community Hub": {
+    "lat": -42.9741,
+    "lon": 147.308
+  },
+  "hobart::Rewind Cinema at SoHo Arts": {
+    "lat": -42.8834,
+    "lon": 147.32944
+  },
+  "hobart::State Cinema": {
+    "lat": -42.87233,
+    "lon": 147.31504
+  },
+  "hobart::Village Cinemas Eastlands": {
+    "lat": -42.86725,
+    "lon": 147.36948
+  },
+  "hobart::Village Cinemas Glenorchy": {
+    "lat": -42.83445,
+    "lon": 147.27761
+  },
+  "hobart::Village Cinemas Hobart": {
+    "lat": -42.88545,
+    "lon": 147.32376
+  },
+  "melbourne::ACMI": {
+    "lat": -37.81754,
+    "lon": 144.96889
+  },
+  "melbourne::Arts Centre Warburton": {
+    "lat": -37.75343,
+    "lon": 145.68952
+  },
+  "melbourne::Bunjil Place Plaza": {
+    "lat": -38.0201,
+    "lon": 145.2989
+  },
+  "melbourne::Cameo Cinemas": {
+    "lat": -37.90954,
+    "lon": 145.35216
+  },
+  "melbourne::Chinatown Cinema": {
+    "lat": -37.81228,
+    "lon": 144.96725
+  },
+  "melbourne::Cinema Nova": {
+    "lat": -37.79799,
+    "lon": 144.96793
+  },
+  "melbourne::Classic Cinemas": {
+    "lat": -37.88384,
+    "lon": 145.00069
+  },
+  "melbourne::Dromana Drive-In": {
+    "lat": -38.32982,
+    "lon": 144.99657
+  },
+  "melbourne::Eclipse Cinema": {
+    "lat": -37.80782,
+    "lon": 144.9861
+  },
+  "melbourne::Fed Square Outdoor Cinema": {
+    "lat": -37.81361,
+    "lon": 144.96306
+  },
+  "melbourne::FOMO Cinemas": {
+    "lat": -37.77168,
+    "lon": 144.97884
+  },
+  "melbourne::Hoyts Broadmeadows": {
+    "lat": -37.6787,
+    "lon": 144.91899
+  },
+  "melbourne::Hoyts Chadstone": {
+    "lat": -37.88079,
+    "lon": 145.1003
+  },
+  "melbourne::Hoyts Eastland": {
+    "lat": -37.81205,
+    "lon": 145.23004
+  },
+  "melbourne::Hoyts Forest Hill": {
+    "lat": -37.835,
+    "lon": 145.16559
+  },
+  "melbourne::Hoyts Frankston": {
+    "lat": -38.14458,
+    "lon": 145.12291
+  },
+  "melbourne::Hoyts Greensborough": {
+    "lat": -37.70401,
+    "lon": 145.10303
+  },
+  "melbourne::Hoyts Highpoint": {
+    "lat": -37.77377,
+    "lon": 144.88966
+  },
+  "melbourne::Hoyts Melbourne Central": {
+    "lat": -37.8117,
+    "lon": 144.96349
+  },
+  "melbourne::Hoyts Northland": {
+    "lat": -37.73852,
+    "lon": 145.02784
+  },
+  "melbourne::Hoyts The District Docklands": {
+    "lat": -37.81398,
+    "lon": 144.9392
+  },
+  "melbourne::Hoyts Victoria Gardens": {
+    "lat": -37.81321,
+    "lon": 145.00898
+  },
+  "melbourne::Hoyts Watergardens": {
+    "lat": -37.69884,
+    "lon": 144.77546
+  },
+  "melbourne::IMAX Melbourne": {
+    "lat": -37.8036,
+    "lon": 144.97065
+  },
+  "melbourne::Lido Cinemas": {
+    "lat": -37.82056,
+    "lon": 145.03548
+  },
+  "melbourne::Melbourne Cinémathèque at ACMI": {
+    "lat": -37.81532,
+    "lon": 144.96627
+  },
+  "melbourne::Metro Cinemas Boronia": {
+    "lat": -37.86194,
+    "lon": 145.28586
+  },
+  "melbourne::Moonlight Cinema Melbourne": {
+    "lat": -37.83041,
+    "lon": 144.98111
+  },
+  "melbourne::narrm ngarrgu Library Cinema": {
+    "lat": -37.80778,
+    "lon": 144.95828
+  },
+  "melbourne::Palace Balwyn Cinema": {
+    "lat": -37.81196,
+    "lon": 145.07563
+  },
+  "melbourne::Palace Brighton Bay Cinema": {
+    "lat": -37.90436,
+    "lon": 144.99443
+  },
+  "melbourne::Palace Church Street (FKA Dendy Brighton)": {
+    "lat": -37.91173,
+    "lon": 144.99178
+  },
+  "melbourne::Palace Cinema Como": {
+    "lat": -37.8389,
+    "lon": 144.9965
+  },
+  "melbourne::Palace Penny Lane Cinema": {
+    "lat": -37.7675,
+    "lon": 144.9237
+  },
+  "melbourne::Palace Westgarth Cinema": {
+    "lat": -37.77247,
+    "lon": 144.99982
+  },
+  "melbourne::Peninsula Cinemas Rosebud": {
+    "lat": -38.35654,
+    "lon": 144.90593
+  },
+  "melbourne::Pentridge Cinema": {
+    "lat": -37.74186,
+    "lon": 144.97178
+  },
+  "melbourne::Reading Cinemas Burwood": {
+    "lat": -37.84889,
+    "lon": 145.13317
+  },
+  "melbourne::Reading Cinemas Chirnside Park": {
+    "lat": -37.7604,
+    "lon": 145.3101
+  },
+  "melbourne::Reading Cinemas Dandenong": {
+    "lat": -37.98674,
+    "lon": 145.21772
+  },
+  "melbourne::Reading Cinemas Epping": {
+    "lat": -37.65355,
+    "lon": 145.01637
+  },
+  "melbourne::Reading Cinemas Melton": {
+    "lat": -37.6863,
+    "lon": 144.5634
+  },
+  "melbourne::Reading Cinemas Millers Junction": {
+    "lat": -37.84312,
+    "lon": 144.84597
+  },
+  "melbourne::Reading Cinemas Sunbury": {
+    "lat": -37.57945,
+    "lon": 144.72723
+  },
+  "melbourne::Sun Theatre": {
+    "lat": -37.816,
+    "lon": 144.89073
+  },
+  "melbourne::Sun Williamstown at Seaworks": {
+    "lat": -37.85967,
+    "lon": 144.88115
+  },
+  "melbourne::The Astor Theatre": {
+    "lat": -37.85791,
+    "lon": 144.99199
+  },
+  "melbourne::The Capitol": {
+    "lat": -37.81498,
+    "lon": 144.96617
+  },
+  "melbourne::The Kino Cinema Melbourne": {
+    "lat": -37.814,
+    "lon": 144.96332
+  },
+  "melbourne::The Memo Healesville": {
+    "lat": -37.65357,
+    "lon": 145.51747
+  },
+  "melbourne::Thornbury Picture House": {
+    "lat": -37.75396,
+    "lon": 145.00174
+  },
+  "melbourne::United Cinemas Craigieburn": {
+    "lat": -37.58835,
+    "lon": 144.91491
+  },
+  "melbourne::Village Cinemas Coburg Drive-In": {
+    "lat": -37.7232,
+    "lon": 144.97105
+  },
+  "melbourne::Village Cinemas Rivoli": {
+    "lat": -37.83069,
+    "lon": 145.05545
+  },
+  "melbourne::Waverley Cinemas": {
+    "lat": -37.89171,
+    "lon": 145.14276
+  },
+  "perth::Camelot Outdoor Cinema": {
+    "lat": -32.00941,
+    "lon": 115.76329
+  },
+  "perth::Event Cinemas Innaloo": {
+    "lat": -31.89701,
+    "lon": 115.79936
+  },
+  "perth::Event Cinemas Whitford": {
+    "lat": -31.79619,
+    "lon": 115.74817
+  },
+  "perth::Hoyts Carousel": {
+    "lat": -32.01963,
+    "lon": 115.93861
+  },
+  "perth::Hoyts Currambine": {
+    "lat": -31.73235,
+    "lon": 115.74498
+  },
+  "perth::Hoyts Garden City": {
+    "lat": -32.03399,
+    "lon": 115.83547
+  },
+  "perth::Hoyts Joondalup": {
+    "lat": -31.7431,
+    "lon": 115.7675
+  },
+  "perth::Hoyts Karrinyup": {
+    "lat": -31.87611,
+    "lon": 115.77842
+  },
+  "perth::Hoyts Midland Gate": {
+    "lat": -31.88922,
+    "lon": 116.00868
+  },
+  "perth::Hoyts Millennium": {
+    "lat": -32.05612,
+    "lon": 115.74728
+  },
+  "perth::Hoyts Rockingham": {
+    "lat": -32.27682,
+    "lon": 115.72978
+  },
+  "perth::Hoyts Southlands": {
+    "lat": -32.05716,
+    "lon": 115.87961
+  },
+  "perth::Hoyts Warwick": {
+    "lat": -31.84029,
+    "lon": 115.80597
+  },
+  "perth::Luna Leederville": {
+    "lat": -31.93265,
+    "lon": 115.84156
+  },
+  "perth::Luna On SX, Fremantle": {
+    "lat": -32.05632,
+    "lon": 115.74557
+  },
+  "perth::Luna Outdoor": {
+    "lat": -31.93265,
+    "lon": 115.84156
+  },
+  "perth::Moonlight Cinema Perth": {
+    "lat": -31.96043,
+    "lon": 115.82747
+  },
+  "perth::Palace Raine Square Perth": {
+    "lat": -31.95141,
+    "lon": 115.85747
+  },
+  "perth::Reading Cinemas Armadale": {
+    "lat": -32.15182,
+    "lon": 116.01478
+  },
+  "perth::Reading Cinemas Belmont": {
+    "lat": -31.96281,
+    "lon": 115.94428
+  },
+  "perth::Rooftop Movies": {
+    "lat": -31.94867,
+    "lon": 115.85704
+  },
+  "perth::Telethon Community Cinemas Bassendean": {
+    "lat": -31.90392,
+    "lon": 115.94969
+  },
+  "perth::Telethon Community Cinemas Burswood": {
+    "lat": -31.96417,
+    "lon": 115.89195
+  },
+  "perth::Telethon Community Cinemas Joondalup": {
+    "lat": -31.75215,
+    "lon": 115.77385
+  },
+  "perth::Telethon Community Cinemas Murdoch": {
+    "lat": -32.0668,
+    "lon": 115.8405
+  },
+  "perth::The Revival House": {
+    "lat": -31.99119,
+    "lon": 115.86336
+  },
+  "perth::UWA Somerville Auditorium": {
+    "lat": -31.97706,
+    "lon": 115.8201
+  },
+  "perth::Windsor Cinema, Nedlands": {
+    "lat": -31.97955,
+    "lon": 115.80216
+  },
+  "sydney::Art Gallery of NSW": {
+    "lat": -33.86879,
+    "lon": 151.21731
+  },
+  "sydney::Dendy Newtown": {
+    "lat": -33.896,
+    "lon": 151.1804
+  },
+  "sydney::Dumaresq Street Cinema": {
+    "lat": -34.06675,
+    "lon": 150.81229
+  },
+  "sydney::Event Cinemas Bondi Junction": {
+    "lat": -33.89222,
+    "lon": 151.24801
+  },
+  "sydney::Event Cinemas Burwood": {
+    "lat": -33.87527,
+    "lon": 151.10491
+  },
+  "sydney::Event Cinemas Campbelltown": {
+    "lat": -34.10956,
+    "lon": 150.76552
+  },
+  "sydney::Event Cinemas Castle Hill": {
+    "lat": -33.73187,
+    "lon": 151.00411
+  },
+  "sydney::Event Cinemas Ed Square": {
+    "lat": -33.9705,
+    "lon": 150.8578
+  },
+  "sydney::Event Cinemas George Street": {
+    "lat": -33.87543,
+    "lon": 151.20592
+  },
+  "sydney::Event Cinemas Hornsby": {
+    "lat": -33.70332,
+    "lon": 151.10109
+  },
+  "sydney::Event Cinemas Hurstville": {
+    "lat": -33.96593,
+    "lon": 151.10327
+  },
+  "sydney::Event Cinemas IMAX Sydney": {
+    "lat": -33.87161,
+    "lon": 151.20247
+  },
+  "sydney::Event Cinemas Liverpool": {
+    "lat": -33.91921,
+    "lon": 150.92378
+  },
+  "sydney::Event Cinemas Macquarie": {
+    "lat": -33.77701,
+    "lon": 151.1197
+  },
+  "sydney::Event Cinemas Miranda": {
+    "lat": -34.0345,
+    "lon": 151.0997
+  },
+  "sydney::Event Cinemas Parramatta": {
+    "lat": -33.8178,
+    "lon": 151.00348
+  },
+  "sydney::Event Cinemas Top Ryde City": {
+    "lat": -33.81211,
+    "lon": 151.10638
+  },
+  "sydney::Glenbrook Cinema": {
+    "lat": -33.76547,
+    "lon": 150.6223
+  },
+  "sydney::Golden Age Cinema & Bar": {
+    "lat": -33.8794,
+    "lon": 151.21117
+  },
+  "sydney::Hayden Orpheum Picture Palace": {
+    "lat": -33.82808,
+    "lon": 151.22968
+  },
+  "sydney::Hornsby Odeon Cinema": {
+    "lat": -33.70366,
+    "lon": 151.09736
+  },
+  "sydney::Hoyts Bankstown": {
+    "lat": -33.9157,
+    "lon": 151.0365
+  },
+  "sydney::Hoyts Blacktown": {
+    "lat": -33.7702,
+    "lon": 150.9071
+  },
+  "sydney::Hoyts Broadway": {
+    "lat": -33.88438,
+    "lon": 151.19497
+  },
+  "sydney::Hoyts Chatswood Mandarin": {
+    "lat": -33.79649,
+    "lon": 151.18544
+  },
+  "sydney::Hoyts Chatswood Westfield": {
+    "lat": -33.79621,
+    "lon": 151.18391
+  },
+  "sydney::Hoyts Cronulla": {
+    "lat": -34.05347,
+    "lon": 151.15283
+  },
+  "sydney::Hoyts Eastgardens": {
+    "lat": -33.94327,
+    "lon": 151.22472
+  },
+  "sydney::Hoyts Entertainment Quarter": {
+    "lat": -33.89419,
+    "lon": 151.22658
+  },
+  "sydney::Hoyts Mt Druitt": {
+    "lat": -33.76727,
+    "lon": 150.81743
+  },
+  "sydney::Hoyts Penrith": {
+    "lat": -33.73774,
+    "lon": 150.71996
+  },
+  "sydney::Hoyts Warringah Mall": {
+    "lat": -33.76859,
+    "lon": 151.26569
+  },
+  "sydney::Hoyts Wetherill Park": {
+    "lat": -33.84855,
+    "lon": 150.90095
+  },
+  "sydney::Moonlight Cinema Sydney": {
+    "lat": -33.89207,
+    "lon": 151.24056
+  },
+  "sydney::Palace Central Cinema Sydney": {
+    "lat": -33.88622,
+    "lon": 151.19889
+  },
+  "sydney::Palace Moore Park Cinema": {
+    "lat": -33.89416,
+    "lon": 151.22655
+  },
+  "sydney::Palace Norton Street Cinema": {
+    "lat": -33.8767,
+    "lon": 151.15619
+  },
+  "sydney::Pink Flamingo Cinema": {
+    "lat": -33.91067,
+    "lon": 151.15482
+  },
+  "sydney::Reading Cinemas Auburn": {
+    "lat": -33.85086,
+    "lon": 151.03179
+  },
+  "sydney::Reading Cinemas Rhodes": {
+    "lat": -33.8344,
+    "lon": 151.0852
+  },
+  "sydney::Reading Cinemas Rouse Hill": {
+    "lat": -33.69105,
+    "lon": 150.92439
+  },
+  "sydney::Ritz Cinemas": {
+    "lat": -33.92004,
+    "lon": 151.24334
+  },
+  "sydney::Roseville Cinemas": {
+    "lat": -33.78435,
+    "lon": 151.17627
+  },
+  "sydney::Skyline Drive-In Blacktown": {
+    "lat": -33.80526,
+    "lon": 150.9041
+  }
+}
