@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "node --test test/*.test.mjs",
-    "scrape": "node scrape.mjs",
+    "scrape": "node --env-file-if-exists=.env scrape.mjs",
     "start": "node server.mjs",
     "deploy": "npx wrangler deploy",
     "preview": "wrangler dev",

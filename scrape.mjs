@@ -1,8 +1,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { CITIES, CITY_IDS } from "./lib/cities.mjs";
-import { cleanFilmTitle, stripStudioPrefix, filmKey, cityToday } from "./lib/utils.mjs";
-import { directorNames, enrichWithLetterboxd, isRepertoryScreening } from "./lib/letterboxd.mjs";
+import { cleanFilmTitle, stripStudioPrefix, filmKey, cityToday, directorNames, isRepertoryScreening } from "./lib/utils.mjs";
+import { enrichFilms } from "./lib/film-lookup.mjs";
 
 // Existing Melbourne core scrapers (default city = "melbourne")
 import * as astor from "./scrapers/astor.mjs";
@@ -379,7 +379,7 @@ async function main() {
 
   const cityFilms = new Map(CITY_IDS.map(id => [id, buildCityFilms(byCity.get(id))]));
   shareCrossCityMetadata(cityFilms);
-  if (!skipLetterboxd) await enrichWithLetterboxd([...cityFilms.values()].flat());
+  if (!skipLetterboxd) await enrichFilms([...cityFilms.values()].flat());
 
   for (const [cityId, rawFilms] of cityFilms) {
     const payload = finalizeCityPayload(cityId, rawFilms, sourceStats, startedAt);
