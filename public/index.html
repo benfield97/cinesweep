@@ -64,11 +64,7 @@
 
     /* Masthead */
     .masthead {
-      position: sticky;
-      top: 0;
-      z-index: 20;
       background: var(--bg);
-      border-bottom: 3px solid var(--rule);
     }
 
     .masthead-top {
@@ -195,9 +191,14 @@
 
     /* Architectural Date Jump Strip */
     .date-strip {
+      position: sticky;
+      top: 0;
+      z-index: 20;
       display: flex;
       overflow-x: auto;
+      background: var(--bg);
       border-top: 1px solid var(--rule-soft);
+      border-bottom: 3px solid var(--rule);
       scrollbar-width: none;
     }
     .date-strip::-webkit-scrollbar { display: none; }
@@ -358,7 +359,7 @@
 
     .day-sticky {
       position: sticky;
-      top: var(--masthead-height, 230px);
+      top: var(--date-strip-height, 40px);
     }
 
     .day-num {
@@ -791,7 +792,7 @@
     }
 
     @media (max-width: 720px) {
-      .masthead { position: static; }
+      .date-strip { position: static; }
       .masthead-top { padding: 18px 16px 14px; }
       .brand h1 { font-size: 19px; }
       .rail { padding: 16px 16px 18px; gap: 16px; }
@@ -888,8 +889,6 @@
       </div>
     </div>
 
-    <div class="date-strip" id="dateStrip" role="group" aria-label="Filter by date"></div>
-
     <div class="cinema-drawer" id="cinemaDrawer" inert>
       <div class="cinema-drawer-inner">
         <div class="cinema-drawer-head">
@@ -900,6 +899,8 @@
       </div>
     </div>
   </header>
+
+  <div class="date-strip" id="dateStrip" role="group" aria-label="Filter by date"></div>
 
   <main id="wall"></main>
 
@@ -1386,6 +1387,7 @@
       $("sheet").scrollTop = 0;
       lockBodyScroll();
       document.querySelector(".masthead").inert = true;
+      $("dateStrip").inert = true;
       $("wall").inert = true;
       $("sheet").inert = false;
       $("sheet").classList.add("open");
@@ -1402,6 +1404,7 @@
       if (state.data) document.title = `cinesweep | ${cityMeta().name} cinema screenings`;
       $("sheet").inert = true;
       document.querySelector(".masthead").inert = false;
+      $("dateStrip").inert = false;
       $("wall").inert = false;
       sheetOpener?.focus({ preventScroll: true });
       $("sheet").classList.remove("open");
@@ -1460,6 +1463,10 @@
       trackFilter("date", state.date);
       syncControls();
       render();
+      // If the strip is pinned, jump back to the top of the films for the new day.
+      const stripHeight = $("dateStrip").offsetHeight;
+      const wallTop = $("wall").getBoundingClientRect().top;
+      if (wallTop < stripHeight) window.scrollBy(0, wallTop - stripHeight);
     });
 
     $("cinemaToggle").addEventListener("click", () => {
@@ -1680,10 +1687,10 @@
       const button = e.target.closest("button[data-city]");
       if (button) loadCity(button.dataset.city, true);
     });
-    const masthead = document.querySelector(".masthead");
+    const dateStrip = $("dateStrip");
     new ResizeObserver(() => {
-      document.documentElement.style.setProperty("--masthead-height", `${masthead.offsetHeight}px`);
-    }).observe(masthead);
+      document.documentElement.style.setProperty("--date-strip-height", `${dateStrip.offsetHeight}px`);
+    }).observe(dateStrip);
     initialCity().then((slug) => {
       if (!cityRequest) loadCity(slug, false);
     });
