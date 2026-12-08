@@ -288,6 +288,7 @@ function finalizeCityPayload(cityId, rawFilms, sourceStats, startedAt) {
       letterboxdRating: f.letterboxdRating,
       letterboxdRatingsCount: f.letterboxdRatingsCount,
       letterboxdUrl: f.letterboxdUrl,
+      parts: f.parts,
       tags: [...f.tags],
       cinemas: [...f.cinemas].sort(),
       sessions: f.sessions,
