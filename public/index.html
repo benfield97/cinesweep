@@ -89,10 +89,21 @@
 
     .brand h1 {
       margin: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
       font-family: var(--font-body);
       font-size: 22px;
       font-weight: 600;
       letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 18px;
+      height: 18px;
+      flex: none;
+      display: block;
+      shape-rendering: crispEdges;
     }
 
     .brand-meta {
@@ -858,7 +869,7 @@
   <header class="masthead">
     <div class="masthead-top">
       <div class="brand">
-        <h1>cinesweep</h1>
+        <h1><svg class="brand-mark" viewBox="0 0 9 9" aria-hidden="true"><rect x="0" y="0" width="9" height="1" fill="#0a0a0a"/><rect x="0" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="2" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="4" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="6" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="8" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="0" y="2" width="9" height="1" fill="#0a0a0a"/><rect x="0" y="3" width="1" height="3" fill="#0a0a0a"/><rect x="8" y="3" width="1" height="3" fill="#0a0a0a"/><rect x="1" y="3" width="7" height="3" fill="#0033ff"/><rect x="0" y="6" width="9" height="1" fill="#0a0a0a"/><rect x="0" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="2" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="4" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="6" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="8" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="0" y="8" width="9" height="1" fill="#0a0a0a"/></svg>cinesweep</h1>
         <span class="brand-meta" id="citySubtitle" role="status">Australian screenings</span>
       </div>
       <div class="search-box">
