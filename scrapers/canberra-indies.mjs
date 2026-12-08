@@ -1,3 +1,4 @@
+import { load } from 'cheerio';
 import { parseTimeTo24h, isoToCity } from '../lib/utils.mjs';
 import { request, page, future, sydneyZone } from '../lib/sydney-canberra-sources.mjs';
 
@@ -6,10 +7,12 @@ async function arc() {
   url.searchParams.set('query', `*[_type=="event" && hidden!=true && hideFromCalendar!=true &&
     eventDate>=now() && ferveData.data.Venue=="Arc Cinema" &&
     count(ferveData.data.Attributes[name=="Event Category" && value match "Film"])>0]{
-    title,eventDate,"url":ferveData.url,"image":ferveData.data.ImageBrowse}`);
+    title,eventDate,"url":ferveData.url,"image":ferveData.data.ImageBrowse,
+    "blurb":ferveData.data.DescriptionLong,"runtime":ferveData.data.Runtime}`);
   const {result} = await (await request(url)).json();
   return result.map(e=>({cinema:'NFSA Arc Cinema', suburb:'Acton',rawTitle:e.title,
-    ...isoToCity(e.eventDate,sydneyZone),bookingUrl:e.url,poster:e.image || null,tags:[]}));
+    ...isoToCity(e.eventDate,sydneyZone),bookingUrl:e.url,poster:e.image || null,tags:[],
+    synopsis:load(e.blurb || '').text().replace(/\s+/g,' ').trim() || null,runtime:e.runtime || null}));
 }
 async function anu() {
   const url = 'https://anufg.org.au/programme';
