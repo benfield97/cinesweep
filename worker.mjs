@@ -54,6 +54,7 @@ function detectCity(cf) {
 const events = new Set(["page_view", "film_open", "booking_click", "letterboxd_click", "filter_change", "share_click"]);
 
 function referrer(value) {
+  if (typeof value === "string" && /^src:[a-z0-9_-]{1,60}$/i.test(value)) return value.toLowerCase();
   try {
     const url = new URL(value);
     if (url.protocol === "https:" || url.protocol === "http:") return url.host + url.pathname;
