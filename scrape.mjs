@@ -4,6 +4,7 @@ import { CITIES, CITY_IDS } from "./lib/cities.mjs";
 import { cleanFilmTitle, stripStudioPrefix, filmKey, cityToday, directorNames, isRepertoryScreening } from "./lib/utils.mjs";
 import { enrichFilms, splitDoubleBills } from "./lib/film-lookup.mjs";
 import { enrichCinemaCoords } from "./lib/cinema-coords.mjs";
+import { buildSitemapXml } from "./lib/seo.mjs";
 
 // Existing Melbourne core scrapers (default city = "melbourne")
 import * as astor from "./scrapers/astor.mjs";
@@ -375,6 +376,7 @@ async function main() {
   await fs.mkdir(outDir, { recursive: true });
 
   const citiesIndex = [];
+  const cityCinemas = {};
   let grandCinemas = 0;
   let grandSessions = 0;
 
@@ -386,6 +388,7 @@ async function main() {
     const payload = finalizeCityPayload(cityId, rawFilms, sourceStats, startedAt);
     await enrichCinemaCoords(cityId, payload.cinemas);
     await fs.writeFile(path.join(outDir, `${cityId}.json`), JSON.stringify(payload, null, 2));
+    cityCinemas[cityId] = payload.cinemas;
 
     grandCinemas += payload.cinemas.length;
     grandSessions += payload.totalSessions;
@@ -406,6 +409,7 @@ async function main() {
   );
 
   await fs.copyFile(path.join(outDir, "melbourne.json"), path.resolve("public/data.json"));
+  await fs.writeFile(path.resolve("public/sitemap.xml"), buildSitemapXml(cityCinemas));
 
   console.log("\n=== AUSTRALIA-WIDE VERIFIED SUMMARY ===");
   for (const c of citiesIndex) {

@@ -1,6 +1,9 @@
 import { CITIES } from "./lib/cities.mjs";
 
-import { buildMeta, cityFromPath, filmSlug, findFilmBySlug, injectMeta } from "./lib/seo.mjs";
+import {
+  buildMeta, cinemaRouteFromPath, cityFromPath, filmSlug,
+  findCinemaBySlug, findFilmBySlug, injectMeta,
+} from "./lib/seo.mjs";
 
 const REDIRECT_HOSTS = new Set([
   "www.cinesweep.com",
@@ -102,18 +105,24 @@ async function record(request, env) {
   });
 }
 
-async function cityPage(request, env, city, rawSlug) {
+async function cityPage(request, env, city, rawFilmSlug, rawCinemaSlug = null) {
+  let film = null;
+  let cinema = null;
+  if (rawFilmSlug || rawCinemaSlug) {
+    const dataRes = await env.ASSETS.fetch(new Request(new URL(`/data/${city.id}.json`, request.url)));
+    if (dataRes.ok) {
+      const data = await dataRes.json();
+      if (rawCinemaSlug) cinema = findCinemaBySlug(data.cinemas, rawCinemaSlug);
+      if (rawFilmSlug) film = findFilmBySlug(data.films, rawFilmSlug);
+    }
+  }
+  if (rawCinemaSlug && !cinema) return env.ASSETS.fetch(request);
   const templateRequest = new Request(new URL("/", request.url), { method: "GET", headers: request.headers });
   // A city preview needs the whole template even on conditional or range requests.
   for (const key of ["if-none-match", "if-modified-since", "range"]) templateRequest.headers.delete(key);
   const template = await env.ASSETS.fetch(templateRequest);
   if (!template.ok) return template;
-  let film = null;
-  if (rawSlug) {
-    const data = await env.ASSETS.fetch(new Request(new URL(`/data/${city.id}.json`, request.url)));
-    if (data.ok) film = findFilmBySlug((await data.json()).films, rawSlug);
-  }
-  const meta = buildMeta({ city, film, filmSlugValue: filmSlug(film) });
+  const meta = buildMeta({ city, film, filmSlugValue: filmSlug(film), cinema });
   const html = injectMeta(await template.text(), meta);
   const headers = new Headers(template.headers);
   for (const key of ["etag", "content-length", "content-encoding", "last-modified", "accept-ranges"]) headers.delete(key);
@@ -150,6 +159,10 @@ export default {
         ? (Object.hasOwn(CITIES, cityId) ? CITIES[cityId] : null)
         : cityFromPath(pathname);
       if (city) return cityPage(request, env, city, url.searchParams.get("film"));
+      const cinemaRoute = cinemaRouteFromPath(pathname);
+      if (cinemaRoute) {
+        return cityPage(request, env, cinemaRoute.city, url.searchParams.get("film"), cinemaRoute.cinemaSlug);
+      }
     }
     return env.ASSETS.fetch(request);
   },

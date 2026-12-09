@@ -3,12 +3,16 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { load } from "cheerio";
 import { CITIES } from "../lib/cities.mjs";
-import { buildMeta, cityFromPath, filmSlug, findFilmBySlug, injectMeta } from "../lib/seo.mjs";
+import {
+  buildMeta, buildSitemapXml, cinemaRouteFromPath, cinemaSlug,
+  cityFromPath, filmSlug, findCinemaBySlug, findFilmBySlug, injectMeta,
+} from "../lib/seo.mjs";
 import worker from "../worker.mjs";
 
 const template = await readFile(new URL("../public/index.html", import.meta.url), "utf8");
 const origin = "https://cinesweep.com";
 const city = CITIES.melbourne;
+const cinema = { name: "Cinema Nova", suburb: "Carlton", tier: "indie", sessions: 290 };
 const film = {
   id: "the-fox", title: 'The Fox & "<Friends>"', letterboxdRating: 3.6,
   director: "Dario Russo", year: 2026, cinemas: ["Cameo Cinemas", "Cinema Nova", "Classic Cinemas"],
@@ -56,14 +60,52 @@ function checkPreview(html, meta) {
   }
 }
 
-test("city previews use the clean canonical and a summary card", () => {
+test("city previews use the clean canonical, summary card and WebApplication JSON-LD", () => {
   const meta = buildMeta({ city });
-  assert.deepEqual(meta, {
-    title: "cinesweep | Melbourne cinema screenings",
-    description: "Find independent and arthouse cinema screenings in Melbourne. Compare Letterboxd ratings, browse session times and book direct.",
-    canonical: origin + "/melbourne", ogImage: null, twitterCard: "summary",
-  });
-  checkPreview(injectMeta(template, meta), meta);
+  assert.equal(meta.title, "cinesweep | Melbourne cinema screenings");
+  assert.equal(meta.description, "Find independent and arthouse cinema screenings in Melbourne. Compare Letterboxd ratings, browse session times and book direct.");
+  assert.equal(meta.canonical, origin + "/melbourne");
+  assert.equal(meta.ogImage, null);
+  assert.equal(meta.twitterCard, "summary");
+  assert.equal(meta.jsonLd["@type"], "WebApplication");
+  assert.equal(meta.jsonLd.url, origin + "/melbourne");
+  const html = injectMeta(template, meta);
+  checkPreview(html, meta);
+  const $ = load(html);
+  const parsed = JSON.parse($('head script[type="application/ld+json"]').text());
+  assert.equal(parsed["@type"], "WebApplication");
+  assert.equal(parsed.areaServed.name, "Melbourne");
+});
+
+test("cinema previews render title, canonical, MovieTheater JSON-LD and worker route", async () => {
+  assert.equal(cinemaSlug(cinema), "cinema-nova");
+  assert.equal(findCinemaBySlug([cinema], "cinema-nova"), cinema);
+  assert.deepEqual(cinemaRouteFromPath("/melbourne/cinema-nova/"), { city, cinemaSlug: "cinema-nova" });
+  assert.equal(cinemaRouteFromPath("/melbourne"), null);
+
+  const meta = buildMeta({ city, cinema });
+  assert.equal(meta.title, "Cinema Nova Melbourne screenings & Letterboxd ratings | cinesweep");
+  assert.equal(meta.canonical, origin + "/melbourne/cinema-nova");
+  assert.equal(meta.jsonLd["@type"], "MovieTheater");
+  assert.equal(meta.jsonLd.name, "Cinema Nova");
+  assert.equal(meta.jsonLd.address.addressLocality, "Carlton");
+
+  const env = { ASSETS: { fetch: req => assets(new URL(req.url).pathname) } };
+  const res = await worker.fetch(new Request(origin + "/melbourne/cinema-nova"), env);
+  assert.equal(res.status, 200);
+  const html = await res.text();
+  checkPreview(html, meta);
+  const $ = load(html);
+  const parsed = JSON.parse($('head script[type="application/ld+json"]').text());
+  assert.equal(parsed["@type"], "MovieTheater");
+  assert.equal(parsed.url, origin + "/melbourne/cinema-nova");
+
+  const missing = await worker.fetch(new Request(origin + "/melbourne/no-such-cinema"), env);
+  assert.equal(missing.status, 404);
+
+  const xml = buildSitemapXml({ melbourne: [cinema] });
+  assert.ok(xml.includes("<loc>https://cinesweep.com/melbourne</loc>"));
+  assert.ok(xml.includes("<loc>https://cinesweep.com/melbourne/cinema-nova</loc>"));
 });
 
 test("film previews escape titles and poster URLs and describe the listed cinemas", () => {
@@ -81,7 +123,7 @@ test("film previews escape titles and poster URLs and describe the listed cinema
 
 function assets(path) {
   if (path === "/") return new Response(template);
-  if (path === "/data/melbourne.json") return Response.json({ films: [film] });
+  if (path === "/data/melbourne.json") return Response.json({ films: [film], cinemas: [cinema] });
   return new Response(null, { status: 404 });
 }
 

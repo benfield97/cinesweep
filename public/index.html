@@ -1024,6 +1024,10 @@
       return String(typeof filmOrId === "string" ? filmOrId : filmOrId?.id || "").toLowerCase().replace(/::/g, "-").replace(/[^a-z0-9-]+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
     }
 
+    function cinemaSlug(name) {
+      return String(name || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
+    }
+
     function findFilmBySlug(films, rawSlug) {
       const norm = filmSlug(rawSlug);
       if (!norm) return null;
@@ -1261,6 +1265,7 @@
       state.date = "all";
       state.sort = "rating";
       state.cinemas.clear();
+      leaveCinemaUrl();
       state.nearMe = false;
       clearTimeout(searchTimer);
       trackFilter("reset", "all");
@@ -1663,6 +1668,7 @@
     $("clearCinemas").addEventListener("click", () => {
       if (!state.cinemas.size) return;
       state.cinemas.clear();
+      leaveCinemaUrl();
       trackFilter("cinema", "all");
       syncControls();
       render();
@@ -1674,6 +1680,10 @@
       const name = btn.dataset.cinema;
       if (state.cinemas.has(name)) state.cinemas.delete(name);
       else state.cinemas.add(name);
+      const routeSlug = routeFromPath().cinemaSlug;
+      if (routeSlug && (state.cinemas.size !== 1 || cinemaSlug([...state.cinemas][0]) !== routeSlug)) {
+        leaveCinemaUrl();
+      }
       trackFilter("cinema", [...state.cinemas].sort().join(", ") || "all");
       syncControls();
       render();
@@ -1774,9 +1784,15 @@
       render();
     }
 
+    function routeFromPath() {
+      const parts = location.pathname.replace(/^\/+|\/+$/g, "").split("/").filter(Boolean);
+      const seg = parts[0]?.toLowerCase();
+      if (!Object.hasOwn(cities, seg)) return { city: null, cinemaSlug: null };
+      return { city: seg, cinemaSlug: parts.length === 2 ? cinemaSlug(parts[1]) : null };
+    }
+
     function cityFromPath() {
-      const seg = location.pathname.replace(/^\/+|\/+$/g, "").toLowerCase();
-      return Object.hasOwn(cities, seg) ? seg : null;
+      return routeFromPath().city;
     }
 
     function syncCityUrl(slug, filmSlugValue) {
@@ -1786,6 +1802,12 @@
       if (filmSlugValue) url.searchParams.set("film", filmSlugValue);
       else if (filmSlugValue === null) url.searchParams.delete("film");
       history.replaceState(history.state, "", url);
+    }
+
+    function leaveCinemaUrl() {
+      if (!state.city || !routeFromPath().cinemaSlug) return;
+      syncCityUrl(state.city, activeFilm ? filmSlug(activeFilm) : null);
+      if (state.data && !activeFilm) document.title = `cinesweep | ${cityMeta().name} cinema screenings`;
     }
 
     async function initialCity() {
@@ -1826,15 +1848,30 @@
         state.data = data;
         state.date = "all";
         state.cinemas.clear();
+        const route = routeFromPath();
+        let matchedCinema = null;
+        if (!userSelected && route.city === slug && route.cinemaSlug) {
+          matchedCinema = (data.cinemas || []).find((c) => cinemaSlug(c.name) === route.cinemaSlug) || null;
+          if (matchedCinema) state.cinemas.add(matchedCinema.name);
+        }
         if (userSelected) {
           const film = findFilmBySlug(data.films, url.searchParams.get("film"));
           syncCityUrl(slug, film ? filmSlug(film) : null);
           try { localStorage.setItem("cinesweep_city", slug); } catch { /* Storage is optional. */ }
           trackFilter("city", slug);
-        } else if (url.searchParams.has("city") || url.pathname === "/" || (cityFromPath() && url.pathname !== `/${slug}`)) {
+        } else if (matchedCinema) {
+          const canonicalPath = `/${slug}/${cinemaSlug(matchedCinema.name)}`;
+          if (url.pathname !== canonicalPath || url.searchParams.has("city")) {
+            url.pathname = canonicalPath;
+            url.searchParams.delete("city");
+            history.replaceState(history.state, "", url);
+          }
+        } else if (url.searchParams.has("city") || url.pathname === "/" || (route.city && url.pathname !== `/${slug}`)) {
           syncCityUrl(slug, undefined);
         }
-        document.title = `cinesweep | ${cityMeta().name} cinema screenings`;
+        document.title = matchedCinema
+          ? `${matchedCinema.name} ${cityMeta().name} screenings & Letterboxd ratings | cinesweep`
+          : `cinesweep | ${cityMeta().name} cinema screenings`;
         for (const button of $("cityStrip").children) {
           const active = button.dataset.city === slug;
           button.classList.toggle("active", active);
