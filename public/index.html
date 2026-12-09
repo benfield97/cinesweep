@@ -991,13 +991,30 @@
       trackEvent("filter_change", { filterType, filterValue });
     }
 
-    function trackPageView() {
-      let referrer = "";
+    const initialSource = (() => {
       try {
-        const url = new URL(document.referrer);
-        referrer = url.origin + url.pathname;
+        const url = new URL(location.href);
+        const src = (url.searchParams.get("src") || url.searchParams.get("utm_source") || "").trim().slice(0, 60);
+        if (src) {
+          url.searchParams.delete("src");
+          url.searchParams.delete("utm_source");
+          history.replaceState(history.state, "", url);
+        }
+        return src;
       } catch {
-        // Direct visit.
+        return "";
+      }
+    })();
+
+    function trackPageView() {
+      let referrer = initialSource ? `src:${initialSource}` : "";
+      if (!referrer) {
+        try {
+          const url = new URL(document.referrer);
+          referrer = url.origin + url.pathname;
+        } catch {
+          // Direct visit.
+        }
       }
       const extra = innerWidth < 720 ? "narrow" : innerWidth < 1200 ? "medium" : "wide";
       trackEvent("page_view", { referrer, extra });
