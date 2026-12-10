@@ -4,6 +4,7 @@ import { CITIES, CITY_IDS } from "./lib/cities.mjs";
 import { cleanFilmTitle, stripStudioPrefix, filmKey, cityToday, directorNames, isRepertoryScreening } from "./lib/utils.mjs";
 import { enrichFilms, splitDoubleBills } from "./lib/film-lookup.mjs";
 import { enrichCinemaCoords } from "./lib/cinema-coords.mjs";
+import { priceForSession } from "./lib/cinema-prices.mjs";
 import { buildSitemapXml } from "./lib/seo.mjs";
 
 // Existing Melbourne core scrapers (default city = "melbourne")
@@ -266,6 +267,8 @@ function finalizeCityPayload(cityId, rawFilms, sourceStats, startedAt) {
     f.sessions.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
     dedupedSessionCount += f.sessions.length;
     for (const s of f.sessions) {
+      const price = priceForSession(s.cinema, s.date, s.time, s.tags);
+      if (price !== null) s.price = price;
       if (!cinemaMeta.has(s.cinema)) {
         cinemaMeta.set(s.cinema, {
           name: s.cinema,

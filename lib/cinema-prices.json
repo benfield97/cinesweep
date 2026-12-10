@@ -1,0 +1,302 @@
+{
+  "chains": {
+    "hoyts": {
+      "adult": 26,
+      "cheapDays": ["tue"],
+      "cheapPrice": 13.5,
+      "formats": {
+        "Xtremescreen": 30,
+        "D-BOX": 34,
+        "ScreenX": 33,
+        "IMAX": 33
+      },
+      "sourceUrl": "https://www.hoyts.com.au"
+    },
+    "event": {
+      "adult": 22,
+      "cheapDays": ["tue"],
+      "cheapPrice": 11,
+      "formats": {
+        "Vmax": 25,
+        "IMAX": 38
+      },
+      "sourceUrl": "https://www.eventcinemas.com.au"
+    },
+    "village": {
+      "adult": 23,
+      "cheapDays": ["tue"],
+      "cheapPrice": 11.5,
+      "formats": {
+        "Vmax": 28,
+        "Gold Class": 42
+      },
+      "sourceUrl": "https://villagecinemas.com.au"
+    },
+    "reading": {
+      "adult": 19,
+      "cheapDays": ["tue"],
+      "cheapPrice": 12,
+      "formats": {
+        "TitanLuxe": 23,
+        "Titan XC": 23
+      },
+      "sourceUrl": "https://readingcinemas.com.au"
+    },
+    "palace": {
+      "adult": 23,
+      "cheapDays": ["mon", "tue"],
+      "cheapPrice": 12,
+      "formats": {},
+      "sourceUrl": "https://www.palacecinemas.com.au"
+    },
+    "dendy": {
+      "adult": null,
+      "cheapDays": ["tue"],
+      "cheapPrice": 12,
+      "formats": {
+        "IMAX": 20.5
+      },
+      "sourceUrl": "https://www.dendy.com.au"
+    },
+    "lido_group": {
+      "adult": 27.5,
+      "cheapDays": ["tue"],
+      "cheapPrice": 12,
+      "formats": {},
+      "sourceUrl": "https://www.lidocinemas.com.au"
+    },
+    "luna": {
+      "adult": 23.5,
+      "cheapDays": ["wed"],
+      "cheapPrice": 15,
+      "cheapAfterTime": "18:00",
+      "cheapAfterPrice": 17,
+      "formats": {},
+      "sourceUrl": "https://www.lunapalace.com.au"
+    },
+    "wallis": {
+      "adult": 23,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {
+        "3D": 25.5
+      },
+      "sourceUrl": "https://www.wallis.com.au"
+    },
+    "united": {
+      "adult": 22,
+      "cheapDays": ["tue"],
+      "cheapPrice": 13,
+      "formats": {},
+      "sourceUrl": "https://www.unitedcinemas.com.au"
+    },
+    "cineplex": {
+      "adult": 10,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.cineplex.com.au"
+    },
+    "limelight": {
+      "adult": null,
+      "cheapDays": ["tue"],
+      "cheapPrice": 10,
+      "formats": {},
+      "sourceUrl": "https://limelightcinemas.com.au"
+    },
+    "moonlight": {
+      "adult": 27.5,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.moonlight.com.au"
+    },
+    "five_star": {
+      "adult": 22,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {
+        "3D": 24
+      },
+      "sourceUrl": "https://www.fivestarcinemas.com.au"
+    },
+    "telethon": {
+      "adult": 14,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://communitycinemas.com.au"
+    }
+  },
+  "cinemas": {
+    "Cinema Nova": {
+      "adult": 25.5,
+      "cheapDays": ["mon"],
+      "cheapPrice": 8,
+      "cheapAfterTime": "16:00",
+      "cheapAfterPrice": 11,
+      "formats": {},
+      "sourceUrl": "https://www.cinemanova.com.au"
+    },
+    "The Astor Theatre": {
+      "adult": 25,
+      "cheapDays": ["mon", "thu"],
+      "cheapPrice": 23,
+      "formats": {
+        "Double Feature": 25
+      },
+      "sourceUrl": "https://www.astortheatre.net.au"
+    },
+    "ACMI": {
+      "adult": 20,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.acmi.net.au"
+    },
+    "IMAX Melbourne": {
+      "adult": 42,
+      "cheapDays": ["tue"],
+      "cheapPrice": 23,
+      "formats": {
+        "70mm": 47
+      },
+      "sourceUrl": "https://imaxmelbourne.com.au"
+    },
+    "Sun Theatre": {
+      "adult": 23,
+      "cheapDays": ["mon", "tue"],
+      "cheapPrice": 14,
+      "formats": {},
+      "sourceUrl": "https://www.suntheatre.com.au"
+    },
+    "Eclipse Cinema": {
+      "adult": 18,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://eclipse-cinema.com.au"
+    },
+    "Thornbury Picture House": {
+      "adult": 23,
+      "cheapDays": ["wed"],
+      "cheapPrice": 14.5,
+      "formats": {},
+      "sourceUrl": "https://www.thornburypicturehouse.com.au"
+    },
+    "FOMO Cinemas": {
+      "adult": 25,
+      "cheapDays": ["tue"],
+      "cheapPrice": 10,
+      "formats": {},
+      "sourceUrl": "https://www.fomocinemas.com.au"
+    },
+    "Metro Cinemas Boronia": {
+      "adult": 13.5,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.metroboronia.com.au"
+    },
+    "Dromana Drive-In": {
+      "adult": 19,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.dromanadrivein.com.au"
+    },
+    "Fed Square Outdoor Cinema": {
+      "adult": 0,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://fedsquare.com"
+    },
+    "Golden Age Cinema & Bar": {
+      "adult": 25.5,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.ourgoldenage.com.au"
+    },
+    "Hayden Orpheum Picture Palace": {
+      "adult": 28.5,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.orpheum.com.au"
+    },
+    "Art Gallery of NSW": {
+      "adult": 0,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.artgallery.nsw.gov.au"
+    },
+    "GOMA Australian Cinémathèque": {
+      "adult": 0,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.qagoma.qld.gov.au"
+    },
+    "The Revival House": {
+      "adult": 20,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.oztix.com.au"
+    },
+    "UWA Somerville Auditorium": {
+      "adult": 25,
+      "cheapDays": ["tue"],
+      "cheapPrice": 12.5,
+      "formats": {},
+      "sourceUrl": "https://www.perthfestival.com.au"
+    },
+    "Windsor Cinema, Nedlands": {
+      "adult": 23.5,
+      "cheapDays": ["tue"],
+      "cheapPrice": 15,
+      "cheapAfterTime": "18:00",
+      "cheapAfterPrice": 17,
+      "formats": {},
+      "sourceUrl": "https://www.lunapalace.com.au"
+    },
+    "Capri Theatre": {
+      "adult": 18,
+      "cheapDays": ["tue"],
+      "cheapPrice": 11,
+      "formats": {},
+      "sourceUrl": "https://capri.org.au"
+    },
+    "The Mercury": {
+      "adult": 19,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.themercury.org.au"
+    },
+    "Odeon Star Semaphore": {
+      "adult": 12,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.odeonstar.com.au"
+    },
+    "NFSA Arc Cinema": {
+      "adult": 18,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.nfsa.gov.au"
+    },
+    "Deckchair Cinema": {
+      "adult": 20,
+      "cheapDays": [],
+      "cheapPrice": null,
+      "formats": {},
+      "sourceUrl": "https://www.deckchaircinema.com"
+    }
+  }
+}

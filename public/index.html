@@ -774,6 +774,18 @@
     .sheet-cin-name small { display: block; color: var(--ink-2); font-weight: 400; }
     .sheet-times { display: flex; flex-wrap: wrap; gap: 6px; }
 
+    .price-note {
+      margin: 16px 0 0;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-3);
+    }
+    .time-price {
+      opacity: 0.7;
+      margin-left: 5px;
+      font-weight: 400;
+    }
+
     @media (min-width: 900px) {
       .sheet-bar-inner, .sheet-body { width: calc(100% - 96px); }
       .sheet-body {
@@ -910,6 +922,7 @@
         <div class="seg" id="sortSeg" role="group" aria-label="Sort by">
           <button data-sort="rating" data-default class="active">Rating</button>
           <button data-sort="time">Time</button>
+          <button data-sort="price">Price</button>
         </div>
       </div>
     </div>
@@ -1196,19 +1209,39 @@
 
     const lbDotsSvg = `<svg class="lb-dots" viewBox="0 0 18 6" aria-hidden="true"><circle cx="3" cy="3" r="2.6" fill="#ff8000"/><circle cx="9" cy="3" r="2.6" fill="#00e054"/><circle cx="15" cy="3" r="2.6" fill="#40bcf4"/></svg>`;
 
+    function fmtPrice(p) {
+      if (p === 0) return "Free";
+      return `~$${Number.isInteger(p) ? p : p.toFixed(2)}`;
+    }
+
+    function minSessionPrice(sessions) {
+      let min = Infinity;
+      for (const s of sessions) {
+        if (typeof s.price === "number" && s.price < min) min = s.price;
+      }
+      return min === Infinity ? null : min;
+    }
+
     function renderCard(f, daySessions) {
-      const primary = daySessions[0];
+      const prices = daySessions.map((s) => s.price).filter((p) => typeof p === "number");
+      const minP = prices.length ? Math.min(...prices) : null;
+      const maxP = prices.length ? Math.max(...prices) : null;
+      const primary =
+        state.sort === "price" && minP !== null
+          ? daySessions.find((s) => s.price === minP) || daySessions[0]
+          : daySessions[0];
       const uniqueCins = [...new Set(daySessions.map((s) => s.cinema))];
       const timesText = daySessions
         .slice(0, 2)
         .map((s) => fmtTime(s.time))
         .join(", ") + (daySessions.length > 2 ? ` +${daySessions.length - 2}` : "");
+      const priceSuffix = minP !== null ? ` · ${maxP > minP ? "from " : ""}${fmtPrice(minP)}` : "";
       const cinLine =
         state.sort === "time"
-          ? `${timesText} · ${primary.cinema}${uniqueCins.length > 1 ? ` +${uniqueCins.length - 1}` : ""}`
+          ? `${timesText} · ${primary.cinema}${uniqueCins.length > 1 ? ` +${uniqueCins.length - 1}` : ""}${priceSuffix}`
           : uniqueCins.length === 1
-          ? `${primary.cinema} · ${timesText}`
-          : `${primary.cinema} +${uniqueCins.length - 1} · ${fmtTime(primary.time)}`;
+          ? `${primary.cinema} · ${timesText}${priceSuffix}`
+          : `${primary.cinema} +${uniqueCins.length - 1} · ${fmtTime(primary.time)}${priceSuffix}`;
 
       const fallbackHtml = `<div class="poster-fallback">
              <span class="pf-year">${esc(f.year || cityMeta().state)}</span>
@@ -1312,6 +1345,12 @@
             const ta = a.sessions[0].time;
             const tb = b.sessions[0].time;
             if (ta !== tb) return ta.localeCompare(tb);
+            return (b.film.letterboxdRating ?? -1) - (a.film.letterboxdRating ?? -1);
+          }
+          if (state.sort === "price") {
+            const pa = minSessionPrice(a.sessions) ?? 9999;
+            const pb = minSessionPrice(b.sessions) ?? 9999;
+            if (pa !== pb) return pa - pb;
             return (b.film.letterboxdRating ?? -1) - (a.film.letterboxdRating ?? -1);
           }
           const ra = a.film.letterboxdRating ?? -1;
@@ -1445,24 +1484,36 @@
           : "";
 
       const today = cityToday(cityMeta().timeZone);
+      const anyPriced = sess.some((s) => typeof s.price === "number");
       const sessionsHtml = [...byDay.entries()]
         .sort(([a], [b]) => a.localeCompare(b))
         .map(([d, cmap]) => {
           const p = dayParts(d, today);
-          const rows = [...cmap.entries()]
-            .map(
-              ([cin, { suburb, list }]) => `
+          const entries = [...cmap.entries()].sort(([, a], [, b]) => {
+            const pa = minSessionPrice(a.list) ?? 9999;
+            const pb = minSessionPrice(b.list) ?? 9999;
+            return pa - pb;
+          });
+          const rows = entries
+            .map(([cin, { suburb, list }]) => {
+              const ps = list.map((s) => s.price).filter((v) => typeof v === "number");
+              const lo = ps.length ? Math.min(...ps) : null;
+              const hi = ps.length ? Math.max(...ps) : null;
+              const mixed = lo !== null && hi > lo;
+              const priceLabel = lo === null ? "" : mixed ? `${fmtPrice(lo)} to ${fmtPrice(hi)}` : fmtPrice(lo);
+              const subMeta = [suburb, priceLabel].filter(Boolean).join(" · ");
+              return `
               <div class="sheet-cin-row">
-                <div class="sheet-cin-name">${esc(cin)}<small>${esc(suburb)}</small></div>
+                <div class="sheet-cin-name">${esc(cin)}<small>${esc(subMeta)}</small></div>
                 <div class="sheet-times">
-                  ${list.map((s) => `<a class="time-btn" data-cinema="${esc(cin)}" data-date="${esc(d)}" data-time="${esc(s.time)}" href="${esc(s.bookingUrl)}" target="_blank" rel="noopener">${fmtTime(s.time)}</a>`).join("")}
+                  ${list.map((s) => `<a class="time-btn" data-cinema="${esc(cin)}" data-date="${esc(d)}" data-time="${esc(s.time)}" href="${esc(s.bookingUrl)}" target="_blank" rel="noopener">${fmtTime(s.time)}${mixed && typeof s.price === "number" ? `<span class="time-price">${fmtPrice(s.price)}</span>` : ""}</a>`).join("")}
                 </div>
-              </div>`
-            )
+              </div>`;
+            })
             .join("");
           return `<div class="sheet-day"><h3 class="sheet-day-title">${p.full}</h3>${rows}</div>`;
         })
-        .join("");
+        .join("") + (anyPriced ? `<p class="price-note">Prices are estimated standard adult fares (incl. cheap days &amp; special formats).</p>` : "");
 
       const trailerId = f.trailerEmbed?.match(/(?:embed\/|[?&]v=)([A-Za-z0-9_-]{11})(?=[?&#/]|$)/)?.[1];
       const aboutHtml =
