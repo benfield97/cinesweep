@@ -1,7 +1,7 @@
 {
   "name": "cinesweep",
   "version": "1.0.0",
-  "description": "Find independent and arthouse cinema screenings across all eight Australian capitals with Letterboxd ratings.",
+  "description": "Find independent and arthouse cinema screenings across all eight Australian capitals and Wollongong with Letterboxd ratings.",
   "main": "index.js",
   "scripts": {
     "test": "node --test test/*.test.mjs",
@@ -9,7 +9,11 @@
     "start": "node server.mjs",
     "deploy": "npx wrangler deploy",
     "preview": "wrangler dev",
-    "stats": "node scripts/stats.mjs"
+    "stats": "node scripts/stats.mjs",
+    "seo:audit": "node scripts/seo-audit.mjs",
+    "seo:scorecard": "node scripts/seo-scorecard.mjs",
+    "seo:gate": "npm test && node scripts/seo-audit.mjs",
+    "seo:deploy": "npm test && ./node_modules/.bin/wrangler deploy && node scripts/seo-audit.mjs"
   },
   "keywords": [],
   "author": "",

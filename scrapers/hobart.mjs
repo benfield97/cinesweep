@@ -1,7 +1,7 @@
 import { load } from "cheerio";
 import { page, request, session, inWindow } from "../lib/cinema-listings.mjs";
 import { village } from "../lib/village-listings.mjs";
-import { cityToday, parseTimeTo24h, mapLimit } from "../lib/utils.mjs";
+import { cityToday, parseTimeTo24h, mapLimitSettled } from "../lib/utils.mjs";
 
 const tz = "Australia/Hobart";
 async function stateCinema() {
@@ -34,7 +34,7 @@ async function rewind() {
   const base = "https://www.rewindcinema.net/";
   const $ = await page(base + "?view=movie");
   const movies = [...new Set($('a[href*="/movie/"]').map((_,e)=>e.attribs.href).get())];
-  const batches = await mapLimit(movies,3,async bookingUrl=>{
+  const batches = await mapLimitSettled(movies,3,async bookingUrl=>{
     const film = await page(bookingUrl);
     const maps = film('a[href*="/maps/place/"]').map((_,e)=>e.attribs.href).get().join(" ");
     const hub = maps.includes("Kingborough+Community+Hub");

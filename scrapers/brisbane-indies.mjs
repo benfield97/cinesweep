@@ -1,4 +1,4 @@
-import { mapLimit, parseTimeTo24h } from "../lib/utils.mjs";
+import { mapLimit, mapLimitSettled, parseTimeTo24h } from "../lib/utils.mjs";
 import { page, read, upcoming, veeziListings } from "../lib/brisbane-darwin-feeds.mjs";
 
 const zone = "Australia/Brisbane";
@@ -26,7 +26,7 @@ async function cineplexVenue([slug, cinema, suburb]) {
   const settings = html.match(/loadMovieSessionGrid\(movies,\s*(\d+),\s*(true|false)/);
   if (!settings) throw new Error(`Missing Cineplex session grid for ${slug}`);
   const films = [...html.matchAll(/movies\.push\("(\d+)"\)/g)];
-  return (await mapLimit(films, 3, async ([, filmId]) => {
+  return (await mapLimitSettled(films, 3, async ([, filmId]) => {
     const $ = await page(`${cineplex}/MovieSessions/MovieSessionGrid/${filmId}/${settings[1]}/${settings[2]}`);
     return $(".time-list a[href^='/booking/']").toArray().map(el => {
       const link = $(el);
@@ -63,7 +63,7 @@ async function gomaListings() {
   const home = await page(goma + "/cinema/");
   const section = home("section").filter((_, el) => /Current & Upcoming Programs/.test(home(el).find("h2,h3,h1").first().text()));
   const programs = new Set(section.find('a[href*="/cinema/program/"]').map((_, el) => new URL(home(el).attr("href"), goma).href).get());
-  const pages = [home, ...await mapLimit([...programs], 3, url => page(url))];
+  const pages = [home, ...await mapLimitSettled([...programs], 3, url => page(url))];
   const rows = pages.flatMap($ => $("li.card").toArray().flatMap(el => {
     const card = $(el), link = card.find('header a[href*="/cinema/screening/"]').first();
     if (!link.length || /Event Ended|Cancelled/i.test(card.find(".card__admission").text())) return [];
@@ -82,7 +82,7 @@ async function gomaListings() {
     }];
   }));
   const urls = [...new Set(rows.map(row => row.screeningUrl))];
-  const directors = await mapLimit(urls, 3, async url => {
+  const directors = await mapLimitSettled(urls, 3, async url => {
     const $ = await page(url);
     const label = $("main strong").filter((_, el) => $(el).text().trim() === "Director:").first();
     return label.parent().text().trim().replace(/^Director:\s*/, "").trim() || null;

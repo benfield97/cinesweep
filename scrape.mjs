@@ -2,74 +2,77 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { CITIES, CITY_IDS } from "./lib/cities.mjs";
 import { cleanFilmTitle, stripStudioPrefix, filmKey, cityToday, directorNames, isRepertoryScreening } from "./lib/utils.mjs";
-import { enrichFilms, splitDoubleBills } from "./lib/film-lookup.mjs";
+import { enrichFilms, splitDoubleBills, timeBills } from "./lib/film-lookup.mjs";
 import { enrichCinemaCoords } from "./lib/cinema-coords.mjs";
 import { priceForSession } from "./lib/cinema-prices.mjs";
 import { buildSitemapXml } from "./lib/seo.mjs";
 
 // Existing Melbourne core scrapers (default city = "melbourne")
-import * as astor from "./scrapers/astor.mjs";
-import * as thornbury from "./scrapers/thornbury.mjs";
-import * as eclipse from "./scrapers/eclipse.mjs";
-import * as sun from "./scrapers/sun.mjs";
-import * as movingstory from "./scrapers/movingstory.mjs";
-import * as nova from "./scrapers/nova.mjs";
-import * as acmi from "./scrapers/acmi.mjs";
+import { scrape as astor } from "./scrapers/astor.mjs";
+import { brunswick, thornbury } from "./scrapers/picture-houses.mjs";
+import { scrape as eclipse } from "./scrapers/eclipse.mjs";
+import { scrape as sun } from "./scrapers/sun.mjs";
+import { scrape as movingstory } from "./scrapers/movingstory.mjs";
+import { scrape as nova } from "./scrapers/nova.mjs";
+import { scrape as acmi } from "./scrapers/acmi.mjs";
 
 // New Australia-wide & regional scrapers
-import * as palaceAu from "./scrapers/palace-au.mjs";
-import * as dendy from "./scrapers/dendy.mjs";
-import * as hoytsAu from "./scrapers/hoyts-au.mjs";
-import * as readingAu from "./scrapers/reading-au.mjs";
-import * as eventAu from "./scrapers/event-au.mjs";
-import * as melbourneExtras from "./scrapers/melbourne-extras.mjs";
-import * as sydneyIndies from "./scrapers/sydney-indies.mjs";
-import * as canberraIndies from "./scrapers/canberra-indies.mjs";
-import * as brisbaneIndies from "./scrapers/brisbane-indies.mjs";
-import * as perthIndies from "./scrapers/perth-indies.mjs";
-import * as adelaideIndies from "./scrapers/adelaide-indies.mjs";
-import * as hobart from "./scrapers/hobart.mjs";
-import * as darwin from "./scrapers/darwin.mjs";
+import { scrape as palaceAu } from "./scrapers/palace-au.mjs";
+import { scrape as dendy } from "./scrapers/dendy.mjs";
+import { scrape as hoytsAu } from "./scrapers/hoyts-au.mjs";
+import { scrape as readingAu } from "./scrapers/reading-au.mjs";
+import { scrape as eventAu } from "./scrapers/event-au.mjs";
+import { scrape as melbourneExtras } from "./scrapers/melbourne-extras.mjs";
+import { scrape as sydneyIndies } from "./scrapers/sydney-indies.mjs";
+import { scrape as canberraIndies } from "./scrapers/canberra-indies.mjs";
+import { scrape as brisbaneIndies } from "./scrapers/brisbane-indies.mjs";
+import { scrape as perthIndies } from "./scrapers/perth-indies.mjs";
+import { scrape as adelaideIndies } from "./scrapers/adelaide-indies.mjs";
+import { scrape as hobart } from "./scrapers/hobart.mjs";
+import { scrape as gala } from "./scrapers/gala.mjs";
+import { scrape as darwin } from "./scrapers/darwin.mjs";
 
 const SCRAPERS = [
   // Multi-city national chains (arthouse / boutique)
-  { name: "Palace Cinemas AU", mod: palaceAu },
-  { name: "Dendy Cinemas AU", mod: dendy },
+  { name: "Palace Cinemas AU", scrape: palaceAu },
+  { name: "Dendy Cinemas AU", scrape: dendy },
 
   // Multi-city national chains (major chains, tagged tier: "chain")
-  { name: "HOYTS Cinemas AU", mod: hoytsAu },
-  { name: "Reading Cinemas AU", mod: readingAu },
-  { name: "Event / BCC Cinemas AU", mod: eventAu },
+  { name: "HOYTS Cinemas AU", scrape: hoytsAu },
+  { name: "Reading Cinemas AU", scrape: readingAu },
+  { name: "Event / BCC Cinemas AU", scrape: eventAu },
 
   // Melbourne core + extras
-  { name: "The Astor Theatre", mod: astor, defaultCity: "melbourne" },
-  { name: "Thornbury Picture House", mod: thornbury, defaultCity: "melbourne" },
-  { name: "Eclipse Cinema", mod: eclipse, defaultCity: "melbourne" },
-  { name: "Sun Theatre", mod: sun, defaultCity: "melbourne" },
-  { name: "Lido / Classic / Cameo", mod: movingstory, defaultCity: "melbourne" },
-  { name: "Cinema Nova", mod: nova, defaultCity: "melbourne" },
-  { name: "ACMI", mod: acmi, defaultCity: "melbourne" },
-  { name: "Melbourne Extras", mod: melbourneExtras, defaultCity: "melbourne" },
+  { name: "The Astor Theatre", scrape: astor, defaultCity: "melbourne" },
+  { name: "Brunswick Picture House", scrape: brunswick, defaultCity: "melbourne" },
+  { name: "Thornbury Picture House", scrape: thornbury, defaultCity: "melbourne" },
+  { name: "Eclipse Cinema", scrape: eclipse, defaultCity: "melbourne" },
+  { name: "Sun Theatre", scrape: sun, defaultCity: "melbourne" },
+  { name: "Lido / Classic / Cameo", scrape: movingstory, defaultCity: "melbourne" },
+  { name: "Cinema Nova", scrape: nova, defaultCity: "melbourne" },
+  { name: "ACMI", scrape: acmi, defaultCity: "melbourne" },
+  { name: "Melbourne Extras", scrape: melbourneExtras, defaultCity: "melbourne" },
 
   // Regional city indies
-  { name: "Sydney Indies", mod: sydneyIndies, defaultCity: "sydney" },
-  { name: "Canberra Indies", mod: canberraIndies, defaultCity: "canberra" },
-  { name: "Brisbane Indies", mod: brisbaneIndies, defaultCity: "brisbane" },
-  { name: "Perth Indies", mod: perthIndies, defaultCity: "perth" },
-  { name: "Adelaide Indies", mod: adelaideIndies, defaultCity: "adelaide" },
-  { name: "Hobart Cinemas", mod: hobart, defaultCity: "hobart" },
-  { name: "Darwin Cinemas", mod: darwin, defaultCity: "darwin" },
+  { name: "Sydney Indies", scrape: sydneyIndies, defaultCity: "sydney" },
+  { name: "Canberra Indies", scrape: canberraIndies, defaultCity: "canberra" },
+  { name: "Brisbane Indies", scrape: brisbaneIndies, defaultCity: "brisbane" },
+  { name: "Perth Indies", scrape: perthIndies, defaultCity: "perth" },
+  { name: "Adelaide Indies", scrape: adelaideIndies, defaultCity: "adelaide" },
+  { name: "Hobart Cinemas", scrape: hobart, defaultCity: "hobart" },
+  { name: "Gala Cinema", scrape: gala, defaultCity: "wollongong" },
+  { name: "Darwin Cinemas", scrape: darwin, defaultCity: "darwin" },
 ];
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
-const TIME_RE = /^\d{2}:\d{2}$/;
+const TIME_RE = /^(?:[01]\d|2[0-3]):[0-5]\d$/;
 
-function validateSession(s, defaultCity) {
+export function validateSession(s, defaultCity) {
   const city = (s.city || defaultCity || "").toLowerCase().trim();
   if (!city) return { ok: false, reason: "missing city" };
   if (!s.cinema || !String(s.cinema).trim()) return { ok: false, reason: "missing cinema" };
   if (!s.rawTitle || !String(s.rawTitle).trim()) return { ok: false, reason: "missing rawTitle" };
-  if (!DATE_RE.test(String(s.date || ""))) return { ok: false, reason: `bad date: ${s.date}` };
+  if (!DATE_RE.test(s.date) || new Date(s.date).toJSON()?.slice(0, 10) !== s.date) return { ok: false, reason: `bad date: ${s.date}` };
   if (!TIME_RE.test(String(s.time || ""))) return { ok: false, reason: `bad time: ${s.time}` };
   if (!s.bookingUrl || !/^https?:\/\//i.test(String(s.bookingUrl))) {
     return { ok: false, reason: `bad bookingUrl: ${s.bookingUrl}` };
@@ -93,6 +96,9 @@ function preferUnprefixedTitle(film, title) {
 }
 
 export function buildCityFilms(citySessions) {
+  // Keep the Astor programme once, including every film covered by its Palace ticket.
+  const tickets = new Set(citySessions.map(s => s.palaceTicket).filter(Boolean));
+  citySessions = citySessions.filter(s => !tickets.has(s.bookingUrl));
   const filmMap = new Map();
   const seenSessions = new Set();
 
@@ -131,6 +137,9 @@ export function buildCityFilms(citySessions) {
         letterboxdRating: null,
         letterboxdRatingsCount: 0,
         letterboxdUrl: null,
+        tmdbRating: null,
+        tmdbRatingsCount: 0,
+        tmdbUrl: null,
         tags: new Set(),
         cinemas: new Set(),
         sessions: [],
@@ -156,6 +165,7 @@ export function buildCityFilms(citySessions) {
         suburb: s.suburb,
         date: s.date,
         time: s.time,
+        ...(s.bill && { bill: s.bill }),
         bookingUrl: s.bookingUrl,
         tags: sessionTags,
       });
@@ -227,6 +237,11 @@ export function mergeCityFilms(rawFilms) {
         target.letterboxdRating = f.letterboxdRating;
         target.letterboxdRatingsCount = f.letterboxdRatingsCount;
       }
+      if (f.tmdbRating != null && target.tmdbRating == null) {
+        target.tmdbRating = f.tmdbRating;
+        target.tmdbRatingsCount = f.tmdbRatingsCount || 0;
+        target.tmdbUrl = f.tmdbUrl || null;
+      }
       if (!target.genres.length) target.genres = f.genres;
       for (const t of f.tags) target.tags.add(t);
       for (const c of f.cinemas) target.cinemas.add(c);
@@ -263,11 +278,13 @@ function finalizeCityPayload(cityId, rawFilms, sourceStats, startedAt) {
   const cinemaMeta = new Map();
   let dedupedSessionCount = 0;
 
-  const outputFilms = mergeCityFilms(splitDoubleBills(rawFilms.filter((f) => !f.hidden))).map((f) => {
+  const films = mergeCityFilms(splitDoubleBills(rawFilms.filter((f) => !f.hidden)));
+  timeBills(films);
+  const outputFilms = films.map((f) => {
     f.sessions.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
     dedupedSessionCount += f.sessions.length;
     for (const s of f.sessions) {
-      const price = priceForSession(s.cinema, s.date, s.time, s.tags);
+      const price = priceForSession(s.cinema, s.billDate || s.date, s.billTime || s.time, s.tags);
       if (price !== null) s.price = price;
       if (!cinemaMeta.has(s.cinema)) {
         cinemaMeta.set(s.cinema, {
@@ -293,6 +310,9 @@ function finalizeCityPayload(cityId, rawFilms, sourceStats, startedAt) {
       letterboxdRating: f.letterboxdRating,
       letterboxdRatingsCount: f.letterboxdRatingsCount,
       letterboxdUrl: f.letterboxdUrl,
+      tmdbRating: f.tmdbRating ?? null,
+      tmdbRatingsCount: f.tmdbRatingsCount || 0,
+      tmdbUrl: f.tmdbUrl || null,
       tags: [...f.tags],
       cinemas: [...f.cinemas].sort(),
       sessions: f.sessions,
@@ -300,8 +320,8 @@ function finalizeCityPayload(cityId, rawFilms, sourceStats, startedAt) {
   });
 
   outputFilms.sort((a, b) => {
-    const ra = a.letterboxdRating ?? -1;
-    const rb = b.letterboxdRating ?? -1;
+    const ra = a.letterboxdRating ?? (a.tmdbRating != null ? a.tmdbRating / 2 : -1);
+    const rb = b.letterboxdRating ?? (b.tmdbRating != null ? b.tmdbRating / 2 : -1);
     if (rb !== ra) return rb - ra;
     return b.sessions.length - a.sessions.length;
   });
@@ -312,11 +332,45 @@ function finalizeCityPayload(cityId, rawFilms, sourceStats, startedAt) {
     today: cityToday(cityMeta.timeZone),
     totalFilms: outputFilms.length,
     totalSessions: dedupedSessionCount,
-    ratedFilms: outputFilms.filter((f) => f.letterboxdRating !== null).length,
+    ratedFilms: outputFilms.filter((f) => f.letterboxdRating !== null || f.tmdbRating != null).length,
     cinemas: [...cinemaMeta.values()].sort((a, b) => a.name.localeCompare(b.name)),
     sources: sourceStats,
     films: outputFilms,
   };
+}
+
+const SOURCE_CACHE_PATH = path.resolve("data/source-cache.json");
+
+export function shouldReuseCache(freshCount, reusedCount) {
+  if (reusedCount <= 0) return false;
+  if (freshCount === 0) return true;
+  return reusedCount >= 20 && freshCount < reusedCount * 0.2;
+}
+
+// Run before enrichment or writing any public assets.
+// Abort on a widespread outage or an empty city, not a single broken cinema source.
+export function checkRefresh(byCity, sources) {
+  const failed = sources.filter(source => !source.ok);
+  if (sources.length && failed.length * 2 >= sources.length) {
+    throw new Error("Aborting publish, too many failed sources: " + failed.map(s => s.name).join(", "));
+  }
+  if (failed.length) {
+    console.warn("[scrape-au] Continuing with partial failures: " + failed.map(s => s.name + (s.reused ? " (reused " + s.reused + ")" : "")).join(", "));
+  }
+  for (const [city, sessions] of byCity) {
+    if (!sessions.length) throw new Error("Check scrapers for empty city: " + city);
+    const tickets = new Map();
+    for (const s of sessions) {
+      if (s.cinema !== "Cinema Nova") continue;
+      const id = new URL(s.bookingUrl).searchParams.get("txtSessionId");
+      if (!id) continue; // Film pages can legitimately be shared across sessions.
+      const when = s.date + " " + s.time;
+      if (tickets.has(id) && tickets.get(id) !== when) {
+        throw new Error("Check Nova date grouping for ticket " + id + ": " + tickets.get(id) + " vs " + when);
+      }
+      tickets.set(id, when);
+    }
+  }
 }
 
 async function main() {
@@ -328,13 +382,15 @@ async function main() {
   const nonCapitalCounts = new Map();
   const invalidSamples = [];
   const sourceStats = [];
+  const sourceCache = JSON.parse(await fs.readFile(SOURCE_CACHE_PATH, "utf8").catch(() => "{}"));
+  const nextSourceCache = { ...sourceCache };
 
   await Promise.all(
-    SCRAPERS.map(async ({ name, mod, defaultCity }) => {
+    SCRAPERS.map(async ({ name, scrape, defaultCity }) => {
       const t0 = Date.now();
       try {
-        const rows = await mod.scrape();
-        let valid = 0;
+        const rows = await scrape();
+        const kept = [];
         let invalid = 0;
         for (const r of rows || []) {
           const check = validateSession(r, defaultCity);
@@ -345,19 +401,32 @@ async function main() {
           }
           const s = check.session;
           if (byCity.has(s.city)) {
-            byCity.get(s.city).push(s);
+            kept.push(s);
           } else {
             nonCapitalCounts.set(s.city, (nonCapitalCounts.get(s.city) || 0) + 1);
           }
-          valid++;
         }
-        sourceStats.push({ name, ok: true, sessions: valid, invalid, ms: Date.now() - t0 });
-        console.log(
-          `  OK  ${name.padEnd(26)} ${String(valid).padStart(5)} valid${invalid ? ` (${invalid} invalid)` : ""} (${Date.now() - t0}ms)`
-        );
+        const cached = sourceCache[name];
+        const reused = (cached?.sessions || []).filter(s => CITIES[s.city] && s.date >= cityToday(CITIES[s.city].timeZone));
+        if (shouldReuseCache(kept.length, reused.length)) {
+          for (const s of reused) byCity.get(s.city).push(s);
+          const reason = `sudden drop: ${kept.length} vs ${reused.length} upcoming cached`;
+          sourceStats.push({ name, ok: false, error: reason, sessions: reused.length, reused: reused.length, staleSince: cached?.updatedAt || null, invalid, ms: Date.now() - t0 });
+          console.error(`  ERR ${name.padEnd(26)} ${reason} (reused ${reused.length} cached)`);
+        } else {
+          for (const s of kept) byCity.get(s.city).push(s);
+          nextSourceCache[name] = { updatedAt: startedAt, sessions: kept };
+          sourceStats.push({ name, ok: true, sessions: kept.length, invalid, ms: Date.now() - t0 });
+          console.log(
+            `  OK  ${name.padEnd(26)} ${String(kept.length).padStart(5)} valid${invalid ? ` (${invalid} invalid)` : ""} (${Date.now() - t0}ms)`
+          );
+        }
       } catch (err) {
-        sourceStats.push({ name, ok: false, error: err.message, sessions: 0, invalid: 0, ms: Date.now() - t0 });
-        console.error(`  ERR ${name.padEnd(26)} ${err.message}`);
+        const cached = sourceCache[name];
+        const reused = (cached?.sessions || []).filter(s => CITIES[s.city] && s.date >= cityToday(CITIES[s.city].timeZone));
+        for (const s of reused) byCity.get(s.city).push(s);
+        sourceStats.push({ name, ok: false, error: err.message, sessions: reused.length, reused: reused.length, staleSince: cached?.updatedAt || null, invalid: 0, ms: Date.now() - t0 });
+        console.error(`  ERR ${name.padEnd(26)} ${err.message}${reused.length ? ` (reused ${reused.length} cached)` : ""}`);
       }
     })
   );
@@ -375,6 +444,9 @@ async function main() {
     }
   }
 
+  checkRefresh(byCity, sourceStats);
+  await fs.mkdir(path.dirname(SOURCE_CACHE_PATH), { recursive: true });
+  await fs.writeFile(SOURCE_CACHE_PATH, JSON.stringify(nextSourceCache));
   const outDir = path.resolve("public/data");
   await fs.mkdir(outDir, { recursive: true });
 

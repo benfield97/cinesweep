@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T01:38:15.935Z",
-  "totalCinemas": 200,
-  "totalSessions": 55055,
+  "updatedAt": "2026-12-17T09:29:03.848Z",
+  "totalCinemas": 197,
+  "totalSessions": 57858,
   "cities": [
     {
       "id": "melbourne",
@@ -10,10 +10,10 @@
       "timeZone": "Australia/Melbourne",
       "lat": -37.8136,
       "lon": 144.9631,
-      "today": "2026-12-08",
-      "totalFilms": 198,
-      "totalSessions": 7491,
-      "cinemaCount": 55,
+      "today": "2026-12-17",
+      "totalFilms": 129,
+      "totalSessions": 13434,
+      "cinemaCount": 52,
       "dataUrl": "/data/melbourne.json"
     },
     {
@@ -23,11 +23,24 @@
       "timeZone": "Australia/Sydney",
       "lat": -33.8688,
       "lon": 151.2093,
-      "today": "2026-12-08",
-      "totalFilms": 177,
-      "totalSessions": 17050,
+      "today": "2026-12-17",
+      "totalFilms": 292,
+      "totalSessions": 15034,
       "cinemaCount": 44,
       "dataUrl": "/data/sydney.json"
+    },
+    {
+      "id": "wollongong",
+      "name": "Wollongong",
+      "state": "NSW",
+      "timeZone": "Australia/Sydney",
+      "lat": -34.4278,
+      "lon": 150.8931,
+      "today": "2026-12-17",
+      "totalFilms": 16,
+      "totalSessions": 728,
+      "cinemaCount": 3,
+      "dataUrl": "/data/wollongong.json"
     },
     {
       "id": "brisbane",
@@ -36,9 +49,9 @@
       "timeZone": "Australia/Brisbane",
       "lat": -27.4698,
       "lon": 153.0251,
-      "today": "2026-12-08",
-      "totalFilms": 169,
-      "totalSessions": 11752,
+      "today": "2026-12-17",
+      "totalFilms": 261,
+      "totalSessions": 10490,
       "cinemaCount": 36,
       "dataUrl": "/data/brisbane.json"
     },
@@ -49,10 +62,10 @@
       "timeZone": "Australia/Perth",
       "lat": -31.9505,
       "lon": 115.8605,
-      "today": "2026-12-08",
-      "totalFilms": 197,
-      "totalSessions": 8369,
-      "cinemaCount": 28,
+      "today": "2026-12-17",
+      "totalFilms": 155,
+      "totalSessions": 8047,
+      "cinemaCount": 29,
       "dataUrl": "/data/perth.json"
     },
     {
@@ -62,9 +75,9 @@
       "timeZone": "Australia/Adelaide",
       "lat": -34.9285,
       "lon": 138.6007,
-      "today": "2026-12-08",
-      "totalFilms": 139,
-      "totalSessions": 6244,
+      "today": "2026-12-17",
+      "totalFilms": 141,
+      "totalSessions": 5311,
       "cinemaCount": 19,
       "dataUrl": "/data/adelaide.json"
     },
@@ -75,10 +88,10 @@
       "timeZone": "Australia/Sydney",
       "lat": -35.2809,
       "lon": 149.13,
-      "today": "2026-12-08",
-      "totalFilms": 130,
-      "totalSessions": 2687,
-      "cinemaCount": 7,
+      "today": "2026-12-17",
+      "totalFilms": 254,
+      "totalSessions": 3178,
+      "cinemaCount": 6,
       "dataUrl": "/data/canberra.json"
     },
     {
@@ -88,10 +101,10 @@
       "timeZone": "Australia/Hobart",
       "lat": -42.8821,
       "lon": 147.3272,
-      "today": "2026-12-08",
-      "totalFilms": 61,
-      "totalSessions": 1299,
-      "cinemaCount": 7,
+      "today": "2026-12-17",
+      "totalFilms": 34,
+      "totalSessions": 1491,
+      "cinemaCount": 5,
       "dataUrl": "/data/hobart.json"
     },
     {
@@ -101,10 +114,10 @@
       "timeZone": "Australia/Darwin",
       "lat": -12.4634,
       "lon": 130.8456,
-      "today": "2026-12-08",
-      "totalFilms": 40,
-      "totalSessions": 163,
-      "cinemaCount": 4,
+      "today": "2026-12-17",
+      "totalFilms": 20,
+      "totalSessions": 145,
+      "cinemaCount": 3,
       "dataUrl": "/data/darwin.json"
     }
   ]

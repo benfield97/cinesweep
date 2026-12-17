@@ -9,6 +9,7 @@ const website = "https://www.hoyts.com.au";
 
 // HOYTS groups venues by state, which also includes regional cinemas.
 const metroVenues = {
+  wollongong: ["warrawong"],
   sydney: ["bankstown", "blacktown", "broadway", "chatswood-mandarin", "chatswood-westfield",
     "cronulla", "eastgardens", "entertainment-quarter", "mt-druitt", "penrith", "warringah-mall", "wetherill-park"],
   brisbane: ["ipswich", "redcliffe", "stafford", "sunnybank"],

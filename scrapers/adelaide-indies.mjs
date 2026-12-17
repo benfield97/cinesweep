@@ -1,10 +1,10 @@
 import { page, links, request, schema, dated, collect, moonlight } from "../lib/perth-adelaide.mjs";
-import { mapLimit, parseTimeTo24h } from "../lib/utils.mjs";
+import { mapLimit, mapLimitSettled, parseTimeTo24h } from "../lib/utils.mjs";
 
 async function nova(today) {
   const base = "https://www.palacenova.com.au/";
   const movies = links(await page(base), 'a[href*="/films/"]', base);
-  return (await mapLimit(movies, 4, async url => {
+  return (await mapLimitSettled(movies, 4, async url => {
     const $ = await page(url);
     const poster = $('meta[property="og:image"]').attr("content");
     return $("a.session-time[data-cinema][data-time]").toArray().flatMap(a => {
@@ -54,7 +54,7 @@ async function wallis() {
   });
   const homes = await Promise.all(["https://wallis.com.au/", "https://wallis.com.au/piccadilly/"].map(url => page(url)));
   const movies = [...new Set(homes.flatMap(doc => links(doc, 'a[href*="/films/"]', base)))];
-  const details = await mapLimit(movies, 3, async url => sessions(await page(url)));
+  const details = await mapLimitSettled(movies, 3, async url => sessions(await page(url)));
   return [...calendars, ...details].flat();
 }
 async function odeon() {

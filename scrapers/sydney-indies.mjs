@@ -1,5 +1,5 @@
-import { cityToday, parseTimeTo24h, mapLimit } from '../lib/utils.mjs';
-import { request, page, future, indyCinema, sydneyZone } from '../lib/sydney-canberra-sources.mjs';
+import { cityToday, parseTimeTo24h, mapLimit, mapLimitSettled } from '../lib/utils.mjs';
+import { request, page, future, movieTickets, indyCinema, sydneyZone } from '../lib/sydney-canberra-sources.mjs';
 
 async function ritz() {
   const origin = 'https://www.ritzcinemas.com.au';
@@ -59,7 +59,7 @@ async function gallery() {
   const origin = 'https://www.artgallery.nsw.gov.au';
   const index = await page(origin + '/whats-on/cinema/');
   const paths = new Set(index('a[href*="/whats-on/events/"]').map((_,a)=>index(a).attr('href').split('#')[0]).get().filter(p => /\/events\/[\w-]+\/?$/.test(p)));
-  return (await mapLimit([...paths],3,async path => {
+  return (await mapLimitSettled([...paths],3,async path => {
     const $ = await page(new URL(path,origin));
     return $('.eventSeriesList-eventInstance').map((_,el)=>{
       const card = $(el).closest('.eventSeriesList-item');
@@ -75,15 +75,6 @@ async function gallery() {
         poster:card.find('img').attr('src') || null,tags:[]};
     }).get();
   })).flat();
-}
-async function hornsby() {
-  const $ = await page('https://hornsbyodeoncinema.com.au/');
-  return $('.cmlgi-session a[href]').map((_,a)=>{
-    const href = $(a).attr('href');
-    return {rawTitle:$(a).closest('.cinema-movie-list-group-item').find('h1').text().trim(),
-      date:href.match(/\d{4}-\d\d-\d\d/)?.[0],time:parseTimeTo24h($(a).find('.cmlgi-session-time').text()),
-      bookingUrl:href,poster:null,tags:[]};
-  }).get();
 }
 async function pinkFlamingo() {
   const $ = await page('https://www.pinkflamingocinema.com/');
@@ -155,7 +146,7 @@ export async function scrape() {
   const venues = [
     ['Ritz Cinemas','Randwick',ritz],['Golden Age Cinema & Bar','Surry Hills',golden],
     ['Hayden Orpheum Picture Palace','Cremorne',orpheum],['Roseville Cinemas','Roseville',roseville],
-    ['Art Gallery of NSW','Sydney',gallery],['Hornsby Odeon Cinema','Hornsby',hornsby],
+    ['Art Gallery of NSW','Sydney',gallery],['Hornsby Odeon Cinema','Hornsby',()=>movieTickets('https://hornsbyodeoncinema.com.au/')],
     ['Pink Flamingo Cinema','Marrickville',pinkFlamingo],
     ['Glenbrook Cinema','Glenbrook',glenbrook],
     ['Skyline Drive-In Blacktown','Prospect',()=>eventVenue(5)],

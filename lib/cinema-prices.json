@@ -177,6 +177,11 @@
       "formats": {},
       "sourceUrl": "https://eclipse-cinema.com.au"
     },
+    "Brunswick Picture House": {
+      "adult": 23,
+      "weekdayPrices": { "mon": 17, "wed": 14.5 },
+      "sourceUrl": "https://www.brunswickpicturehouse.com.au/about-us/"
+    },
     "Thornbury Picture House": {
       "adult": 23,
       "cheapDays": ["wed"],

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { cleanFilmTitle, filmKey } from "../lib/utils.mjs";
-import { buildCityFilms, mergeCityFilms, shareCrossCityMetadata } from "../scrape.mjs";
+import { buildCityFilms, checkRefresh, mergeCityFilms, shareCrossCityMetadata, shouldReuseCache } from "../scrape.mjs";
 import { applyMeta } from "../lib/film-lookup.mjs";
 import { isRepertoryScreening } from "../lib/utils.mjs";
 
@@ -122,4 +122,23 @@ test("incompatible years, directors and screening types block metadata transfers
     assert.equal(share({ repertory, year: 1968 }, donor).synopsis, undefined);
     assert.equal(share({ repertory, year: 1967 }, donor).synopsis, "Sydney");
   }
+});
+
+test("checkRefresh allows a single failed source, but blocks outages and empty cities", () => {
+  const byCity = new Map([["melbourne", [{ cinema: "Cinema Nova", date: "2026-12-17", time: "19:00", bookingUrl: "https://example.com/?txtSessionId=1" }]]]);
+  assert.doesNotThrow(() => checkRefresh(byCity, [
+    { name: "A", ok: true }, { name: "B", ok: true }, { name: "C", ok: false, reused: 10 },
+  ]));
+  assert.throws(() => checkRefresh(byCity, [
+    { name: "A", ok: true }, { name: "B", ok: false },
+  ]), /too many failed sources/);
+  assert.throws(() => checkRefresh(new Map([["melbourne", []]]), [{ name: "A", ok: true }]), /empty city/);
+});
+
+test("shouldReuseCache catches drops to zero and 80%+ collapses when upcoming cache exists", () => {
+  assert.equal(shouldReuseCache(0, 0), false);
+  assert.equal(shouldReuseCache(0, 5), true);
+  assert.equal(shouldReuseCache(10, 100), true);
+  assert.equal(shouldReuseCache(25, 100), false);
+  assert.equal(shouldReuseCache(1, 5), false);
 });

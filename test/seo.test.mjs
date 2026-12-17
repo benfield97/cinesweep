@@ -19,8 +19,8 @@ const film = {
   poster: "https://example.com/poster?a=1&b=2",
 };
 
-test("city paths match all eight cities, ignoring case and trailing slashes", () => {
-  for (const slug of ["melbourne", "sydney", "brisbane", "perth", "adelaide", "canberra", "hobart", "darwin"]) {
+test("city paths match all cities, ignoring case and trailing slashes", () => {
+  for (const slug of Object.keys(CITIES)) {
     assert.equal(cityFromPath("/" + slug), CITIES[slug]);
     assert.equal(cityFromPath("/" + slug.toUpperCase() + "/"), CITIES[slug]);
   }
@@ -83,7 +83,7 @@ test("cinema previews render title, canonical, MovieTheater JSON-LD and worker r
   assert.deepEqual(cinemaRouteFromPath("/melbourne/cinema-nova/"), { city, cinemaSlug: "cinema-nova" });
   assert.equal(cinemaRouteFromPath("/melbourne"), null);
 
-  const meta = buildMeta({ city, cinema });
+  const meta = buildMeta({ city, cinema, cinemaFilms: [film] });
   assert.equal(meta.title, "Cinema Nova Melbourne screenings & Letterboxd ratings | cinesweep");
   assert.equal(meta.canonical, origin + "/melbourne/cinema-nova");
   assert.equal(meta.jsonLd["@type"], "MovieTheater");
@@ -99,13 +99,44 @@ test("cinema previews render title, canonical, MovieTheater JSON-LD and worker r
   const parsed = JSON.parse($('head script[type="application/ld+json"]').text());
   assert.equal(parsed["@type"], "MovieTheater");
   assert.equal(parsed.url, origin + "/melbourne/cinema-nova");
+  assert.equal($("h1").text(), "Cinema Nova, Carlton, Melbourne screenings");
+  assert.ok($('a[href="/melbourne"]').length > 0);
+  assert.ok($('a[href="/melbourne/cinema-nova"]').length > 0);
+
+  const slashRes = await worker.fetch(new Request(origin + "/melbourne/cinema-nova/"), env);
+  assert.equal(slashRes.status, 301);
+  assert.equal(slashRes.headers.get("location"), origin + "/melbourne/cinema-nova");
 
   const missing = await worker.fetch(new Request(origin + "/melbourne/no-such-cinema"), env);
   assert.equal(missing.status, 404);
 
   const xml = buildSitemapXml({ melbourne: [cinema] });
   assert.ok(xml.includes("<loc>https://cinesweep.com/melbourne</loc>"));
+  assert.ok(xml.includes("<loc>https://cinesweep.com/melbourne/tonight</loc>"));
+  assert.ok(xml.includes("<loc>https://cinesweep.com/melbourne/best-rated</loc>"));
+  assert.ok(xml.includes("<loc>https://cinesweep.com/melbourne/cheap-tickets</loc>"));
+  assert.ok(xml.includes("<loc>https://cinesweep.com/melbourne/classic-movies</loc>"));
   assert.ok(xml.includes("<loc>https://cinesweep.com/melbourne/cinema-nova</loc>"));
+});
+
+test("programmatic city view pages render title, canonical, CollectionPage JSON-LD and footer links", async () => {
+  const env = { ASSETS: { fetch: req => assets(new URL(req.url).pathname) } };
+  for (const [slug, expectedH1] of [
+    ["tonight", "Movies on in Melbourne tonight"],
+    ["best-rated", "Best rated movies in Melbourne"],
+    ["cheap-tickets", "Cheap movie tickets in Melbourne"],
+    ["classic-movies", "Classic movies in Melbourne"],
+  ]) {
+    const res = await worker.fetch(new Request(`${origin}/melbourne/${slug}`), env);
+    assert.equal(res.status, 200);
+    const html = await res.text();
+    const $ = load(html);
+    assert.equal($("h1").text(), expectedH1);
+    assert.equal($('link[rel="canonical"]').attr("href"), `${origin}/melbourne/${slug}`);
+    const parsed = JSON.parse($('head script[type="application/ld+json"]').text());
+    assert.equal(parsed["@type"], "CollectionPage");
+    assert.ok($(`#viewFooter a[href="/melbourne/${slug}"]`).length > 0);
+  }
 });
 
 test("film previews escape titles and poster URLs and describe the listed cinemas", () => {
@@ -130,7 +161,7 @@ function assets(path) {
 test("worker serves city and film previews for clean and legacy URLs", async () => {
   const env = { ASSETS: { fetch: req => assets(new URL(req.url).pathname) } };
   for (const [path, matched] of [
-    ["/melbourne", null], ["/melbourne/", null], ["/melbourne?film=the-fox", film],
+    ["/melbourne", null], ["/melbourne?film=the-fox", film],
     ["/?city=melbourne&film=the-fox", film], ["/melbourne?film=unknown", null],
   ]) {
     const response = await worker.fetch(new Request(origin + path), env);
@@ -138,6 +169,9 @@ test("worker serves city and film previews for clean and legacy URLs", async () 
     assert.equal(response.headers.get("content-type"), "text/html; charset=utf-8");
     checkPreview(await response.text(), buildMeta({ city, film: matched }));
   }
+  const slash = await worker.fetch(new Request(origin + "/melbourne/"), env);
+  assert.equal(slash.status, 301);
+  assert.equal(slash.headers.get("location"), origin + "/melbourne");
   const head = await worker.fetch(new Request(origin + "/melbourne", { method: "HEAD" }), env);
   assert.equal(head.status, 200);
   assert.equal(head.body, null);

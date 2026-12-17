@@ -22,6 +22,7 @@ const venues = {
     [66, "Event Cinemas Parramatta", "Parramatta"],
     [69, "Event Cinemas Top Ryde City", "Ryde"],
   ],
+  wollongong: [[63, "Event Cinemas Shellharbour", "Shellharbour"]],
   brisbane: [
     [59, "Event Cinemas Brisbane City", "Brisbane City"],
     [30, "BCC Cinemas Capalaba", "Capalaba"],

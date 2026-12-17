@@ -4,22 +4,26 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>CineSweep | Australian cinema screenings</title>
+  <link rel="preconnect" href="https://a.ltrbxd.com" />
+  <link rel="modulepreload" href="/app.js">
+  <link rel="modulepreload" href="/render.js">
+  <link rel="modulepreload" href="/requests.js">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
-  <meta name="description" content="Find independent and arthouse screenings across all eight Australian capitals. Compare Letterboxd ratings, choose a session and book with the cinema." />
+  <meta name="description" content="Find independent and arthouse screenings across all eight Australian capitals and Wollongong. Compare Letterboxd ratings, choose a session and book with the cinema." />
   <meta property="og:title" content="CineSweep | Australian cinema screenings" />
-  <meta property="og:description" content="Explore independent cinemas across Australia's eight capitals by film, date and Letterboxd rating." />
+  <meta property="og:description" content="Explore independent cinemas across Australia's eight capitals and Wollongong by film, date and Letterboxd rating." />
   <link rel="canonical" href="https://cinesweep.com/" />
   <meta property="og:url" content="https://cinesweep.com/" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="CineSweep | Australian cinema screenings" />
-  <meta name="twitter:description" content="Explore independent cinemas across Australia's eight capitals by film, date and Letterboxd rating." />
+  <meta name="twitter:description" content="Explore independent cinemas across Australia's eight capitals and Wollongong by film, date and Letterboxd rating." />
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b5d9033f8f854c1d84e7696b24628427"}'></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <style>
     :root {
       --bg: #ffffff;
@@ -71,14 +75,59 @@
     }
 
     .masthead-top {
+      position: relative;
       display: flex;
       justify-content: space-between;
       align-items: baseline;
       flex-wrap: wrap;
       gap: 10px 20px;
-      padding: 20px 28px 14px;
+      padding: 20px 84px 14px 28px;
       border-bottom: 1px solid var(--rule-soft);
     }
+
+    .more-btn {
+      position: absolute;
+      right: 20px;
+      top: 13px;
+      width: 44px;
+      height: 44px;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    #siteLinks {
+      position: absolute;
+      inset: 58px 28px auto auto;
+      margin: 0;
+      padding: 4px;
+      border: 1px solid var(--rule);
+      background: var(--bg);
+      color: var(--ink);
+      box-shadow: 0 6px 18px #0001;
+    }
+
+    #siteLinks :is(a, button) {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      width: 100%;
+      min-height: 44px;
+      padding: 0 12px;
+      border: 0;
+      background: transparent;
+      color: inherit;
+      text-decoration: none;
+      font: 14px var(--font-body);
+      text-align: left;
+      cursor: pointer;
+    }
+
+    #siteLinks small { color: var(--ink-2); font: 11px var(--font-mono); }
+    .more-btn:hover, .more-btn:has(+ :popover-open),
+    #siteLinks :is(a, button):is(:hover, :focus-visible) { background: var(--paper); color: var(--cobalt); }
 
     .brand {
       display: flex;
@@ -87,7 +136,7 @@
       flex-wrap: wrap;
     }
 
-    .brand h1 {
+    .brand .brand-name {
       margin: 0;
       display: inline-flex;
       align-items: center;
@@ -96,6 +145,8 @@
       font-size: 22px;
       font-weight: 600;
       letter-spacing: -0.02em;
+      color: inherit;
+      text-decoration: none;
     }
 
     .brand-mark {
@@ -107,8 +158,10 @@
     }
 
     .brand-meta {
+      margin: 0;
       font-family: var(--font-mono);
       font-size: 11px;
+      font-weight: 400;
       color: var(--ink-2);
       font-variant-numeric: tabular-nums;
     }
@@ -206,6 +259,7 @@
       border-right: 1px solid var(--rule-soft);
       background: var(--bg);
       color: var(--ink);
+      text-decoration: none;
       padding: 7px 13px;
       font-family: var(--font-display);
       font-size: 12px;
@@ -322,6 +376,8 @@
       border: 1px solid transparent;
       background: var(--bg);
       color: var(--ink);
+      text-decoration: none;
+      display: inline-block;
       padding: 5px 9px 5px 0;
       font-family: var(--font-body);
       font-size: 12px;
@@ -541,8 +597,6 @@
       flex-shrink: 0;
       opacity: 0.9;
     }
-
-    .entry-score.none { color: var(--ink-3); font-weight: 400; }
 
     .entry-sub {
       margin-top: 4px;
@@ -824,6 +878,9 @@
       .date-strip { position: static; }
       .city-strip, .date-strip { padding-left: 3px; }
       .masthead-top { padding: 18px 16px 14px; }
+      .brand { width: 100%; padding-right: 38px; gap: 2px 12px; }
+      .more-btn { top: 9px; right: 8px; }
+      #siteLinks { inset: 54px 16px auto auto; }
       .brand h1 { font-size: 19px; }
       .rail { padding: 12px 16px; gap: 8px 16px; }
       .sort-group { margin-left: 0; }
@@ -875,23 +932,260 @@
         animation: none;
       }
     }
+    .film-heading { display: flex; gap: 14px; align-items: center; padding: 6px 16px 0; min-height: 48px; }
+    .film-heading h2 { font-size: 16px; font-weight: 600; margin: 0; }
+    .film-heading small { margin-left: auto; color: var(--ink-2); font: 12px var(--font-mono); }
+    .film-heading button { background: none; color: var(--cobalt); border: 0; padding: 0; min-height: 44px; font: 500 13px var(--font-body); }
+    .film-heading + .poster-grid { padding-top: 8px; }
+    .next-time { color: var(--cobalt); }
+    .phone-only { display: none; }
+    @media (max-width: 720px) {
+      .phone-only { display: flex; }
+      .masthead-top { align-items: center; padding: 6px 54px 6px 16px; gap: 0 8px; }
+      .brand { width: auto; margin-right: auto; padding: 0; }
+      .brand-meta.error { display: block; }
+      .brand-meta, .masthead > :is(.rail, .city-strip, .cinema-drawer), body > #dateStrip,
+      .masthead-top .search-box:not(.open) { display: none; }
+      .search-box { order: 1; flex-basis: 100%; margin: 0 0 8px; }
+      .search-box input, #venueSearch { font-size: 16px; }
+      .more-btn { top: 6px; }
+      .phone-only button, button.phone-only, #filterSheet button {
+        display: flex; align-items: center; justify-content: center; gap: 6px;
+        min-height: 44px; padding: 0; border: 0; color: var(--ink);
+        background: transparent; font: 600 13px var(--font-body); text-transform: none;
+      }
+      #phoneSearch { width: 40px; }
+      .entry-year { white-space: nowrap; }
+      #filterSheet [data-km]:not([data-km="0"], [data-km="25"])::after { content: "km"; }
+      #filterSheet .filter-group button { gap: 3px; }
+      #filterSheet #eraSeg { display: grid; grid-template-columns: 1fr 1fr; }
+      #phoneBar {
+        position: fixed; inset: auto 0 0; z-index: 20; background: white;
+        justify-content: space-between; padding: 5px 18px calc(6px + env(safe-area-inset-bottom));
+        border-top: 1px solid var(--ink);
+      }
+      #phoneBar button, #phoneCity { white-space: nowrap; }
+      #phoneBar button { font-size: 14px; min-height: 48px; }
+      #phoneBar button.active { color: var(--cobalt); }
+      .arrow::after {
+        content: ""; width: 6px; height: 6px; border-right: 1.5px solid; border-bottom: 1.5px solid;
+        transform: rotate(45deg) translateY(-2px); margin-left: 2px;
+      }
+      #wall { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+      body:has(#filterSheet[open]) { overflow: hidden; }
+      #filterSheet {
+        width: 100%; max-width: 100%; max-height: 86dvh; margin: auto auto 0;
+        border: none; padding: 0 18px env(safe-area-inset-bottom); color: var(--ink);
+      }
+      #filterSheet[open] { display: flex; flex-direction: column; }
+      #filterSheet::backdrop { background: #0006; }
+      #filterSheet header { display: flex; align-items: center; gap: 14px; padding-block: 6px; border-bottom: 1px solid var(--rule-soft); }
+      #filterSheet h2 { font-size: 20px; margin: 0 auto 0 0; }
+      #filterSheet #panelClose { font-size: 26px; width: 40px; font-weight: 400; }
+      #filterSheet #panelReset { color: var(--cobalt); }
+      #panelBody { overflow: auto; overscroll-behavior: contain; }
+      #filterSheet #showFilms { background: var(--cobalt); color: white; min-height: 50px; margin: 16px 0; font-size: 15px; }
+      #filterSheet [hidden], #filterSheet .sort-group { display: none; }
+      #filterSheet .rail { padding: 0; gap: 18px; flex-direction: column; align-items: stretch; }
+      #filterSheet .venue-controls { order: -2; }
+      #filterSheet .filter-group:has(#radiusSeg) { order: -1; }
+      #filterSheet .filter-group { display: grid; gap: 8px; }
+      #filterSheet .seg { gap: 4px; }
+      #filterSheet .filter-group button { flex: 1; background: var(--paper); }
+      #filterSheet .filter-group button.active { background: var(--ink); color: white; }
+      #filterSheet :is(.city-strip, .date-strip, .cinema-grid, #sortSeg) {
+        display: grid; grid-template-columns: 1fr; gap: 0; position: static; padding: 0; border: 0;
+      }
+      #filterSheet :is(.date-btn, .cin-btn, #sortSeg button, #cinemaToggle) {
+        width: 100%; justify-content: flex-start; min-height: 52px; font-size: 15px;
+        text-align: left; border-bottom: 1px solid var(--rule-soft);
+      }
+      #filterSheet .d-wk, #filterSheet .cin-btn span { color: var(--ink-2); font: 12px var(--font-body); }
+      #filterSheet :is(.active, .selected) { color: var(--cobalt); }
+      #filterSheet :is(.date-btn.active, .cin-btn.selected, #sortSeg .active)::after { content: "✓"; margin-left: auto; }
+      #filterSheet #cinemaToggle::after { content: "›"; margin-left: auto; }
+      #panelBody { display: flex; flex-direction: column; }
+      #panelBody > * { flex-shrink: 0; }
+      #noVenues { order: 1; }
+      #venueSearch { position: sticky; top: 0; width: 100%; background: white; padding: 14px 0; border: 0; border-bottom: 1px solid; }
+      #activeFilters { padding-inline: 16px; gap: 10px; align-items: center; color: var(--ink-2); font-size: 13px; overflow-wrap: anywhere; }
+      #activeFilters button { color: var(--cobalt); }
+      #activeFilters:empty { display: none; }
+    }
+    @media (max-width: 370px) {
+      #phoneBar { padding-inline: 10px; }
+      #phoneBar button, #filterSheet .filter-group button { font-size: 12px; }
+      .masthead-top { padding-inline: 10px 46px; gap: 4px; }
+      .brand h1 { font-size: 16px; }
+      #phoneSearch { width: 32px; }
+    }
+    .view-footer {
+      border-top: 1px solid var(--rule-soft);
+      padding: 18px 20px 28px;
+      margin-top: 24px;
+    }
+    .view-footer nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+    }
+    .view-footer a {
+      color: var(--ink-2);
+      text-decoration: none;
+    }
+    .view-footer a:hover,
+    .view-footer a[aria-current="page"] {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .site-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 14px;
+      padding: 0 20px 32px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-2);
+    }
+    .site-footer a {
+      color: var(--cobalt);
+      text-decoration: none;
+    }
+    .site-footer a:is(:hover, :focus-visible) {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    #featureDialog {
+      width: min(460px, calc(100vw - 32px));
+      padding: 0;
+      border: 1px solid var(--ink);
+      background: var(--bg);
+      color: var(--ink);
+    }
+    #featureDialog::backdrop { background: #0006; }
+    #featureDialog header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--rule-soft);
+    }
+    #featureDialog h2 {
+      margin: 0;
+      font: 600 17px var(--font-display);
+      letter-spacing: -0.01em;
+    }
+    #featureDialog .dialog-close {
+      width: 36px;
+      height: 36px;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+    }
+    #featureDialog .dialog-close:hover { color: var(--cobalt); }
+    #featureForm {
+      display: grid;
+      gap: 12px;
+      padding: 18px;
+    }
+    #featureForm label {
+      font: 500 13px var(--font-body);
+      color: var(--ink);
+    }
+    #featureForm textarea {
+      width: 100%;
+      min-height: 110px;
+      padding: 10px 12px;
+      border: 1px solid var(--ink);
+      border-radius: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 14px/1.45 var(--font-body);
+      resize: vertical;
+    }
+    #featureForm textarea:focus {
+      outline: 2px solid var(--cobalt);
+      outline-offset: -1px;
+    }
+    #featureForm .feature-hint {
+      margin: 0;
+      font: 11px/1.4 var(--font-mono);
+      color: var(--ink-2);
+    }
+    #featureForm .feature-hp {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    #featureForm .feature-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 4px;
+    }
+    #featureStatus {
+      margin: 0;
+      font: 12px/1.4 var(--font-body);
+      color: var(--ink-2);
+    }
+    #featureStatus.ok { color: var(--cobalt); font-weight: 500; }
+    #featureStatus.err { color: #b91c1c; }
+    #featureSubmit {
+      padding: 10px 18px;
+      border: 0;
+      border-radius: 0;
+      background: var(--cobalt);
+      color: #fff;
+      font: 500 13px var(--font-body);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    #featureSubmit:disabled { opacity: 0.55; cursor: default; }
+
   </style>
 </head>
 <body>
   <header class="masthead">
     <div class="masthead-top">
       <div class="brand">
-        <h1><svg class="brand-mark" viewBox="0 0 9 9" aria-hidden="true"><rect x="0" y="0" width="9" height="1" fill="#0a0a0a"/><rect x="0" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="2" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="4" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="6" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="8" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="0" y="2" width="9" height="1" fill="#0a0a0a"/><rect x="0" y="3" width="1" height="3" fill="#0a0a0a"/><rect x="8" y="3" width="1" height="3" fill="#0a0a0a"/><rect x="1" y="3" width="7" height="3" fill="#0033ff"/><rect x="0" y="6" width="9" height="1" fill="#0a0a0a"/><rect x="0" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="2" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="4" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="6" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="8" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="0" y="8" width="9" height="1" fill="#0a0a0a"/></svg>cinesweep</h1>
-        <span class="brand-meta" id="citySubtitle" role="status">Australian screenings</span>
+        <a class="brand-name" href="/"><svg class="brand-mark" viewBox="0 0 9 9" aria-hidden="true"><rect x="0" y="0" width="9" height="1" fill="#0a0a0a"/><rect x="0" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="2" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="4" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="6" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="8" y="1" width="1" height="1" fill="#0a0a0a"/><rect x="0" y="2" width="9" height="1" fill="#0a0a0a"/><rect x="0" y="3" width="1" height="3" fill="#0a0a0a"/><rect x="8" y="3" width="1" height="3" fill="#0a0a0a"/><rect x="1" y="3" width="7" height="3" fill="#0033ff"/><rect x="0" y="6" width="9" height="1" fill="#0a0a0a"/><rect x="0" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="2" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="4" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="6" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="8" y="7" width="1" height="1" fill="#0a0a0a"/><rect x="0" y="8" width="9" height="1" fill="#0a0a0a"/></svg>cinesweep</a>
+        <h1 class="brand-meta" id="citySubtitle" role="status">Australian screenings</h1>
       </div>
+      <button id="phoneCity" class="phone-only arrow" data-panel="cityStrip">City</button>
+      <button id="phoneSearch" class="phone-only" aria-label="Search films" aria-expanded="false">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="10" cy="10" r="7.5"/><path d="M16 16l6 6"/>
+        </svg>
+      </button>
       <div class="search-box">
         <input id="searchInput" type="search" placeholder="Search title, director, genre..." />
       </div>
+      <button type="button" class="more-btn" popovertarget="siteLinks" aria-label="More options">
+        <svg width="24" height="6" viewBox="0 0 24 6" fill="currentColor" aria-hidden="true">
+          <circle cx="3" cy="3" r="2"/><circle cx="12" cy="3" r="2"/><circle cx="21" cy="3" r="2"/>
+        </svg>
+      </button>
+      <nav id="siteLinks" popover aria-label="CineSweep links">
+        <a href="https://square.link/u/hLvbX8Fb" target="_blank" rel="noopener">Buy me a movie ticket <small>Tip via Square ↗</small></a>
+        <a href="mailto:fieldben97@gmail.com?subject=CineSweep">Contact <small>Email</small></a>
+        <a href="https://github.com/benfield97/cinesweep" target="_blank" rel="noopener">GitHub <small>Source code ↗</small></a>
+        <button type="button" id="requestFeatureBtn">Request a feature <small>Quick form</small></button>
+      </nav>
     </div>
 
     <div class="city-strip" id="cityStrip" role="group" aria-label="Choose city"></div>
 
-    <div class="rail">
+    <div class="rail" id="filters">
       <div class="filter-group">
         <span class="sort-label">Era</span>
         <div class="seg" id="eraSeg" role="group" aria-label="Era">
@@ -923,6 +1217,7 @@
           <button data-sort="rating" data-default class="active">Rating</button>
           <button data-sort="time">Time</button>
           <button data-sort="price">Price</button>
+          <button data-sort="az">A–Z</button>
         </div>
       </div>
     </div>
@@ -936,11 +1231,56 @@
         <div class="cinema-grid" id="cinemaGrid"></div>
       </div>
     </div>
+    <div id="activeFilters" class="phone-only"></div>
+    <nav id="phoneBar" class="phone-only" aria-label="Browse films">
+      <button id="phoneDate" class="arrow" data-panel="dateStrip">All dates</button>
+      <button id="phoneFilters" data-panel="filters">
+        <svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true">
+          <path d="M2 7h5m4 0h11M2 17h11m4 0h5M7 4v6h4V4zM13 14v6h4v-6z"/>
+        </svg>Filters
+      </button>
+      <button id="phoneSort" class="arrow" data-panel="sortSeg">Rating</button>
+    </nav>
   </header>
+  <dialog id="filterSheet" aria-labelledby="panelTitle">
+    <header>
+      <h2 id="panelTitle"></h2>
+      <button id="panelReset">Reset</button>
+      <button id="panelClose" aria-label="Close">×</button>
+    </header>
+    <div id="panelBody">
+      <p id="noVenues" role="status" hidden>No matching cinemas. Try a different name or suburb.</p>
+      <input id="venueSearch" type="search" placeholder="Find a cinema or suburb" aria-label="Find a cinema or suburb" hidden>
+    </div>
+    <button id="showFilms"></button>
+  </dialog>
 
   <div class="date-strip" id="dateStrip" role="group" aria-label="Filter by date"></div>
 
-  <main id="wall"></main>
+  <main id="wall" aria-busy="true">Loading screenings…</main>
+
+  <footer class="view-footer" id="viewFooter"></footer>
+  <div class="site-footer">
+    <span>Free and ad-free.</span>
+    <a href="https://square.link/u/hLvbX8Fb" target="_blank" rel="noopener">Buy me a movie ticket ↗</a>
+  </div>
+
+  <dialog id="featureDialog" aria-labelledby="featureTitle">
+    <header>
+      <h2 id="featureTitle">Request a feature</h2>
+      <button type="button" class="dialog-close" id="featureClose" aria-label="Close">×</button>
+    </header>
+    <form id="featureForm" novalidate>
+      <label for="featureIdea">What would you like CineSweep to do?</label>
+      <textarea id="featureIdea" name="idea" required minlength="5" maxlength="2000" placeholder="Add a cinema, new filter, or anything that would make CineSweep better..."></textarea>
+      <input class="feature-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="feature-hint">No login needed. Goes straight to our public feature list.</p>
+      <div class="feature-actions">
+        <p id="featureStatus" role="status" aria-live="polite"></p>
+        <button type="submit" id="featureSubmit">Send request</button>
+      </div>
+    </form>
+  </dialog>
 
   <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" inert aria-hidden="true">
     <div class="sheet-bar">
@@ -955,1011 +1295,6 @@
     <div class="sheet-body" id="sheetBody"></div>
   </aside>
 
-  <script>
-    const cities = {
-      melbourne: { name: "Melbourne", state: "VIC", timeZone: "Australia/Melbourne", lat: -37.8136, lon: 144.9631 },
-      sydney: { name: "Sydney", state: "NSW", timeZone: "Australia/Sydney", lat: -33.8688, lon: 151.2093 },
-      brisbane: { name: "Brisbane", state: "QLD", timeZone: "Australia/Brisbane", lat: -27.4698, lon: 153.0251 },
-      perth: { name: "Perth", state: "WA", timeZone: "Australia/Perth", lat: -31.9505, lon: 115.8605 },
-      adelaide: { name: "Adelaide", state: "SA", timeZone: "Australia/Adelaide", lat: -34.9285, lon: 138.6007 },
-      canberra: { name: "Canberra", state: "ACT", timeZone: "Australia/Sydney", lat: -35.2809, lon: 149.13 },
-      hobart: { name: "Hobart", state: "TAS", timeZone: "Australia/Hobart", lat: -42.8821, lon: 147.3272 },
-      darwin: { name: "Darwin", state: "NT", timeZone: "Australia/Darwin", lat: -12.4634, lon: 130.8456 },
-    };
-    const cityCache = new Map();
-    let activeFilm = null;
-    let shareResetTimer = null;
-    let cityRequest = 0;
-    let pageViewed = false;
-    const state = {
-      city: null,
-      data: null,
-      era: "all",
-      sort: "rating",
-      date: "all",
-      cinemas: new Set(),
-      search: "",
-      nearMe: false,
-      radiusKm: 5,
-      userCoords: null,
-      cinemaDistances: new Map(),
-    };
-
-    function trackEvent(event, props = {}) {
-      try {
-        if (!state.city) return;
-        const body = JSON.stringify({ event, ...props, city: state.city });
-        try {
-          if (navigator.sendBeacon?.("/api/event", body)) return;
-        } catch {
-          // A browser may block beacons but allow ordinary requests.
-        }
-        fetch("/api/event", { method: "POST", body, keepalive: true }).catch(() => {});
-      } catch {
-        // Tracking is optional.
-      }
-    }
-
-    function trackFilter(filterType, filterValue) {
-      trackEvent("filter_change", { filterType, filterValue });
-    }
-
-    const initialSource = (() => {
-      try {
-        const url = new URL(location.href);
-        const src = (url.searchParams.get("src") || url.searchParams.get("utm_source") || "").trim().slice(0, 60);
-        if (src) {
-          url.searchParams.delete("src");
-          url.searchParams.delete("utm_source");
-          history.replaceState(history.state, "", url);
-        }
-        return src;
-      } catch {
-        return "";
-      }
-    })();
-
-    function trackPageView() {
-      let referrer = initialSource ? `src:${initialSource}` : "";
-      if (!referrer) {
-        try {
-          const url = new URL(document.referrer);
-          referrer = url.origin + url.pathname;
-        } catch {
-          // Direct visit.
-        }
-      }
-      const extra = innerWidth < 720 ? "narrow" : innerWidth < 1200 ? "medium" : "wide";
-      trackEvent("page_view", { referrer, extra });
-    }
-
-    function filmSlug(filmOrId) {
-      return String(typeof filmOrId === "string" ? filmOrId : filmOrId?.id || "").toLowerCase().replace(/::/g, "-").replace(/[^a-z0-9-]+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
-    }
-
-    function cinemaSlug(name) {
-      return String(name || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
-    }
-
-    function findFilmBySlug(films, rawSlug) {
-      const norm = filmSlug(rawSlug);
-      if (!norm) return null;
-      const exact = films.find((f) => filmSlug(f) === norm || f.id === rawSlug);
-      if (exact) return exact;
-      const withYear = new RegExp("^" + norm + "-\\d{4}$");
-      const matches = films.filter((f) => withYear.test(filmSlug(f)));
-      return matches.length === 1 ? matches[0] : null;
-    }
-
-    function cityMeta() {
-      return { ...cities[state.city], ...state.data.city };
-    }
-
-    function cityToday(timeZone) {
-      try {
-        return new Intl.DateTimeFormat("en-CA", {
-          timeZone, year: "numeric", month: "2-digit", day: "2-digit",
-        }).format(new Date());
-      } catch {
-        return state.data.today;
-      }
-    }
-
-    function cityCutoff(timeZone) {
-      const parts = new Intl.DateTimeFormat("en-CA", {
-        timeZone,
-        year: "numeric",
-        month: "2-digit",
-        day: "2-digit",
-        hour: "2-digit",
-        minute: "2-digit",
-        hourCycle: "h23",
-      }).formatToParts(new Date(Date.now() - 15 * 60000));
-      const get = (t) => parts.find((p) => p.type === t)?.value || "";
-      const h = get("hour") === "24" ? "00" : get("hour");
-      return {
-        date: `${get("year")}-${get("month")}-${get("day")}`,
-        time: `${h}:${get("minute")}`,
-      };
-    }
-
-    function isUpcomingSession(s, cutoff) {
-      if (s.date > cutoff.date) return true;
-      if (s.date < cutoff.date) return false;
-      return s.time >= cutoff.time;
-    }
-
-    function haversineKm(lat1, lon1, lat2, lon2) {
-      const toRad = (deg) => (deg * Math.PI) / 180;
-      const dLat = toRad(lat2 - lat1);
-      const dLon = toRad(lon2 - lon1);
-      const a = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
-      return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
-    }
-
-    function fmtKm(km) {
-      return km < 10 ? `${km.toFixed(1)} km` : `${Math.round(km)} km`;
-    }
-
-    function updateCinemaDistances() {
-      state.cinemaDistances = new Map();
-      if (!state.data || !state.userCoords) return;
-      for (const c of state.data.cinemas) {
-        if (Number.isFinite(c.lat) && Number.isFinite(c.lon)) {
-          state.cinemaDistances.set(c.name, haversineKm(state.userCoords.lat, state.userCoords.lon, c.lat, c.lon));
-        }
-      }
-    }
-
-    function withinRadius(cinemaName) {
-      if (!state.nearMe || !state.userCoords) return true;
-      const km = state.cinemaDistances.get(cinemaName);
-      return km !== undefined && km <= state.radiusKm;
-    }
-
-    function visibleSession(s, cutoff) {
-      return withinRadius(s.cinema) && isUpcomingSession(s, cutoff);
-    }
-
-    function visibleCinemas() {
-      const list = state.data.cinemas.filter((c) => withinRadius(c.name));
-      if (state.userCoords) {
-        return [...list].sort((a, b) => (state.cinemaDistances.get(a.name) ?? 9999) - (state.cinemaDistances.get(b.name) ?? 9999));
-      }
-      return list;
-    }
-
-    const $ = (id) => document.getElementById(id);
-
-    function esc(s) {
-      return String(s ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
-
-    function fmtTime(hhmm) {
-      const [h, m] = hhmm.split(":").map(Number);
-      const s = h >= 12 ? "pm" : "am";
-      return `${h % 12 || 12}:${String(m).padStart(2, "0")}${s}`;
-    }
-
-    function fmtCount(n) {
-      if (!n) return "";
-      if (n >= 1000000) return `${(n / 1000000).toFixed(1)}m`;
-      if (n >= 1000) return `${Math.round(n / 1000)}k`;
-      return String(n);
-    }
-
-    function dayParts(iso, today) {
-      const [y, m, d] = iso.split("-").map(Number);
-      const dt = new Date(Date.UTC(y, m - 1, d));
-      const [ty, tm, td] = today.split("-").map(Number);
-      const diff = Math.round((dt - new Date(Date.UTC(ty, tm - 1, td))) / 86400000);
-      const wk = dt.toLocaleDateString("en-AU", { weekday: "short", timeZone: "UTC" });
-      const mon = dt.toLocaleDateString("en-AU", { month: "short", timeZone: "UTC" });
-      return {
-        num: String(d).padStart(2, "0"),
-        label: diff === 0 ? `Today / ${wk}` : diff === 1 ? `Tmrw / ${wk}` : `${wk} ${mon}`,
-        full: diff === 0 ? `Today, ${wk} ${d} ${mon}` : diff === 1 ? `Tomorrow, ${wk} ${d} ${mon}` : `${wk} ${d} ${mon}`,
-      };
-    }
-
-    function filterFilms() {
-      const { data, era, date, cinemas, search } = state;
-      const cutoff = cityCutoff(cityMeta().timeZone);
-      const q = search.trim().toLowerCase();
-      const out = [];
-
-      for (const f of data.films) {
-        if (era === "classic" && (!f.year || f.year >= 2020)) continue;
-        if (era === "pre2000" && (!f.year || f.year >= 2000)) continue;
-        if (era === "new" && (!f.year || f.year < 2025)) continue;
-
-        const sess = f.sessions.filter((s) => {
-          if (!visibleSession(s, cutoff)) return false;
-          if (date !== "all" && s.date !== date) return false;
-          if (cinemas.size && !cinemas.has(s.cinema)) return false;
-          return true;
-        });
-        if (!sess.length) continue;
-
-        if (q) {
-          const hay = [
-            f.title,
-            f.director || "",
-            f.year || "",
-            ...(f.genres || []),
-            f.tagline || "",
-            f.synopsis || "",
-            ...f.tags,
-            ...sess.map((s) => `${s.cinema} ${s.suburb}`),
-          ]
-            .join(" ")
-            .toLowerCase();
-          const words = q.split(/\s+/).filter(Boolean);
-          if (!words.every((w) => hay.includes(w))) continue;
-        }
-
-        out.push({ film: f, sessions: sess });
-      }
-      return out;
-    }
-
-    const lbDotsSvg = `<svg class="lb-dots" viewBox="0 0 18 6" aria-hidden="true"><circle cx="3" cy="3" r="2.6" fill="#ff8000"/><circle cx="9" cy="3" r="2.6" fill="#00e054"/><circle cx="15" cy="3" r="2.6" fill="#40bcf4"/></svg>`;
-
-    function fmtPrice(p) {
-      if (p === 0) return "Free";
-      return `~$${Number.isInteger(p) ? p : p.toFixed(2)}`;
-    }
-
-    function minSessionPrice(sessions) {
-      let min = Infinity;
-      for (const s of sessions) {
-        if (typeof s.price === "number" && s.price < min) min = s.price;
-      }
-      return min === Infinity ? null : min;
-    }
-
-    function renderCard(f, daySessions) {
-      const prices = daySessions.map((s) => s.price).filter((p) => typeof p === "number");
-      const minP = prices.length ? Math.min(...prices) : null;
-      const maxP = prices.length ? Math.max(...prices) : null;
-      const primary =
-        state.sort === "price" && minP !== null
-          ? daySessions.find((s) => s.price === minP) || daySessions[0]
-          : daySessions[0];
-      const uniqueCins = [...new Set(daySessions.map((s) => s.cinema))];
-      const timesText = daySessions
-        .slice(0, 2)
-        .map((s) => fmtTime(s.time))
-        .join(", ") + (daySessions.length > 2 ? ` +${daySessions.length - 2}` : "");
-      const priceSuffix = minP !== null ? ` · ${maxP > minP ? "from " : ""}${fmtPrice(minP)}` : "";
-      const cinLine =
-        state.sort === "time"
-          ? `${timesText} · ${primary.cinema}${uniqueCins.length > 1 ? ` +${uniqueCins.length - 1}` : ""}${priceSuffix}`
-          : uniqueCins.length === 1
-          ? `${primary.cinema} · ${timesText}${priceSuffix}`
-          : `${primary.cinema} +${uniqueCins.length - 1} · ${fmtTime(primary.time)}${priceSuffix}`;
-
-      const fallbackHtml = `<div class="poster-fallback">
-             <span class="pf-year">${esc(f.year || cityMeta().state)}</span>
-             <span class="pf-title">${esc(f.title)}</span>
-             <span class="pf-cin">${esc(primary.cinema)}</span>
-           </div>`;
-
-      const posterHtml =
-        f.poster && f.poster.startsWith("http")
-          ? `<img src="${esc(f.poster)}" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" /><div class="poster-fallback" style="display:none"><span class="pf-year">${esc(f.year || cityMeta().state)}</span><span class="pf-title">${esc(f.title)}</span><span class="pf-cin">${esc(primary.cinema)}</span></div>`
-          : fallbackHtml;
-
-
-      const scoreHtml =
-        f.letterboxdRating !== null
-          ? `<span class="entry-score" title="Letterboxd rating">${lbDotsSvg}${f.letterboxdRating.toFixed(2)}</span>`
-          : `<span class="entry-score none">-</span>`;
-
-      const interestingTags = f.tags.filter((t) =>
-        ["35mm", "70mm", "16mm", "4K", "Double Feature", "Sun Classics", "Q&A", "Live Score", "Restoration"].includes(t) ||
-        t.startsWith("Double bill with")
-      );
-      const tagsHtml = interestingTags.length
-        ? `<div class="entry-tags">${interestingTags.slice(0, 2).map((t) => `<span class="entry-tag">${esc(t)}</span>`).join("")}</div>`
-        : "";
-
-      return `
-        <button class="film-entry" data-film-id="${esc(f.id)}">
-          <div class="poster-box">${posterHtml}</div>
-          <div class="entry-head">
-            <div class="entry-title">${esc(f.title)}${f.year ? `<span class="entry-year">${f.year}</span>` : ""}</div>
-            ${scoreHtml}
-          </div>
-          <div class="entry-sub">${esc(cinLine)}</div>
-          ${tagsHtml}
-        </button>
-      `;
-    }
-
-    function activeFilters() {
-      const labels = [];
-      if (state.nearMe && state.userCoords) labels.push(`${state.radiusKm} km`);
-      if (state.era === "classic") labels.push("Older < 2020");
-      else if (state.era === "pre2000") labels.push("Pre-2000");
-      else if (state.era === "new") labels.push("New 2025+");
-      if (state.cinemas.size === 1) labels.push([...state.cinemas][0]);
-      else if (state.cinemas.size > 1) labels.push(`${state.cinemas.size} cinemas`);
-      if (state.search.trim()) labels.push(`"${state.search.trim()}"`);
-      return labels;
-    }
-
-    function resetFilters() {
-      state.era = "all";
-      state.date = "all";
-      state.sort = "rating";
-      state.cinemas.clear();
-      leaveCinemaUrl();
-      state.nearMe = false;
-      clearTimeout(searchTimer);
-      trackFilter("reset", "all");
-      state.search = "";
-      $("searchInput").value = "";
-      refreshListings();
-    }
-
-    function render() {
-      if (!state.data) return;
-      const items = filterFilms();
-      const wall = $("wall");
-
-      // Update cinema toggle button label
-      const cBtn = $("cinemaToggle");
-      const availCount = visibleCinemas().length;
-      if (state.cinemas.size === 0) {
-        cBtn.textContent = state.nearMe && state.userCoords ? `Cinemas (${availCount})` : "Cinemas";
-        cBtn.classList.remove("has-filter");
-      } else if (state.cinemas.size === 1) {
-        cBtn.textContent = [...state.cinemas][0];
-        cBtn.classList.add("has-filter");
-      } else {
-        cBtn.textContent = `${state.cinemas.size} of ${availCount} cinemas`;
-        cBtn.classList.add("has-filter");
-      }
-
-      const flags = activeFilters();
-      const hasFlags = flags.length > 0;
-      const filterTitle = flags.join(" · ");
-
-      if (!items.length) {
-        const msg = state.nearMe && state.userCoords
-          ? `No screenings within ${state.radiusKm} km of your location.`
-          : "No screenings match those filters.";
-        wall.innerHTML = `<div class="empty-state">${msg}<br><button id="resetBtn">Reset filters</button></div>`;
-        $("resetBtn").addEventListener("click", resetFilters);
-        return;
-      }
-
-      const sortList = (list) => {
-        return [...list].sort((a, b) => {
-          if (state.sort === "time") {
-            const ta = a.sessions[0].time;
-            const tb = b.sessions[0].time;
-            if (ta !== tb) return ta.localeCompare(tb);
-            return (b.film.letterboxdRating ?? -1) - (a.film.letterboxdRating ?? -1);
-          }
-          if (state.sort === "price") {
-            const pa = minSessionPrice(a.sessions) ?? 9999;
-            const pb = minSessionPrice(b.sessions) ?? 9999;
-            if (pa !== pb) return pa - pb;
-            return (b.film.letterboxdRating ?? -1) - (a.film.letterboxdRating ?? -1);
-          }
-          const ra = a.film.letterboxdRating ?? -1;
-          const rb = b.film.letterboxdRating ?? -1;
-          if (rb !== ra) return rb - ra;
-          return (b.film.letterboxdRatingsCount || 0) - (a.film.letterboxdRatingsCount || 0);
-        });
-      };
-
-      // Direction B: Giant Day-Column Wall
-      const byDate = new Map();
-      for (const { film, sessions } of items) {
-        const filmByDay = new Map();
-        for (const s of sessions) {
-          if (!filmByDay.has(s.date)) filmByDay.set(s.date, []);
-          filmByDay.get(s.date).push(s);
-        }
-        for (const [d, ds] of filmByDay.entries()) {
-          if (!byDate.has(d)) byDate.set(d, []);
-          byDate.get(d).push({ film, sessions: ds });
-        }
-      }
-
-      // Unfiltered film count per day so narrowed days read "5 of 41 films"
-      const baseCounts = new Map();
-      if (hasFlags) {
-        const cutoff = cityCutoff(cityMeta().timeZone);
-        for (const f of state.data.films) {
-          const seenDays = new Set();
-          for (const s of f.sessions) {
-            if (isUpcomingSession(s, cutoff)) {
-              seenDays.add(s.date);
-            }
-          }
-          for (const d of seenDays) baseCounts.set(d, (baseCounts.get(d) || 0) + 1);
-        }
-      }
-
-      const today = cityToday(cityMeta().timeZone);
-      const sortedDates = [...byDate.keys()].sort();
-      wall.innerHTML = sortedDates
-        .map((d) => {
-          const list = sortList(byDate.get(d), d);
-          const p = dayParts(d, today);
-          const base = baseCounts.get(d);
-          const narrowed = hasFlags && base && base > list.length;
-          const countText = narrowed
-            ? `${list.length} of ${base} films`
-            : `${list.length} film${list.length === 1 ? "" : "s"}`;
-          return `
-            <section class="day-row">
-              <div class="day-col">
-                <div class="day-sticky">
-                  <div class="day-sticky-left">
-                    <div class="day-num">${p.num}</div>
-                    <div class="day-label">${p.label}</div>
-                  </div>
-                  <div class="day-count${narrowed ? " filtered" : ""}"${narrowed ? ` title="${esc(filterTitle)}"` : ""}>${countText}${narrowed ? '<button class="day-clear" type="button">Clear</button>' : ""}</div>
-                </div>
-              </div>
-              <div class="poster-grid">
-                ${list.map(({ film, sessions }) => renderCard(film, sessions)).join("")}
-              </div>
-            </section>
-          `;
-        })
-        .join("");
-    }
-
-    let sheetOpener;
-    let savedScrollY = 0;
-
-    function lockBodyScroll() {
-      if (document.body.classList.contains("sheet-open")) return;
-      savedScrollY = window.scrollY || window.pageYOffset || 0;
-      document.body.style.top = `-${savedScrollY}px`;
-      document.body.classList.add("sheet-open");
-    }
-
-    function unlockBodyScroll() {
-      if (!document.body.classList.contains("sheet-open")) return;
-      document.body.classList.remove("sheet-open");
-      document.body.style.top = "";
-      window.scrollTo(0, savedScrollY);
-    }
-
-    function openSheet(filmId) {
-      const f = state.data.films.find((x) => x.id === filmId);
-      if (!f) return;
-      activeFilm = f;
-      clearTimeout(shareResetTimer);
-      $("sheetShare").textContent = "Share";
-      syncCityUrl(state.city, filmSlug(f));
-      document.title = `${f.title}${f.letterboxdRating !== null ? ` (${f.letterboxdRating.toFixed(2)}★)` : ""} | ${cityMeta().name} screenings on cinesweep`;
-
-      const cutoff = cityCutoff(cityMeta().timeZone);
-      const sess = f.sessions.filter((s) => {
-        if (!visibleSession(s, cutoff)) return false;
-        if (state.cinemas.size && !state.cinemas.has(s.cinema)) return false;
-        return true;
-      });
-
-      // Group sessions by date -> cinema
-      const byDay = new Map();
-      for (const s of sess) {
-        if (!byDay.has(s.date)) byDay.set(s.date, new Map());
-        const cmap = byDay.get(s.date);
-        if (!cmap.has(s.cinema)) cmap.set(s.cinema, { suburb: s.suburb, list: [] });
-        cmap.get(s.cinema).list.push(s);
-      }
-
-      const metaParts = [];
-      if (f.year) metaParts.push(f.year);
-      if (f.director) metaParts.push(f.director);
-      if (f.runtime) metaParts.push(`${f.runtime} min`);
-
-      const posterHtml = `<div class="sheet-poster" aria-hidden="true">
-        ${f.poster ? `<img src="${esc(f.poster)}" alt="" onerror="this.remove()" />` : ""}
-        <div class="poster-fallback"><span class="pf-year">${esc(f.year || cityMeta().state)}</span>
-          <span class="pf-title">${esc(f.title)}</span><span class="pf-cin">${esc(sess[0]?.cinema || "")}</span></div>
-      </div>`;
-
-      const lbHtml =
-        f.letterboxdRating !== null
-          ? `<a class="sheet-lb" href="${esc(f.letterboxdUrl)}" target="_blank" rel="noopener">
-               ${lbDotsSvg}<strong>${f.letterboxdRating.toFixed(2)}</strong>
-               <span>Letterboxd${f.letterboxdRatingsCount ? ` (${fmtCount(f.letterboxdRatingsCount)})` : ""}</span>
-             </a>`
-          : f.letterboxdUrl
-          ? `<a class="sheet-lb" href="${esc(f.letterboxdUrl)}" target="_blank" rel="noopener"><span>View on Letterboxd</span></a>`
-          : "";
-
-      const today = cityToday(cityMeta().timeZone);
-      const anyPriced = sess.some((s) => typeof s.price === "number");
-      const sessionsHtml = [...byDay.entries()]
-        .sort(([a], [b]) => a.localeCompare(b))
-        .map(([d, cmap]) => {
-          const p = dayParts(d, today);
-          const entries = [...cmap.entries()].sort(([, a], [, b]) => {
-            const pa = minSessionPrice(a.list) ?? 9999;
-            const pb = minSessionPrice(b.list) ?? 9999;
-            return pa - pb;
-          });
-          const rows = entries
-            .map(([cin, { suburb, list }]) => {
-              const ps = list.map((s) => s.price).filter((v) => typeof v === "number");
-              const lo = ps.length ? Math.min(...ps) : null;
-              const hi = ps.length ? Math.max(...ps) : null;
-              const mixed = lo !== null && hi > lo;
-              const priceLabel = lo === null ? "" : mixed ? `${fmtPrice(lo)} to ${fmtPrice(hi)}` : fmtPrice(lo);
-              const subMeta = [suburb, priceLabel].filter(Boolean).join(" · ");
-              return `
-              <div class="sheet-cin-row">
-                <div class="sheet-cin-name">${esc(cin)}<small>${esc(subMeta)}</small></div>
-                <div class="sheet-times">
-                  ${list.map((s) => `<a class="time-btn" data-cinema="${esc(cin)}" data-date="${esc(d)}" data-time="${esc(s.time)}" href="${esc(s.bookingUrl)}" target="_blank" rel="noopener">${fmtTime(s.time)}${mixed && typeof s.price === "number" ? `<span class="time-price">${fmtPrice(s.price)}</span>` : ""}</a>`).join("")}
-                </div>
-              </div>`;
-            })
-            .join("");
-          return `<div class="sheet-day"><h3 class="sheet-day-title">${p.full}</h3>${rows}</div>`;
-        })
-        .join("") + (anyPriced ? `<p class="price-note">Prices are estimated standard adult fares (incl. cheap days &amp; special formats).</p>` : "");
-
-      const trailerId = f.trailerEmbed?.match(/(?:embed\/|[?&]v=)([A-Za-z0-9_-]{11})(?=[?&#/]|$)/)?.[1];
-      const aboutHtml =
-        f.tagline || f.synopsis || f.trailerEmbed
-          ? `<div class="sheet-about">
-               ${f.tagline ? `<div class="sheet-tagline">${esc(f.tagline)}</div>` : ""}
-               ${f.synopsis ? `<p class="sheet-synopsis">${esc(f.synopsis)}</p>` : ""}
-               ${f.trailerEmbed ? `<div id="trailerSlot"><button type="button" class="trailer-play">${trailerId ? `<img src="https://i.ytimg.com/vi/${trailerId}/hqdefault.jpg" alt="" loading="lazy">` : ""}<span>Play trailer</span></button></div>` : ""}
-             </div>`
-          : "";
-
-      $("sheetKicker").textContent = `${sess.length} screening${sess.length === 1 ? "" : "s"} in ${cityMeta().name}`;
-      $("sheetBody").innerHTML = `
-        <div class="sheet-info">
-          <div class="sheet-hero">
-            ${posterHtml}
-            <div>
-              <h2 class="sheet-title" id="sheetTitle">${esc(f.title)}</h2>
-              <div class="sheet-meta">${esc(metaParts.join(" · "))}</div>
-              ${f.genres?.length ? `<div class="sheet-meta">${esc(f.genres.slice(0, 4).join(", "))}</div>` : ""}
-              ${lbHtml}
-            </div>
-          </div>
-          ${aboutHtml}
-        </div>
-        <div class="sheet-sessions">${sessionsHtml}</div>
-      `;
-
-      const filmProps = { film: f.title, rating: f.letterboxdRating };
-      trackEvent("film_open", filmProps);
-      function trackLink(e) {
-        if (e.type === "auxclick" && e.button !== 1) return;
-        if (e.type === "click" && e.target.closest(".trailer-play")) {
-          const url = new URL(trailerId ? `https://www.youtube-nocookie.com/embed/${trailerId}` : f.trailerEmbed);
-          url.searchParams.set("autoplay", "1");
-          $("trailerSlot").innerHTML = `<iframe class="trailer-frame" title="${esc(f.title)} trailer" src="${esc(url.href)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-          $("trailerSlot").firstElementChild.focus();
-        }
-        const link = e.target.closest("a");
-        if (link?.matches(".sheet-lb")) trackEvent("letterboxd_click", filmProps);
-        if (link?.matches(".time-btn")) trackEvent("booking_click", { film: f.title, ...link.dataset });
-      }
-      $("sheetBody").onclick = trackLink;
-      $("sheetBody").onauxclick = trackLink;
-      sheetOpener = document.activeElement;
-      $("sheet").scrollTop = 0;
-      lockBodyScroll();
-      document.querySelector(".masthead").inert = true;
-      $("dateStrip").inert = true;
-      $("wall").inert = true;
-      $("sheet").inert = false;
-      $("sheet").classList.add("open");
-      $("sheet").setAttribute("aria-hidden", "false");
-      $("sheetClose").focus({ preventScroll: true });
-    }
-
-    function closeSheet() {
-      if (!$("sheet").classList.contains("open")) return;
-      activeFilm = null;
-      clearTimeout(shareResetTimer);
-      $("sheetShare").textContent = "Share";
-      syncCityUrl(state.city, null);
-      if (state.data) document.title = `cinesweep | ${cityMeta().name} cinema screenings`;
-      $("sheet").inert = true;
-      document.querySelector(".masthead").inert = false;
-      $("dateStrip").inert = false;
-      $("wall").inert = false;
-      sheetOpener?.focus({ preventScroll: true });
-      $("sheet").classList.remove("open");
-      $("sheet").setAttribute("aria-hidden", "true");
-      unlockBodyScroll();
-      // Stop trailer playback after sheet finishes closing
-      setTimeout(() => {
-        if (!$("sheet").classList.contains("open")) {
-          const slot = $("trailerSlot");
-          if (slot) slot.innerHTML = "";
-        }
-      }, 210);
-    }
-
-    function syncControls() {
-      for (const b of $("eraSeg").querySelectorAll("button")) {
-        b.classList.toggle("active", b.dataset.era === state.era);
-      }
-      for (const b of $("sortSeg").querySelectorAll("button")) {
-        b.classList.toggle("active", b.dataset.sort === state.sort);
-      }
-      for (const b of $("dateStrip").querySelectorAll("button")) {
-        b.classList.toggle("active", b.dataset.date === state.date);
-      }
-      for (const b of $("cinemaGrid").querySelectorAll("button")) {
-        b.classList.toggle("selected", state.cinemas.has(b.dataset.cinema));
-      }
-      const activeKm = state.nearMe && state.userCoords ? state.radiusKm : 0;
-      for (const b of $("radiusSeg").querySelectorAll("button")) {
-        b.classList.toggle("active", Number(b.dataset.km) === activeKm);
-      }
-    }
-
-    // Event wiring
-    $("eraSeg").addEventListener("click", (e) => {
-      const btn = e.target.closest("button[data-era]");
-      if (!btn) return;
-      if (state.era === btn.dataset.era) return;
-      state.era = btn.dataset.era;
-      trackFilter("era", state.era);
-      syncControls();
-      render();
-    });
-
-    $("sortSeg").addEventListener("click", (e) => {
-      const btn = e.target.closest("button[data-sort]");
-      if (!btn) return;
-      if (state.sort === btn.dataset.sort) return;
-      state.sort = btn.dataset.sort;
-      trackFilter("sort", state.sort);
-      syncControls();
-      render();
-    });
-
-    $("dateStrip").addEventListener("click", (e) => {
-      const btn = e.target.closest("button[data-date]");
-      if (!btn) return;
-      if (state.date === btn.dataset.date) return;
-      state.date = btn.dataset.date;
-      trackFilter("date", state.date);
-      syncControls();
-      render();
-      // If the strip is pinned, jump back to the top of the films for the new day.
-      const stripHeight = $("dateStrip").offsetHeight;
-      const wallTop = $("wall").getBoundingClientRect().top;
-      if (wallTop < stripHeight) window.scrollBy(0, wallTop - stripHeight);
-    });
-
-    function nearestCitySlug(lat, lon) {
-      let best = state.city || "melbourne";
-      let bestKm = Infinity;
-      for (const [slug, c] of Object.entries(cities)) {
-        const km = haversineKm(lat, lon, c.lat, c.lon);
-        if (km < bestKm) { bestKm = km; best = slug; }
-      }
-      return { slug: best, km: bestKm };
-    }
-
-    let locatingGps = false;
-    $("radiusSeg").addEventListener("click", (e) => {
-      const btn = e.target.closest("button[data-km]");
-      if (!btn || locatingGps) return;
-      const km = Number(btn.dataset.km);
-      if (km === 0) {
-        if (!state.nearMe) return;
-        state.nearMe = false;
-        trackFilter("near", "off");
-        refreshListings();
-        return;
-      }
-      if (state.userCoords) {
-        if (state.nearMe && state.radiusKm === km) return;
-        state.radiusKm = km;
-        state.nearMe = true;
-        trackFilter("near", `${km}km`);
-        refreshListings();
-        return;
-      }
-      if (!navigator.geolocation) {
-        $("nearLabel").textContent = "No GPS";
-        setTimeout(() => { $("nearLabel").textContent = "Near me"; }, 2500);
-        return;
-      }
-      locatingGps = true;
-      $("nearLabel").textContent = "Locating...";
-      navigator.geolocation.getCurrentPosition(
-        (pos) => {
-          locatingGps = false;
-          $("nearLabel").textContent = "Near me";
-          state.userCoords = { lat: pos.coords.latitude, lon: pos.coords.longitude };
-          state.radiusKm = km;
-          state.nearMe = true;
-          trackFilter("near", `${km}km`);
-          const nearest = nearestCitySlug(state.userCoords.lat, state.userCoords.lon);
-          const cur = cities[state.city];
-          if (cur && nearest.slug !== state.city && haversineKm(state.userCoords.lat, state.userCoords.lon, cur.lat, cur.lon) > 100) {
-            loadCity(nearest.slug, true);
-          } else {
-            refreshListings();
-          }
-        },
-        (err) => {
-          locatingGps = false;
-          $("nearLabel").textContent = err.code === 1 ? "Blocked" : "No GPS";
-          setTimeout(() => { $("nearLabel").textContent = "Near me"; }, 3000);
-        },
-        { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 }
-      );
-    });
-
-    $("cinemaToggle").addEventListener("click", () => {
-      const open = $("cinemaDrawer").classList.toggle("open");
-      $("cinemaDrawer").inert = !open;
-      $("cinemaToggle").setAttribute("aria-expanded", String(open));
-    });
-
-    $("clearCinemas").addEventListener("click", () => {
-      if (!state.cinemas.size) return;
-      state.cinemas.clear();
-      leaveCinemaUrl();
-      trackFilter("cinema", "all");
-      syncControls();
-      render();
-    });
-
-    $("cinemaGrid").addEventListener("click", (e) => {
-      const btn = e.target.closest("button[data-cinema]");
-      if (!btn) return;
-      const name = btn.dataset.cinema;
-      if (state.cinemas.has(name)) state.cinemas.delete(name);
-      else state.cinemas.add(name);
-      const routeSlug = routeFromPath().cinemaSlug;
-      if (routeSlug && (state.cinemas.size !== 1 || cinemaSlug([...state.cinemas][0]) !== routeSlug)) {
-        leaveCinemaUrl();
-      }
-      trackFilter("cinema", [...state.cinemas].sort().join(", ") || "all");
-      syncControls();
-      render();
-    });
-
-    let searchTimer;
-    $("searchInput").addEventListener("input", (e) => {
-      state.search = e.target.value;
-      clearTimeout(searchTimer);
-      searchTimer = setTimeout(() => trackFilter("search", state.search.trim() ? "applied" : "cleared"), 400);
-      render();
-    });
-
-    $("wall").addEventListener("click", (e) => {
-      if (e.target.closest(".day-clear")) {
-        resetFilters();
-        return;
-      }
-      const card = e.target.closest("[data-film-id]");
-      if (!card) return;
-      openSheet(card.dataset.filmId);
-    });
-
-    $("sheetShare").addEventListener("click", async () => {
-      if (!activeFilm || !state.city) return;
-      const film = activeFilm;
-      const city = state.city;
-      const url = `${location.origin}/${city}?film=${filmSlug(film)}`;
-      trackEvent("share_click", { film: film.title, rating: film.letterboxdRating });
-      const title = `${film.title} | ${cityMeta().name} screenings on cinesweep`;
-      const text = `${film.title} in ${cityMeta().name} on cinesweep`;
-      const isMobile = window.matchMedia?.("(pointer: coarse)").matches || /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent);
-      if (isMobile && typeof navigator.share === "function") {
-        try {
-          await navigator.share({ title, text, url });
-          return;
-        } catch (err) {
-          if (err?.name === "AbortError") return;
-        }
-      }
-      try {
-        await navigator.clipboard.writeText(url);
-      } catch {
-        const input = document.createElement("textarea");
-        input.value = url;
-        input.style.cssText = "position:fixed;opacity:0;pointer-events:none";
-        $("sheet").append(input);
-        try {
-          input.select();
-          if (!document.execCommand("copy")) return;
-        } catch {
-          return;
-        } finally {
-          input.remove();
-          if (activeFilm === film && state.city === city) $("sheetShare").focus({ preventScroll: true });
-        }
-      }
-      if (activeFilm !== film || state.city !== city) return;
-      clearTimeout(shareResetTimer);
-      $("sheetShare").textContent = "Copied";
-      shareResetTimer = setTimeout(() => { $("sheetShare").textContent = "Share"; }, 1800);
-    });
-
-    $("sheetClose").addEventListener("click", closeSheet);
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeSheet();
-    });
-
-    function refreshListings() {
-      const data = state.data;
-      const { name, timeZone } = cityMeta();
-      const cutoff = cityCutoff(timeZone);
-      updateCinemaDistances();
-      const today = cityToday(timeZone);
-      const dates = new Set();
-      let filmCount = 0;
-      let sessionCount = 0;
-      for (const film of data.films) {
-        const sessions = film.sessions.filter((s) => visibleSession(s, cutoff));
-        if (sessions.length) filmCount++;
-        sessionCount += sessions.length;
-        for (const session of sessions) dates.add(session.date);
-      }
-      const cinemas = visibleCinemas();
-      $("citySubtitle").textContent = `${name} screenings`;
-      $("cinemaGrid").innerHTML = cinemas.map((c) => {
-        const km = state.userCoords ? state.cinemaDistances.get(c.name) : undefined;
-        const meta = km !== undefined ? `${c.suburb ? `${c.suburb} · ` : ""}${fmtKm(km)}` : c.suburb;
-        return `<button class="cin-btn" data-cinema="${esc(c.name)}">${esc(c.name)}<span>${esc(meta)}</span></button>`;
-      }).join("");
-      if (!dates.has(state.date)) state.date = "all";
-      $("dateStrip").innerHTML = '<button class="date-btn" data-date="all">All Days</button>' +
-        [...dates].sort().map((d) => {
-          const p = dayParts(d, today);
-          return `<button class="date-btn" data-date="${esc(d)}"><span class="d-num">${p.num}</span><span class="d-wk">${p.label}</span></button>`;
-        }).join("");
-      syncControls();
-      render();
-    }
-
-    function routeFromPath() {
-      const parts = location.pathname.replace(/^\/+|\/+$/g, "").split("/").filter(Boolean);
-      const seg = parts[0]?.toLowerCase();
-      if (!Object.hasOwn(cities, seg)) return { city: null, cinemaSlug: null };
-      return { city: seg, cinemaSlug: parts.length === 2 ? cinemaSlug(parts[1]) : null };
-    }
-
-    function cityFromPath() {
-      return routeFromPath().city;
-    }
-
-    function syncCityUrl(slug, filmSlugValue) {
-      const url = new URL(location.href);
-      url.pathname = `/${slug}`;
-      url.searchParams.delete("city");
-      if (filmSlugValue) url.searchParams.set("film", filmSlugValue);
-      else if (filmSlugValue === null) url.searchParams.delete("film");
-      history.replaceState(history.state, "", url);
-    }
-
-    function leaveCinemaUrl() {
-      if (!state.city || !routeFromPath().cinemaSlug) return;
-      syncCityUrl(state.city, activeFilm ? filmSlug(activeFilm) : null);
-      if (state.data && !activeFilm) document.title = `cinesweep | ${cityMeta().name} cinema screenings`;
-    }
-
-    async function initialCity() {
-      const pathCity = cityFromPath();
-      if (pathCity) return pathCity;
-      const param = new URL(location.href).searchParams.get("city");
-      if (Object.hasOwn(cities, param)) return param;
-      try {
-        const saved = localStorage.getItem("cinesweep_city");
-        if (Object.hasOwn(cities, saved)) return saved;
-      } catch { /* Storage may be unavailable. */ }
-      try {
-        const response = await fetch("/api/geo", { signal: AbortSignal.timeout(1500) });
-        if (response.ok) {
-          const { nearestCity } = await response.json();
-          if (Object.hasOwn(cities, nearestCity)) return nearestCity;
-        }
-      } catch { /* Static hosts can serve listings without a geo endpoint. */ }
-      return "melbourne";
-    }
-
-    async function loadCity(slug, userSelected) {
-      const request = ++cityRequest;
-      $("citySubtitle").textContent = `Loading ${cities[slug].name} screenings...`;
-      try {
-        let data = cityCache.get(slug);
-        if (!data) {
-          const response = await fetch(`/data/${slug}.json`);
-          if (!response.ok) throw new Error("Listings unavailable");
-          data = await response.json();
-          cityCache.set(slug, data);
-        }
-        if (request !== cityRequest) return;
-        const url = new URL(location.href);
-        if ($("sheet").classList.contains("open")) closeSheet();
-        clearTimeout(searchTimer);
-        state.city = slug;
-        state.data = data;
-        state.date = "all";
-        state.cinemas.clear();
-        const route = routeFromPath();
-        let matchedCinema = null;
-        if (!userSelected && route.city === slug && route.cinemaSlug) {
-          matchedCinema = (data.cinemas || []).find((c) => cinemaSlug(c.name) === route.cinemaSlug) || null;
-          if (matchedCinema) state.cinemas.add(matchedCinema.name);
-        }
-        if (userSelected) {
-          const film = findFilmBySlug(data.films, url.searchParams.get("film"));
-          syncCityUrl(slug, film ? filmSlug(film) : null);
-          try { localStorage.setItem("cinesweep_city", slug); } catch { /* Storage is optional. */ }
-          trackFilter("city", slug);
-        } else if (matchedCinema) {
-          const canonicalPath = `/${slug}/${cinemaSlug(matchedCinema.name)}`;
-          if (url.pathname !== canonicalPath || url.searchParams.has("city")) {
-            url.pathname = canonicalPath;
-            url.searchParams.delete("city");
-            history.replaceState(history.state, "", url);
-          }
-        } else if (url.searchParams.has("city") || url.pathname === "/" || (route.city && url.pathname !== `/${slug}`)) {
-          syncCityUrl(slug, undefined);
-        }
-        document.title = matchedCinema
-          ? `${matchedCinema.name} ${cityMeta().name} screenings & Letterboxd ratings | cinesweep`
-          : `cinesweep | ${cityMeta().name} cinema screenings`;
-        for (const button of $("cityStrip").children) {
-          const active = button.dataset.city === slug;
-          button.classList.toggle("active", active);
-          button.setAttribute("aria-pressed", String(active));
-          if (active) button.scrollIntoView({ block: "nearest", inline: "nearest" });
-        }
-        refreshListings();
-        const requestedFilm = new URL(location.href).searchParams.get("film");
-        if (requestedFilm) {
-          const found = findFilmBySlug(data.films, requestedFilm);
-          if (found) openSheet(found.id);
-        }
-        if (!pageViewed) {
-          trackPageView();
-          pageViewed = true;
-        }
-      } catch {
-        if (request === cityRequest) {
-          $("citySubtitle").textContent = `Could not load ${cities[slug].name}. Select the city to retry.`;
-        }
-      }
-    }
-
-    $("cityStrip").innerHTML = Object.entries(cities).map(([slug, city]) =>
-      `<button class="date-btn" data-city="${slug}" aria-pressed="false">${city.name}</button>`
-    ).join("");
-    $("cityStrip").addEventListener("click", (e) => {
-      const button = e.target.closest("button[data-city]");
-      if (button) loadCity(button.dataset.city, true);
-    });
-    const dateStrip = $("dateStrip");
-    new ResizeObserver(() => {
-      document.documentElement.style.setProperty("--date-strip-height", `${dateStrip.offsetHeight}px`);
-    }).observe(dateStrip);
-    initialCity().then((slug) => {
-      if (!cityRequest) loadCity(slug, false);
-    });
-  </script>
+  <script type="module" src="/app.js"></script>
 </body>
 </html>

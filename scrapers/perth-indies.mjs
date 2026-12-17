@@ -1,5 +1,5 @@
 import { collect, dated, links, page, schema, moonlight } from "../lib/perth-adelaide.mjs";
-import { mapLimit, parseTimeTo24h } from "../lib/utils.mjs";
+import { mapLimit, mapLimitSettled, parseTimeTo24h } from "../lib/utils.mjs";
 
 async function luna() {
   const venues = [["luna-leederville","Leederville"], ["luna-on-sx","Fremantle"], ["windsor-cinema","Nedlands"], ["outdoor","Leederville"]];
@@ -25,7 +25,7 @@ async function revival(today) {
 async function rooftop() {
   const url = "https://rooftopmovies.com.au/whats-on", $ = await page(url);
   const movies = links($, '.event-container a[href*="/movie/"]',url);
-  return (await mapLimit(movies, 3, async movie => {
+  return (await mapLimitSettled(movies, 3, async movie => {
     const doc = await page(movie);
     return doc("button[data-date][data-performance]").toArray().map(el => {
       const text = doc(el).find(".event_time").text().trim();
@@ -44,7 +44,7 @@ async function somerville() {
   const $ = await page(hub);
   const season = new URL(hub).pathname.split("/").slice(0,-1).join("/")+"/";
   const movies = links($,`a[href*="${season}"]`,base).filter(u => u !== hub);
-  return (await mapLimit(movies, 3, async url => {
+  return (await mapLimitSettled(movies, 3, async url => {
     const doc = await page(url), film = JSON.parse(doc("#__NEXT_DATA__").text()).props.pageProps.pageData;
     const rows = [];
     for (const block of film.performances?.items || []) {
@@ -65,7 +65,7 @@ async function somerville() {
 async function camelot() {
   const base = "https://megatix.com.au/camelot-arts-club";
   const urls = links(await page(base),'a[href*="/events/"]',base);
-  return (await mapLimit(urls, 3, async url => {
+  return (await mapLimitSettled(urls, 3, async url => {
     const $ = await page(url), event = schema($).find(e => e["@type"] === "Event");
     const time = $("body").text().match(/Screening:\s*(\d{1,2}[.:]\d{2}\s*[ap]m)/i)?.[1];
     if (!time || !event || event.location?.name !== "Camelot Arts Club") return [];

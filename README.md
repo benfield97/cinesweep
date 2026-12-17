@@ -1,6 +1,6 @@
 # CineSweep
 
-Find independent, arthouse and selected chain screenings across all eight Australian capitals. Browse by city, date or cinema, compare Letterboxd ratings, and book directly with the venue. [Browse screenings](https://cinesweep.com).
+Find independent, arthouse and selected chain screenings across all eight Australian capitals and Wollongong. Browse by city, date or cinema, compare Letterboxd ratings, and book directly with the venue. [Browse screenings](https://cinesweep.com).
 
 ## Coverage
 
@@ -35,7 +35,7 @@ Each module in `scrapers/` reads a cinema timetable or public booking feed. The 
 
 All cities share the Letterboxd cache at `data/letterboxd-cache.json`. When the same title and year appear in several cities, one lookup enriches every copy.
 
-- `public/data/cities.json` lists the eight capitals, their time zones, counts and schedule URLs.
+- `public/data/cities.json` lists supported cities, their time zones, counts and schedule URLs.
 - `public/data/<city>.json` contains the local schedule, ratings and cinema list for one capital. Each cinema has an `indie` or `chain` tier.
 - `public/data.json` is a byte-for-byte copy of the Melbourne schedule for older clients.
 

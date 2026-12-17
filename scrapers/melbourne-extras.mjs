@@ -1,12 +1,12 @@
 import { load } from "cheerio";
-import { cityToday, mapLimit, parseTimeTo24h } from "../lib/utils.mjs";
+import { cityToday, mapLimitSettled, parseTimeTo24h } from "../lib/utils.mjs";
 import { page, request, session, inWindow, dayLabel } from "../lib/cinema-listings.mjs";
 import { village } from "../lib/village-listings.mjs";
 
 const tz = "Australia/Melbourne";
 const row = fields => session({city:"melbourne", ...fields});
 const schedule = "https://cinematimes.com/au/melbourne/cinemas/";
-export async function indexedVenues() {
+async function indexedVenues() {
   const $ = await page(schedule);
   const hrefs = new Set($('a[href*="/cinemas/"]').map((_,e)=>e.attribs.href).get());
   return [...hrefs].filter(h => /^\/au\/(melbourne|epping-vic|ringwood|sunbury|frankston|dandenong|werribee)\/cinemas\/(hoyts-|reading-|chinatown-|moonlight-|imax-|waverley-|metro-|united-)/.test(h))
@@ -14,7 +14,7 @@ export async function indexedVenues() {
 }
 async function indexed() {
   const venues = await indexedVenues();
-  const batches = await mapLimit(venues,1,async url=>{
+  const batches = await mapLimitSettled(venues,1,async url=>{
     await new Promise(resolve => setTimeout(resolve,6000));
     const $ = await page(url);
     const theatre = $('script[type="application/ld+json"]').map((_,e)=>JSON.parse($(e).text())).get().find(x=>x["@type"]==="MovieTheater");
@@ -36,7 +36,7 @@ async function fomo() {
   return films.data.flatMap(({info:m,showTimes}) => showTimes.filter(s=>inWindow(s.time.slice(0,10),tz)).map(s=>row({
     cinema:"FOMO Cinemas",suburb:"Brunswick East",rawTitle:m.Title,date:s.time.slice(0,10),time:s.time.slice(11,16),
     bookingUrl:`https://fomocinemas.com.au/movie-details/${m.ID}/${encodeURIComponent(m.Title)}?sessionId=${s.sessionId}`,
-    synopsis:m.Synopsis || null,runtime:m.RunTime > 1 ? Number(m.RunTime) : null, poster:/^https:\/\//.test(m.GraphicUrl)?m.GraphicUrl:null
+    synopsis:m.Synopsis || null,runtime:m.RunTime > 1 ? Number(m.RunTime) : null, poster:m.GraphicUrl?.startsWith('https://')?m.GraphicUrl:null
   })));
 }
 async function peninsula() {
@@ -88,7 +88,7 @@ async function dromana() {
   const url = "https://www.flicks.com.au/cinema/dromana-drive-in/";
   const $ = await page(url);
   const dates = $(".js--timesTab[data-date]").map((_,e)=>e.attribs["data-date"]).get().filter(d=>inWindow(d,tz));
-  const batches = await mapLimit(dates,2,async date=>{
+  const batches = await mapLimitSettled(dates,2,async date=>{
     const response = await request(`https://www.flicks.com.au/cinema/sessions/dromana-drive-in/${date}/`,{headers:{"is-ajax-call":"yes"}});
     const film = load(await response.text());
     return film('article a.times-calendar-times__button[href*="dromanadrivein.com.au/checkout/"]').map((_,a)=>row({cinema:"Dromana Drive-In",suburb:"Dromana",
@@ -117,16 +117,8 @@ async function summer() {
   if (cityToday(tz) > "2026-12-25" || cityToday(tz,14) < "2026-12-10") return [];
   const capitol = "https://www.rmit.edu.au/thecapitol/events/2026/december/christmas-cinema";
   const fed = "https://fedsquare.com/events/outdoor-cinema-christmas/";
-  const bun = "https://www.bunjilplace.com.au/events/christmas-family-film-%E2%80%93-get-santa";
-  const library = "https://whatson.melbourne.vic.gov.au/things-to-do/library-cinema-at-narrm-ngarrgu";
-  const [c,f,b,l] = await Promise.all([page(capitol),page(fed),page(bun),page(library)]);
+  const [c,f] = await Promise.all([page(capitol),page(fed)]);
   const rows = [];
-  const libraryDate = l("main time[datetime]").first().attr("datetime");
-  const libraryTitle = l("main p").first().text().match(/^(.+?) \([A-Z0-9+]+\) is a /)?.[1];
-  const libraryTime = l("main").text().match(/Thu 10 Dec\s+(\d+[.:]\d+\s*[ap]m)/i)?.[1];
-  if (libraryTitle && libraryTime && libraryDate === "2026-12-10" && inWindow(libraryDate,tz)) {
-    rows.push(row({cinema:"narrm ngarrgu Library Cinema",suburb:"Melbourne",rawTitle:libraryTitle,date:libraryDate,time:parseTimeTo24h(libraryTime.replace(".",":")),bookingUrl:library,tags:["Free"]}));
-  }
   c("li").each((_,e)=>{
     const m = c(e).text().trim().match(/^\w{3} (\d+ Dec), ([\d.]+[ap]m): (.+)$/i);
     const date = m && dayLabel(m[1],tz);
@@ -137,8 +129,6 @@ async function summer() {
     const date = m && dayLabel(m[1],tz);
     if (date) rows.push(row({cinema:"Fed Square Outdoor Cinema",suburb:"Melbourne",rawTitle:f(e).prev().text().trim(),date,time:parseTimeTo24h(m[2]),bookingUrl:fed,tags:["Free","Outdoor"]}));
   });
-  const times = b("body").text().match(/(\d+[.:]\d+\s*[ap]m)\s+Christmas film\s*-\s*([^()]+)\s*\(PG\)/i);
-  if (times && inWindow("2026-12-12",tz) && /12 Dec 2026/.test(b("body").text())) rows.push(row({cinema:"Bunjil Place Plaza",suburb:"Narre Warren",rawTitle:times[2].trim(),date:"2026-12-12",time:parseTimeTo24h(times[1].replace(".",":")),bookingUrl:bun,tags:["Free","Outdoor"]}));
   return rows;
 }
 export async function scrape() {

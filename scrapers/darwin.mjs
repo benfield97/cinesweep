@@ -1,4 +1,4 @@
-import { HEADERS, isoToCity, mapLimit } from "../lib/utils.mjs";
+import { HEADERS, isoToCity, mapLimitSettled } from "../lib/utils.mjs";
 import { page, upcoming, veeziListings } from "../lib/brisbane-darwin-feeds.mjs";
 
 const zone = "Australia/Darwin";
@@ -8,7 +8,7 @@ async function event(cinema, suburb, slug) {
   if (!$("#session-data").length) throw new Error(`Missing Event listings for ${slug}`);
   const events = $('script[type="application/ld+json"]').toArray().flatMap(el => JSON.parse($(el).text()));
   const urls = [...new Set(events.map(event => event.workPresented?.url).filter(Boolean))];
-  const details = await mapLimit(urls, 3, async url => {
+  const details = await mapLimitSettled(urls, 3, async url => {
     const doc = await page(url, HEADERS);
     return doc('script[type="application/ld+json"]').toArray()
       .map(el => JSON.parse(doc(el).text())).find(item => item["@type"] === "Movie");

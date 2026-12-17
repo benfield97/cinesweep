@@ -2,16 +2,52 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cinesweep.com/</loc></url>
   <url><loc>https://cinesweep.com/melbourne</loc></url>
+  <url><loc>https://cinesweep.com/melbourne/tonight</loc></url>
+  <url><loc>https://cinesweep.com/melbourne/best-rated</loc></url>
+  <url><loc>https://cinesweep.com/melbourne/cheap-tickets</loc></url>
+  <url><loc>https://cinesweep.com/melbourne/classic-movies</loc></url>
   <url><loc>https://cinesweep.com/sydney</loc></url>
+  <url><loc>https://cinesweep.com/sydney/tonight</loc></url>
+  <url><loc>https://cinesweep.com/sydney/best-rated</loc></url>
+  <url><loc>https://cinesweep.com/sydney/cheap-tickets</loc></url>
+  <url><loc>https://cinesweep.com/sydney/classic-movies</loc></url>
+  <url><loc>https://cinesweep.com/wollongong</loc></url>
+  <url><loc>https://cinesweep.com/wollongong/tonight</loc></url>
+  <url><loc>https://cinesweep.com/wollongong/best-rated</loc></url>
+  <url><loc>https://cinesweep.com/wollongong/cheap-tickets</loc></url>
+  <url><loc>https://cinesweep.com/wollongong/classic-movies</loc></url>
   <url><loc>https://cinesweep.com/brisbane</loc></url>
+  <url><loc>https://cinesweep.com/brisbane/tonight</loc></url>
+  <url><loc>https://cinesweep.com/brisbane/best-rated</loc></url>
+  <url><loc>https://cinesweep.com/brisbane/cheap-tickets</loc></url>
+  <url><loc>https://cinesweep.com/brisbane/classic-movies</loc></url>
   <url><loc>https://cinesweep.com/perth</loc></url>
+  <url><loc>https://cinesweep.com/perth/tonight</loc></url>
+  <url><loc>https://cinesweep.com/perth/best-rated</loc></url>
+  <url><loc>https://cinesweep.com/perth/cheap-tickets</loc></url>
+  <url><loc>https://cinesweep.com/perth/classic-movies</loc></url>
   <url><loc>https://cinesweep.com/adelaide</loc></url>
+  <url><loc>https://cinesweep.com/adelaide/tonight</loc></url>
+  <url><loc>https://cinesweep.com/adelaide/best-rated</loc></url>
+  <url><loc>https://cinesweep.com/adelaide/cheap-tickets</loc></url>
+  <url><loc>https://cinesweep.com/adelaide/classic-movies</loc></url>
   <url><loc>https://cinesweep.com/canberra</loc></url>
+  <url><loc>https://cinesweep.com/canberra/tonight</loc></url>
+  <url><loc>https://cinesweep.com/canberra/best-rated</loc></url>
+  <url><loc>https://cinesweep.com/canberra/cheap-tickets</loc></url>
+  <url><loc>https://cinesweep.com/canberra/classic-movies</loc></url>
   <url><loc>https://cinesweep.com/hobart</loc></url>
+  <url><loc>https://cinesweep.com/hobart/tonight</loc></url>
+  <url><loc>https://cinesweep.com/hobart/best-rated</loc></url>
+  <url><loc>https://cinesweep.com/hobart/cheap-tickets</loc></url>
+  <url><loc>https://cinesweep.com/hobart/classic-movies</loc></url>
   <url><loc>https://cinesweep.com/darwin</loc></url>
-  <url><loc>https://cinesweep.com/melbourne/acmi</loc></url>
+  <url><loc>https://cinesweep.com/darwin/tonight</loc></url>
+  <url><loc>https://cinesweep.com/darwin/best-rated</loc></url>
+  <url><loc>https://cinesweep.com/darwin/cheap-tickets</loc></url>
+  <url><loc>https://cinesweep.com/darwin/classic-movies</loc></url>
   <url><loc>https://cinesweep.com/melbourne/arts-centre-warburton</loc></url>
-  <url><loc>https://cinesweep.com/melbourne/bunjil-place-plaza</loc></url>
+  <url><loc>https://cinesweep.com/melbourne/brunswick-picture-house</loc></url>
   <url><loc>https://cinesweep.com/melbourne/cameo-cinemas</loc></url>
   <url><loc>https://cinesweep.com/melbourne/chinatown-cinema</loc></url>
   <url><loc>https://cinesweep.com/melbourne/cinema-nova</loc></url>
@@ -34,10 +70,8 @@
   <url><loc>https://cinesweep.com/melbourne/hoyts-watergardens</loc></url>
   <url><loc>https://cinesweep.com/melbourne/imax-melbourne</loc></url>
   <url><loc>https://cinesweep.com/melbourne/lido-cinemas</loc></url>
-  <url><loc>https://cinesweep.com/melbourne/melbourne-cin-math-que-at-acmi</loc></url>
   <url><loc>https://cinesweep.com/melbourne/metro-cinemas-boronia</loc></url>
   <url><loc>https://cinesweep.com/melbourne/moonlight-cinema-melbourne</loc></url>
-  <url><loc>https://cinesweep.com/melbourne/narrm-ngarrgu-library-cinema</loc></url>
   <url><loc>https://cinesweep.com/melbourne/palace-balwyn-cinema</loc></url>
   <url><loc>https://cinesweep.com/melbourne/palace-brighton-bay-cinema</loc></url>
   <url><loc>https://cinesweep.com/melbourne/palace-church-street-fka-dendy-brighton</loc></url>
@@ -108,6 +142,9 @@
   <url><loc>https://cinesweep.com/sydney/ritz-cinemas</loc></url>
   <url><loc>https://cinesweep.com/sydney/roseville-cinemas</loc></url>
   <url><loc>https://cinesweep.com/sydney/skyline-drive-in-blacktown</loc></url>
+  <url><loc>https://cinesweep.com/wollongong/event-cinemas-shellharbour</loc></url>
+  <url><loc>https://cinesweep.com/wollongong/gala-cinema</loc></url>
+  <url><loc>https://cinesweep.com/wollongong/hoyts-warrawong</loc></url>
   <url><loc>https://cinesweep.com/brisbane/angelika-film-centre</loc></url>
   <url><loc>https://cinesweep.com/brisbane/bcc-cinemas-capalaba</loc></url>
   <url><loc>https://cinesweep.com/brisbane/bcc-cinemas-chermside</loc></url>
@@ -154,6 +191,7 @@
   <url><loc>https://cinesweep.com/perth/hoyts-karrinyup</loc></url>
   <url><loc>https://cinesweep.com/perth/hoyts-midland-gate</loc></url>
   <url><loc>https://cinesweep.com/perth/hoyts-millennium</loc></url>
+  <url><loc>https://cinesweep.com/perth/hoyts-morley</loc></url>
   <url><loc>https://cinesweep.com/perth/hoyts-rockingham</loc></url>
   <url><loc>https://cinesweep.com/perth/hoyts-southlands</loc></url>
   <url><loc>https://cinesweep.com/perth/hoyts-warwick</loc></url>
@@ -195,18 +233,14 @@
   <url><loc>https://cinesweep.com/canberra/dendy-canberra</loc></url>
   <url><loc>https://cinesweep.com/canberra/hoyts-belconnen</loc></url>
   <url><loc>https://cinesweep.com/canberra/hoyts-woden</loc></url>
-  <url><loc>https://cinesweep.com/canberra/limelight-cinemas-tuggeranong</loc></url>
   <url><loc>https://cinesweep.com/canberra/nfsa-arc-cinema</loc></url>
   <url><loc>https://cinesweep.com/canberra/palace-electric-cinema-canberra</loc></url>
-  <url><loc>https://cinesweep.com/hobart/mystate-bank-arena-outdoor-cinema</loc></url>
   <url><loc>https://cinesweep.com/hobart/rewind-cinema-at-kingborough-community-hub</loc></url>
-  <url><loc>https://cinesweep.com/hobart/rewind-cinema-at-soho-arts</loc></url>
   <url><loc>https://cinesweep.com/hobart/state-cinema</loc></url>
   <url><loc>https://cinesweep.com/hobart/village-cinemas-eastlands</loc></url>
   <url><loc>https://cinesweep.com/hobart/village-cinemas-glenorchy</loc></url>
   <url><loc>https://cinesweep.com/hobart/village-cinemas-hobart</loc></url>
   <url><loc>https://cinesweep.com/darwin/bcc-cinemas-casuarina</loc></url>
   <url><loc>https://cinesweep.com/darwin/darwin-film-society-at-magnt</loc></url>
-  <url><loc>https://cinesweep.com/darwin/deckchair-cinema</loc></url>
   <url><loc>https://cinesweep.com/darwin/event-cinemas-palmerston</loc></url>
 </urlset>

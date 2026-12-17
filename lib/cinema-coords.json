@@ -299,6 +299,10 @@
     "lat": -37.75343,
     "lon": 145.68952
   },
+  "melbourne::Brunswick Picture House": {
+    "lat": -37.76611,
+    "lon": 144.9625
+  },
   "melbourne::Bunjil Place Plaza": {
     "lat": -38.0201,
     "lon": 145.2989
@@ -798,5 +802,17 @@
   "sydney::Skyline Drive-In Blacktown": {
     "lat": -33.80526,
     "lon": 150.9041
+  },
+  "wollongong::Gala Cinema": {
+    "lat": -34.485,
+    "lon": 150.88798
+  },
+  "wollongong::Hoyts Warrawong": {
+    "lat": -34.486685,
+    "lon": 150.888986
+  },
+  "wollongong::Event Cinemas Shellharbour": {
+    "lat": -34.56412,
+    "lon": 150.83522
   }
 }
