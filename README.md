@@ -34,7 +34,9 @@ Open http://127.0.0.1:3456. To preview the checked-in listings, you can skip the
 
 ## How listings work
 
-Each module in `scrapers/` reads a cinema timetable or public booking feed. The runner cleans titles, groups films and removes duplicate sessions. CineSweep uses the Claude CLI and a TMDB_API_KEY to identify films. One headless Camoufox browser (now packaged as Camoucat) reads public film pages using saved links or TMDB IDs. The browser stops on a 403 or 429 and the refresh continues with saved scores and TMDB data.
+Each module in `scrapers/` reads a cinema timetable or public booking feed. The runner cleans titles, groups films and removes duplicate sessions. CineSweep uses the Claude CLI and a TMDB_API_KEY to identify films. One headless Camoufox browser (now packaged as Camoucat) reads public film pages using saved links or TMDB IDs. A timed-out lookup retries after 5, 15 and 45 seconds within the 15-minute batch limit. Missing films skip retries. The browser stops on a 403 or 429 and the refresh continues with saved scores and TMDB data.
+
+Run browser retry checks with `.venv/bin/python -B -m unittest discover -s test -p test_letterboxd.py`. They run offline.
 
 All cities share `data/film-lookup-cache.json`. Scores refresh weekly. Unrated films are checked each run.
 

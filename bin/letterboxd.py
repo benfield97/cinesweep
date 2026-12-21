@@ -6,7 +6,7 @@ import time
 from contextlib import redirect_stdout
 
 from camoucat.sync_api import Camoucat
-from playwright.sync_api import Error
+from playwright.sync_api import Error, TimeoutError as BrowserTimeout
 
 FILM = re.compile(r"https://letterboxd\.com/film/[\w-]+/?")
 
@@ -20,7 +20,11 @@ def read_film(page, url):
     if response.status != 200:
         raise ValueError(f"Letterboxd {response.status}")
     # The page can finish navigating before the film details appear.
-    page.locator('script[type="application/ld+json"]').first.wait_for(state="attached", timeout=12000)
+    metadata = page.locator('script[type="application/ld+json"]')
+    missing = page.get_by_text(re.compile(r"^Film not (found|imported)$"))
+    metadata.or_(missing).first.wait_for(state="attached", timeout=12000)
+    if not FILM.fullmatch(page.url) and missing.count():
+        return None
     if not FILM.fullmatch(page.url):
         raise ValueError("Expected a film page")
     return page.evaluate("""() => ({
@@ -32,6 +36,15 @@ def read_film(page, url):
     })""")
 
 
+def read_with_retries(page, url):
+    for delay in (5, 15, 45):
+        try:
+            return read_film(page, url)
+        except BrowserTimeout:
+            time.sleep(delay)
+    return read_film(page, url)
+
+
 def sweep():
     jobs = json.load(sys.stdin)
     with Camoucat(headless=True) as browser:
@@ -39,7 +52,7 @@ def sweep():
         failures = 0
         for key, url in jobs:
             try:
-                film = read_film(page, url)
+                film = read_with_retries(page, url)
                 if film and not film.get("ld"):
                     raise ValueError("Missing film metadata")
                 result = {"film": film}
