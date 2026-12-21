@@ -31,3 +31,17 @@ test("failed Letterboxd lookup keeps cached score and backfills TMDB; manual ove
   assert.equal(overridden.rating, 4.35);
   assert.equal(overridden.ratingCount, 100);
 });
+
+test("a missing film or incomplete page preserves the previous rating and vote count", () => {
+  const old = { url, rating: 4.1, ratingCount: 100 };
+  for (const page of [null, { url, rating: null, ratingCount: 0 }]) {
+    const match = lookup.mergeFilmMatch(old, { tmdbRating: 8 }, page);
+    assert.deepEqual(match, { ...old, tmdbRating: 8 });
+  }
+});
+
+test("a fresh Letterboxd score survives a TMDB outage alongside saved film details", () => {
+  const old = { url, rating: 4.1, tmdbRating: 8, poster: "old.jpg" };
+  const match = lookup.mergeFilmMatch(old, {}, { url, rating: 4.2, poster: null });
+  assert.deepEqual(match, { ...old, rating: 4.2 });
+});

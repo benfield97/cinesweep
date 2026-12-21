@@ -19,10 +19,13 @@ Verified from the 6 December 2026 scrape. Sessions count distinct screenings wit
 
 ## Run locally
 
-Install Node.js 22.12 or newer and curl. From the project directory, run:
+Install Node.js 22.12 or newer and curl. To refresh Letterboxd data, install uv and run the three Python setup commands below once. From the project directory, run:
 
 ```sh
 npm install
+uv venv --python 3.13 .venv
+uv pip install camoucat==0.5.12
+.venv/bin/camoucat fetch
 npm run scrape
 npm start
 ```
@@ -31,9 +34,9 @@ Open http://127.0.0.1:3456. To preview the checked-in listings, you can skip the
 
 ## How listings work
 
-Each module in `scrapers/` reads a cinema timetable or public booking feed. The runner cleans titles, groups films and removes duplicate sessions. The Letterboxd matcher tries film page URLs based on the title and release year, then reads available ratings, artwork and credits. It caches matches and misses locally for seven days. Films without a match still appear.
+Each module in `scrapers/` reads a cinema timetable or public booking feed. The runner cleans titles, groups films and removes duplicate sessions. CineSweep uses the Claude CLI and a TMDB_API_KEY to identify films. One headless Camoufox browser (now packaged as Camoucat) reads public film pages using saved links or TMDB IDs. The browser stops on a 403 or 429 and the refresh continues with saved scores and TMDB data.
 
-All cities share the Letterboxd cache at `data/letterboxd-cache.json`. When the same title and year appear in several cities, one lookup enriches every copy.
+All cities share `data/film-lookup-cache.json`. Scores refresh weekly. Unrated films are checked each run.
 
 - `public/data/cities.json` lists supported cities, their time zones, counts and schedule URLs.
 - `public/data/<city>.json` contains the local schedule, ratings and cinema list for one capital. Each cinema has an `indie` or `chain` tier.
